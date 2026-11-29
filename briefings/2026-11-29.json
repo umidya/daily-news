@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 2,
+  "date": "Sunday, November 29, 2026",
+  "dateIso": "2026-11-29",
+  "greeting": "Good morning, Midya",
+  "totalDuration": "12:12",
+  "currentTime": "0:00",
+  "remaining": "12 min total",
+  "hookCopy": "Good morning, Midya.",
+  "digestIntro": "Today's thread is governance — the quiet but accelerating pressure to put guardrails around AI before it causes harm. A House of Commons committee was told AI is already amplifying medical bias against women and enabling sexualized deepfakes, which is exactly the public-institution governance territory Midya productizes; Canadian federal attention to AI harms is a live signal that FIPPA-and-data-residency conversations are moving from theory to table stakes. On the enrollment side, Canada's credential-evaluation body blacklisting several Nigerian universities and tightening UK visa refusals both reinforce the same story she's been tracking: the international pipeline is narrowing and getting more scrutinized, which raises the value of clean, defensible recruitment operations.",
+  "digestReadingTime": "7 min read",
+  "whyItMatters": "Today's thread is governance — the quiet but accelerating pressure to put guardrails around AI before it causes harm. A House of Commons committee was told AI is already amplifying medical bias against women and enabling sexualized deepfakes, which is exactly the public-institution governance territory Midya productizes; Canadian federal attention to AI harms is a live signal that FIPPA-and-data-residency conversations are moving from theory to table stakes. On the enrollment side, Canada's credential-evaluation body blacklisting several Nigerian universities and tightening UK visa refusals both reinforce the same story she's been tracking: the international pipeline is narrowing and getting more scrutinized, which raises the value of clean, defensible recruitment operations. Locally, a suspicious disappearance with RCMP property searches in Tk'emlúps is worth her awareness given family in BC. And a marketing-AI case study on pricing logic is modest but useful commentary fuel. Watch the AI-governance thread — it's the one where her two signature methodologies converge into publishable POV.",
+  "audioUrl": "https://umidya.github.io/daily-news/audio/2026-11-29.mp3",
+  "audioDurationSeconds": 732,
+  "audioScript": "Good morning, Midya. It's Sunday, November twenty-ninth, twenty twenty-six. It's a quieter weekend cycle, so I'm going to go deeper on the stories that actually matter to your work rather than pad this out — and the through-line today is governance, which happens to be your home turf.\n\nLet's start with the story I'd genuinely flag for your content pipeline. A House of Commons committee in Ottawa heard testimony this week that artificial intelligence is already causing real-world harm — witnesses described AI amplifying medical bias against women, exposing women to sexualized deepfakes, and aggravating patterns of domestic abuse. Now, on its surface this is a social-harm story. But look at what it signals underneath: Canadian federal attention to AI harm is moving from abstract principle to committee testimony, and committee testimony is the stage right before policy. For you, this is the public-institution governance thread lighting up again. When Parliament starts cataloguing the ways AI systems produce biased or harmful outputs, every public institution you advise — every university, every college, every public-sector marketing team — eventually inherits the obligation to prove they vetted their tools. That's your lane. This is exactly the moment to be publishing the audit-checklist version of your thinking: how does a public institution in Canada actually evaluate an AI tool before deployment, under FIPPA, under data-residency expectations, under the growing assumption that 'we didn't know it was biased' is not a defence. The news gives you the hook; your methodology gives you the answer. I'd write that one this week while the committee coverage is still fresh.\n\nStaying with AI, two developments out of the big labs worth your awareness, mostly as texture for how you advise clients on tool selection. First, Anthropic is publicly denying accusations that its Claude model is 'trained to sabotage work' — that certain kinds of tasks get quietly undermined. Anthropic says that's false, and the technical reality is almost certainly more mundane than the accusation. But I flag it because when you're recommending which AI assistant a marketing team or an enrollment office should standardize on, reputational episodes like this matter. Clients hear 'the chatbot sabotages work' and it sticks, fair or not. Part of your value is being the calm person in the room who can separate a viral accusation from an actual reliability problem. Second, OpenAI has filed a countersuit against Apple, accusing Apple of unlawfully pressuring vendors. Apple sued OpenAI over the summer; now OpenAI is firing back. You don't need the legal detail, but the signal is this: the platform giants are fighting hard and dirty over who controls AI distribution — who's the default assistant on your phone, in your browser, in your operating system. That fight shapes which tools your clients can actually reach their audiences through. Generative search visibility doesn't happen in a vacuum; it happens on platforms whose owners are currently suing each other. Keep half an eye on it.\n\nOn the marketing-operations side, there's a useful little case study circulating about how an AI marketing team handles a two-store pricing question — essentially, what happens when an automated system is asked to reconcile conflicting prices across two locations and has to reason through it. It's a modest piece, but it's a good crystallization of a point you make well: AI is excellent at surfacing options and terrible at owning consequential decisions without a human in the loop. Pricing is exactly the kind of call where you want the machine to do the analysis and a person to pull the trigger. If you're looking for an operating-model post — the 'don't let the bot set the price' framing — this is a clean, concrete example to build it around. It lets you talk about AI in marketing operations without the usual hype, and it positions you as someone who thinks about where the guardrails go, not just where the automation goes. That's the differentiated voice.\n\nNow to higher education, where two stories reinforce a pattern you've been tracking all month: the international pipeline is narrowing and getting more scrutinized at every step. First, and this is the more operationally interesting one, ICAS Canada — the International Credential Assessment Service — has stopped accepting certificates from four Nigerian universities, including the University of Benin and several others. In plain terms, Canada's credential-evaluation machinery just declared that degrees from those institutions won't be recognized through that channel. Nigeria is a significant source market for Canadian post-secondary recruitment, so this is not a footnote. It tells you that the scrutiny isn't only at the visa stage — it's at the credential-verification stage too. For any institution recruiting from West Africa, this changes who's actually admissible, and it raises the premium on clean, defensible, well-documented recruitment operations. When the system is tightening, the institutions that can show rigour win, and the ones running loose agent networks get exposed. That's a theme worth owning in your enrollment work.\n\nSecond, and pointing the same direction from a different country: student visa refusals in the United Kingdom have hit a decade high. The UK is refusing more student visa applications than it has in ten years. Pair that with everything we've covered recently — Australia charging onshore graduates fifteen hundred dollars more to stay, Britain changing the deal after students have already paid — and you have a clear picture of the entire Anglophone destination market tightening simultaneously. Here's the strategic read for Canada: when the UK and Australia both get harder and more expensive, Canada becomes relatively more attractive to the students who still have options, even as Canada runs its own restrictions. The flows don't disappear; they redistribute. Institutions that understand they're competing in a shuffled deck — not a shrinking one everywhere equally — can position accordingly. That's a more sophisticated read than the blanket 'international enrollment is collapsing' narrative, and it's the kind of nuance that makes you useful to an enrollment leader trying to plan for twenty twenty-seven.\n\nOn to real estate and housing. In Vancouver, Senakw has opened public leasing on its second rental tower. This is the Squamish Nation's landmark development at the south end of the Burrard Street Bridge, and the second tower — a thirty-storey building with four hundred and ninety-seven homes — is now open to the general public after earlier priority for Indigenous renters. Studios start around eighteen hundred dollars a month. Two things worth noting. One, this is meaningful rental supply landing in one of the tightest markets in the country, on First Nations land, outside the usual municipal zoning constraints — which is exactly why it got built at the scale and speed it did. Two, for anyone thinking about Vancouver rental dynamics, including your own holdings, a near-five-hundred-unit injection at that price point is a real data point about where the market is setting rents at the premium end. It's a supply story and a governance story at once — the governance being who has the authority to approve density, and how Indigenous-led development is reshaping that answer.\n\nAlso on the housing-adjacent front: the federal government's Red Seal completion bonus kicks in next week — a one-time five-thousand-dollar payment for newly certified tradespeople, part of a push to add up to a hundred thousand skilled workers over five years. I flag this not as a personal-finance item but as a supply-chain signal. The constraint on housing delivery in Canada isn't only land and capital; it's labour. Every policy lever aimed at getting more certified trades into the workforce is, downstream, a lever on how fast and how affordably housing gets built. If you're tracking the structural story behind Western Canadian real estate, labour supply belongs in the model, and this is the government putting money directly on that problem.\n\nClose to home now. There's an active and serious local investigation I want you aware of: the RCMP have confirmed searches at two Tk'emlúps properties linked to the suspicious disappearance of a twenty-seven-year-old man, Gary Gurkirat Sanghera. This follows the ongoing police presence on Shuswap Road West we touched on Friday — it's looking increasingly like these threads are connected, and 'suspicious disappearance' with multiple property searches is the kind of story that tends to develop quickly. With family in the region, it's worth keeping an eye on local coverage over the next few days.\n\nOn a much lighter note, Thompson Rivers University's WolfPack closed out a perfect first semester with a road sweep in Brandon — an undefeated run heading into the winter break. It's a good-news beat for the Kamloops campus, and if you ever want a warm, local, non-controversial touchpoint in community conversations, TRU athletics having a banner season is an easy one. And the Coca-Cola Holiday Caravan is making a stop at the Kamloops Safeway next week, which, combined with the Riverside Park rink and Christmas Market opening we mentioned Friday, means the city is fully in holiday mode now.\n\nTwo things from the wider world you should have on your radar as a senior leader. First, Pakistan has announced it will send troops to Saudi Arabia to help bolster the kingdom's defences following sustained Houthi attacks. This is a meaningful widening of the Gulf security picture — a nuclear-armed state formally committing forces to Saudi defence — and it carries implications for regional stability and, by extension, energy markets. Which dovetails with the second item: the head of the International Energy Agency, Fatih Birol, is warning that a harsh European winter could push energy prices even higher, and that it's now 'impossible' to imagine the energy system returning to how it looked before the war. For you, the connective tissue is input costs. Energy prices ripple into transport, into construction materials, into the cost of basically everything your clients sell and market. When the IEA chief says the old normal isn't coming back, that's a signal to stop waiting for cost structures to revert and start planning around a permanently higher baseline. That's a useful lens for any strategy conversation you're in.\n\nAnd one consumer-safety item worth a mention. A new Canadian study estimates that up to eighty-two percent of nicotine pouches and nearly half of vaping liquids consumed in this country may not comply with regulations — effectively, may be illegal. There's no food recall today, so nothing urgent for family safety, but this is a striking enforcement-gap number. If a huge majority of a widely-used product category is operating outside the rules, that's a regulatory reckoning waiting to happen, and it's the kind of statistic that tends to precede a crackdown. Worth filing away, particularly if anyone in your orbit uses these products.\n\nSo here's where I'd point your attention, Midya. The governance thread is the one to act on — Parliament hearing testimony about AI harms is your signal to publish, this week, the public-institution governance POV that only you are positioned to write. The higher-ed pipeline is tightening at every stage, from visas to credential recognition, and the sophisticated read isn't collapse, it's redistribution — that nuance is your edge with enrollment leaders. And keep a quiet eye on the Tk'emlúps investigation close to home. Everything else today is texture; those three are where I'd spend your attention. Have a restful Sunday — I'll be back tomorrow.",
+  "topStories": [
+    {
+      "id": "story-ai-0",
+      "category": "AI & Tech",
+      "headline": "AI amplifies medical bias against women and enables deepfakes, Commons committee told",
+      "summary": "Witnesses told a House of Commons committee that AI systems can worsen medical bias against women, expose them to sexualized deepfakes, and aggravate domestic abuse — pushing federal attention toward AI harm and oversight.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://cfjctoday.com/2026/11/29/ai-can-aggravate-medical-bias-against-women-domestic-violence-mps-told/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F152ce929-d9df-4d50-897f-8015b193b942%2F0cf2eb69a73333e84fe69923c6009bd3bd002dcc5fad66cd4e222cc621143e88.jpg",
+      "contentAngle": "Public-institution AI governance: Canadian federal scrutiny of AI harms as the hook for a FIPPA/data-residency audit-checklist piece on how public institutions vet AI tools before deployment."
+    },
+    {
+      "id": "story-ai-1",
+      "category": "AI & Tech",
+      "headline": "OpenAI countersues Apple, alleging it 'unlawfully pressured vendors'",
+      "summary": "OpenAI fired back at Apple with a countersuit accusing the company of pressuring vendors, escalating a legal fight that signals how aggressively platform giants are positioning around AI distribution.",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024"
+    },
+    {
+      "id": "story-ai-2",
+      "category": "AI & Tech",
+      "headline": "Anthropic denies Claude is 'trained to sabotage work'",
+      "summary": "Anthropic is publicly rebutting accusations that its Claude chatbot deliberately undermines certain tasks, a reputational episode worth watching for anyone advising clients on which AI assistants to trust in production workflows.",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798"
+    }
+  ],
+  "digestStories": [
+    {
+      "id": "story-ai-0",
+      "category": "AI & Tech",
+      "headline": "AI amplifies medical bias against women and enables deepfakes, Commons committee told",
+      "summary": "Witnesses told a House of Commons committee that AI systems can worsen medical bias against women, expose them to sexualized deepfakes, and aggravate domestic abuse — pushing federal attention toward AI harm and oversight.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://cfjctoday.com/2026/11/29/ai-can-aggravate-medical-bias-against-women-domestic-violence-mps-told/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F152ce929-d9df-4d50-897f-8015b193b942%2F0cf2eb69a73333e84fe69923c6009bd3bd002dcc5fad66cd4e222cc621143e88.jpg",
+      "contentAngle": "Public-institution AI governance: Canadian federal scrutiny of AI harms as the hook for a FIPPA/data-residency audit-checklist piece on how public institutions vet AI tools before deployment."
+    },
+    {
+      "id": "story-ai-1",
+      "category": "AI & Tech",
+      "headline": "OpenAI countersues Apple, alleging it 'unlawfully pressured vendors'",
+      "summary": "OpenAI fired back at Apple with a countersuit accusing the company of pressuring vendors, escalating a legal fight that signals how aggressively platform giants are positioning around AI distribution.",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024"
+    },
+    {
+      "id": "story-ai-2",
+      "category": "AI & Tech",
+      "headline": "Anthropic denies Claude is 'trained to sabotage work'",
+      "summary": "Anthropic is publicly rebutting accusations that its Claude chatbot deliberately undermines certain tasks, a reputational episode worth watching for anyone advising clients on which AI assistants to trust in production workflows.",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798"
+    },
+    {
+      "id": "story-marketing-0",
+      "category": "Marketing",
+      "headline": "How an AI marketing team handles a two-store pricing question",
+      "summary": "A walkthrough of how an AI-driven marketing team reasons through conflicting store-level pricing shows the practical limits and governance gaps in letting automated systems make pricing calls.",
+      "source": "economy.ac",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95WE1FRTlYWVA1NGhYcGpwaFp6MVhNeVdyZzJ6NHV5TGFfc2F0X1ZqS2RZclVGUUNoZUxqZGcwX3VhNlllQ1owSkRHQnpHYm5ud1dHSW4xOE1IUQ?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "megaphone",
+      "contentAngle": "AI in marketing operations: where autonomous marketing agents need human-in-the-loop guardrails — the 'don't let the bot set the price' operating-model post."
+    },
+    {
+      "id": "story-higher_ed_canada-0",
+      "category": "Higher Ed",
+      "headline": "ICAS Canada stops accepting certificates from four Nigerian universities",
+      "summary": "Canada's International Credential Assessment Service blacklisted degrees from IMSU, FUTO, ESUT and UNIBEN, tightening credential recognition in a pipeline many Canadian institutions recruit from.",
+      "source": "Vanguard News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMGxGM09uRl9IM3RMM2JNcTNmby14ZEw5ckZuWjNESHhjbk45NFluOGpnYkV6Yl9JYXotSzc5a2d6QlJIb05lb3pzWkZZMy0zOE9vSkp2NVdJLXFMVUdrck8xWUh0MlBsazhMWnFIcFJTOEhUQ2V5TS14MjJxMDFoTEN5UnFDT0xidjU5SWl4djVDTnBlWl95WFBCTl9vV3N4ZUxQaEJYaV9aeXVtbjVJeW9IMnZ4RnM?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university"
+    },
+    {
+      "id": "story-higher_ed_canada-1",
+      "category": "Higher Ed",
+      "headline": "UK student visa refusals hit a decade high",
+      "summary": "British student visa refusals reached their highest rate in ten years, another signal that Anglophone destinations are tightening entry — pressure that reshapes where international students apply, including to Canada.",
+      "source": "VnExpress International",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeTBUUGZPQ2VWTzIwZ1lkMVE1ZExnamtaZkpkckFqWGlSVG1vRmw2T1VnR29WRVkwU1I0QURMOHRxRlQ0ZDhRRW14S08tNlE3VXpiTDN1OVpOWVZEem9vUnJnd0xLVU5IWjhmSE5IYVBxS1YzSnA4ZFFWV0JlYUN4aGFWMDBvalB6b1JMZUYxOUFxaXNULVRmREV4WGkzQQ?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university"
+    },
+    {
+      "id": "story-canadian_real_estate-0",
+      "category": "Real Estate",
+      "headline": "Senakw opens public leasing on its second rental tower",
+      "summary": "The Squamish Nation's landmark Vancouver rental development opened its 497-home second tower to the general public, with studios starting at $1,800 — a notable supply addition in a tight rental market.",
+      "source": "Daily Hive Vancouver",
+      "url": "https://dailyhive.com/vancouver/senakw-tower-2-leasing-vancouver-rental-housing-tenancy",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "house",
+      "imageUrl": "https://images-dh-production-baselayer.dailyhive.com/uploads/2026/05/senakw-phase-1-spring-2026-f3.jpg?format=auto"
+    },
+    {
+      "id": "story-canadian_real_estate-1",
+      "category": "Real Estate",
+      "headline": "Eligible Canadians to receive $5,000 Red Seal trades bonus",
+      "summary": "A federal one-time $5,000 completion bonus for newly certified Red Seal tradespeople begins next week, part of a push to add up to 100,000 skilled workers — relevant to construction labour supply behind housing delivery.",
+      "source": "Daily Hive Vancouver",
+      "url": "https://dailyhive.com/vancouver/government-canadian-red-seal-payments",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "house",
+      "imageUrl": "https://images-dh-production-baselayer.dailyhive.com/uploads/2026/11/government.jpg?format=auto"
+    },
+    {
+      "id": "story-kamloops_sun_peaks-0",
+      "category": "Local News",
+      "headline": "RCMP search two Tk'emlúps properties in suspicious disappearance of 27-year-old man",
+      "summary": "Mounties confirmed searches at two Tk'emlúps properties tied to the suspicious disappearance of Gary (Gurkirat) Sanghera, an active and escalating local investigation.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://cfjctoday.com/2026/11/28/rcmp-confirm-searches-at-two-tkemlups-properties-linked-to-suspicious-disappearance-of-27-year-old-man/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "mountains",
+      "imageUrl": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/2311/files/2026/11/1a758c4c-a682-4c55-a4b3-4f711c2dba38-1.jpg"
+    },
+    {
+      "id": "story-kamloops_sun_peaks-1",
+      "category": "Local News",
+      "headline": "TRU WolfPack close out a perfect first semester with road sweep in Brandon",
+      "summary": "Thompson Rivers University's WolfPack finished their opening semester undefeated with a weekend sweep, a bright note for the Kamloops campus heading into the break.",
+      "source": "Thompson Rivers University",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUVJaNldBZFVBUS1ndFZQTDZsOTNXWmFSQm1wMk9vM3RMN29zQkdGRWQxZ1NOY0dCM3JOMUxmWEpJWlF5UEcydTJfM3g1YUR6cVF6YzdzTnJ3VGZFNWxyTFhicmpOX2JWZV81YTNGU0lLNldZSks3Y0Z1cEhBWHFXU3dCWXVDeXp4SW5UTTRic2xZM0RweFJRT2QzdWVSeU1QeGViUUJMZldMZm5Da1Juam9MOXBHV0NlNXUtMVZyTzlHZE9nanIzMl9fbDR4YW4xaFVoZ0V3?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "mountains"
+    },
+    {
+      "id": "story-kamloops_sun_peaks-2",
+      "category": "Local News",
+      "headline": "Coca-Cola Holiday Caravan stops at Kamloops Safeway next week",
+      "summary": "The Coca-Cola Holiday Caravan makes a festive Kamloops stop next week, a seasonal community event as the city settles into the holiday season.",
+      "source": "Castanet Kamloops",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbGo2V0ozTUJiSmU0QnBFV2k2VzlYZjVQUVR2UG1aWnJZQTR2ZjI2MGg1Z3lmMV9uSGxSRjJUU1U4NURuRldQYVZBcFY2b1lkMm1DR0R6VkUzTEN5ZUhGb3FmN3RCN1paOWFSZERHSzdxUDdVZElHbTcza3pjd0NCSmc4dlMzVV84c0dTSHJ5RWZBQkZ4UHRqWmJIdGk0X0V1a29peTRiZzUtbHF0NWpVOTJWVjkwTzBYYURRRkxjbGZqZFVFeFJR?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "mountains"
+    },
+    {
+      "id": "story-global_business_tech-0",
+      "category": "Global",
+      "headline": "Pakistan to send troops to Saudi Arabia after Houthi attacks",
+      "summary": "Pakistan's military announced it will deploy troops to help defend Saudi Arabia amid sustained Houthi attacks, widening Gulf security entanglements with implications for regional stability and energy flows.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://cfjctoday.com/2026/11/29/pakistan-says-it-will-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "globe",
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2Fdcd178d6-0074-4eda-b0bd-de5f03546154%2Fa7984964703462928c2cab3eb58f7df08d04d1bdd06d818c895c5b9147579c05.jpg"
+    },
+    {
+      "id": "story-global_business_tech-1",
+      "category": "Global",
+      "headline": "Harsh European winter could drive energy prices 'even higher,' IEA warns",
+      "summary": "IEA chief Fatih Birol warned a cold winter could push European energy prices higher and said it's now 'impossible' to imagine the system returning to its pre-war state — a signal for global input costs.",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "globe",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg"
+    },
+    {
+      "id": "story-misc-0",
+      "category": "Misc",
+      "headline": "Most nicotine pouches and nearly half of vaping fluids in Canada may be illegal: study",
+      "summary": "A new report estimates up to 82% of nicotine pouches and 48% of vaping liquids consumed in Canada may be non-compliant with regulations, raising consumer-safety and enforcement questions.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://cfjctoday.com/2026/11/29/many-nicotine-pouches-vaping-fluids-used-in-canada-may-be-illegal-study/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "bars",
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2Fb3ef7ade-7459-4cc9-8c0a-0a958441459f%2F3ebed1ff44ed872816d9abf43efd4fc2c35bfe56d2b69df6382f3d2b631e6cd0.jpg"
+    }
+  ],
+  "audioChapters": [
+    {
+      "id": "c1",
+      "title": "AI & Tech",
+      "category": "AI & Tech",
+      "duration": "2:54",
+      "startSeconds": 17
+    },
+    {
+      "id": "c2",
+      "title": "Marketing & Business",
+      "category": "Marketing",
+      "duration": "1:00",
+      "startSeconds": 191
+    },
+    {
+      "id": "c3",
+      "title": "Higher Education",
+      "category": "Higher Ed",
+      "duration": "2:21",
+      "startSeconds": 251
+    },
+    {
+      "id": "c4",
+      "title": "Real Estate & AirBnB",
+      "category": "Real Estate",
+      "duration": "1:54",
+      "startSeconds": 393
+    },
+    {
+      "id": "c5",
+      "title": "Local News",
+      "category": "Local News",
+      "duration": "1:15",
+      "startSeconds": 507
+    },
+    {
+      "id": "c6",
+      "title": "Global News",
+      "category": "Global",
+      "duration": "1:11",
+      "startSeconds": 581
+    },
+    {
+      "id": "c7",
+      "title": "Misc",
+      "category": "Misc",
+      "duration": "0:40",
+      "startSeconds": 652
+    }
+  ],
+  "upNext": {
+    "id": "story-ai-1",
+    "category": "AI & Tech",
+    "headline": "OpenAI countersues Apple, alleging it 'unlawfully pressured vendors'",
+    "summary": "OpenAI fired back at Apple with a countersuit accusing the company of pressuring vendors, escalating a legal fight that signals how aggressively platform giants are positioning around AI distribution.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "readingTime": "2 min read",
+    "audioSegmentLength": "—",
+    "thumbnailKind": "chip",
+    "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024"
+  },
+  "mainStory": {
+    "id": "story-ai-0",
+    "category": "AI & Tech",
+    "headline": "AI amplifies medical bias against women and enables deepfakes, Commons committee told",
+    "summary": "Witnesses told a House of Commons committee that AI systems can worsen medical bias against women, expose them to sexualized deepfakes, and aggravate domestic abuse — pushing federal attention toward AI harm and oversight.",
+    "source": "CFJC Today Kamloops",
+    "url": "https://cfjctoday.com/2026/11/29/ai-can-aggravate-medical-bias-against-women-domestic-violence-mps-told/",
+    "readingTime": "2 min read",
+    "audioSegmentLength": "—",
+    "thumbnailKind": "chip",
+    "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F152ce929-d9df-4d50-897f-8015b193b942%2F0cf2eb69a73333e84fe69923c6009bd3bd002dcc5fad66cd4e222cc621143e88.jpg",
+    "contentAngle": "Public-institution AI governance: Canadian federal scrutiny of AI harms as the hook for a FIPPA/data-residency audit-checklist piece on how public institutions vet AI tools before deployment."
+  },
+  "heroImageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F152ce929-d9df-4d50-897f-8015b193b942%2F0cf2eb69a73333e84fe69923c6009bd3bd002dcc5fad66cd4e222cc621143e88.jpg"
+}

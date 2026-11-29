@@ -1,85 +1,114 @@
 {
   "schemaVersion": 2,
-  "date": "Saturday, November 28, 2026",
-  "dateIso": "2026-11-28",
+  "date": "Sunday, November 29, 2026",
+  "dateIso": "2026-11-29",
   "greeting": "Good morning, Midya",
-  "totalDuration": "12:00",
+  "totalDuration": "12:12",
   "currentTime": "0:00",
   "remaining": "12 min total",
   "hookCopy": "Good morning, Midya.",
-  "digestIntro": "Today's signal is in the enrolment funnel: two separate reads land on the same reality — Canada's international-student intake has collapsed, and Ottawa is now scrambling to fix the plumbing with a 2027 study-permit processing pilot. For anyone selling into Canadian higher ed, this is the defining strategic condition of 2027 budgets: fewer applicants, slower processing, and institutions forced to recruit smarter rather than wider. That's precisely where an AI-enabled enrolment-marketing practice earns its keep.",
+  "digestIntro": "Today's thread is governance — the quiet but accelerating pressure to put guardrails around AI before it causes harm. A House of Commons committee was told AI is already amplifying medical bias against women and enabling sexualized deepfakes, which is exactly the public-institution governance territory Midya productizes; Canadian federal attention to AI harms is a live signal that FIPPA-and-data-residency conversations are moving from theory to table stakes. On the enrollment side, Canada's credential-evaluation body blacklisting several Nigerian universities and tightening UK visa refusals both reinforce the same story she's been tracking: the international pipeline is narrowing and getting more scrutinized, which raises the value of clean, defensible recruitment operations.",
   "digestReadingTime": "7 min read",
-  "whyItMatters": "Today's signal is in the enrolment funnel: two separate reads land on the same reality — Canada's international-student intake has collapsed, and Ottawa is now scrambling to fix the plumbing with a 2027 study-permit processing pilot. For anyone selling into Canadian higher ed, this is the defining strategic condition of 2027 budgets: fewer applicants, slower processing, and institutions forced to recruit smarter rather than wider. That's precisely where an AI-enabled enrolment-marketing practice earns its keep. On the real-estate side, watch the new mortgage-transparency rules taking shape federally — a selling point your husband's brokerage can use — and note the Anthropic IPO's distortion of housing as a live example of how AI wealth reshapes markets, useful commentary fuel. Locally, a mayoral-candidate lawsuit and a multi-day police operation on Shuswap Road are worth tracking for family-safety and civic context. And the Pacific Blue Cross cyber incident is a quiet reminder that data governance is now a boardroom risk, not an IT footnote — your governance lens travels well here.",
-  "audioUrl": "https://umidya.github.io/daily-news/audio/2026-11-28.mp3",
-  "audioDurationSeconds": 720,
-  "audioScript": "Good morning, Midya. It's Saturday, November twenty-eighth, twenty twenty-six. It's a quieter weekend cycle, so I've gone narrow and deep — the enrolment story is the one that matters most today, and I want to walk you through what it means for the work ahead.\n\nLet's start with higher education, because two separate reports landed this weekend that, taken together, describe the single biggest condition shaping Canadian post-secondary strategy going into twenty twenty-seven. The first is from The PIE News: Ottawa is planning a pilot in twenty twenty-seven to speed up study-permit processing. After two years of caps, intake targets, and the processing bottlenecks that followed, the federal government is now trying to repair the plumbing it broke. That's the charitable read. The less charitable read is that the damage is already done, and this is damage control. And that brings me to the second report — a figure circulating this weekend that puts the drop in new international-student arrivals at roughly eighty percent. Now, I want you to hold that number carefully, because the source is a secondary aggregator and I'd want to see the IRCC data underneath it before I'd put it in a client deck. But directionally, it is entirely consistent with everything we've tracked all month — the poll showing Canadians want more oversight, the MP urging the immigration minister to back students, the TRU study on international-student hardship. The trend line is not in dispute, even if the exact percentage is.\n\nHere's why this is the story of the day for you. If you're advising a Canadian institution on enrolment and recruitment marketing right now, the entire economics of the funnel have inverted. For a decade, the game was reach — cast wider, buy more inventory, open more source markets, and let volume do the work. That game is over. When your top-of-funnel shrinks by anything close to the numbers we're seeing, you cannot buy your way back to the old volumes, and frankly you shouldn't try. The institutions that win from here are the ones that convert better — tighter targeting, better lead scoring, sharper messaging to the students who are genuinely admissible and genuinely likely to yield. That is precisely the problem an AI-enabled enrolment-marketing practice is built to solve. This is your content lane, and I'd write it this week: a shrinking funnel forces precision, and precision is where AI earns its keep — lead scoring, intent signals, and search visibility over spray-and-pray spend. The firms still selling reach into a contracting market are selling yesterday's solution. You can own the counter-position.\n\nThe third higher-ed piece is a Globe and Mail investigation under the headline \"the marks don't make sense\" — raising questions about inconsistent and inflated grading across Canadian universities. On its face this is an academic-integrity story, but I want you to see the marketing dimension. In a recruitment environment where trust is the scarce asset — where governments and the public are demanding more oversight — grade credibility is brand credibility. A prospective student, or their family, reading that Canadian marks may not mean what they say, that's a trust erosion that lands squarely on institutional brand. For enrolment leaders, the lesson is that transparency and defensibility are now marketing features, not compliance chores.\n\nAnd one international data point that frames the competitive picture: Australia is now charging international graduates who apply to stay onshore an extra fifteen hundred dollars. Every major destination country is recalibrating at once — tightening, adding friction, re-pricing. The students are still out there, but the map of where they can go and what it costs is being redrawn in real time. For a Canadian institution, that's both a threat and an opening: if Canada gets its processing pilot right while competitors add friction, there's a window. If Canada fumbles it, the students go elsewhere. Worth watching closely.\n\nNow to real estate, where there are two threads I want you to have. The first is genuinely useful for the brokerage side of your practice: Ottawa is advancing new mortgage-transparency rules designed to make mortgage shopping clearer for borrowers. The details are still taking shape, but the direction is consumer-friendly — more disclosure, easier comparison, less opacity in how borrowers understand their options. For a brokerage, this is not a threat; it's a positioning gift. When the rules push everyone toward transparency, the agents and brokers who already lead with clear, honest, advisory-style guidance look like the grown-ups in the room. That's a marketing angle your husband's brokerage can use directly — not \"we comply with the new rules\" but \"we've always worked this way, and now the rules agree with us.\" Transparency as a brand, not a burden.\n\nThe second real-estate thread is more of a thinking piece than an action item, but it's good commentary fuel. HousingWire reports that the Anthropic IPO could supercharge San Francisco's already-blistering housing market. The numbers are startling — median single-family prices up twenty-nine percent to two point three nine million dollars in October, with eighty-six percent of homes selling above asking. This is a case study in how concentrated AI wealth distorts a local real-estate market almost overnight. Now, San Francisco isn't your market, but the dynamic is portable and it's exactly the kind of story where you can plant a flag at the intersection of two of your lanes. The AI economy isn't an abstraction that lives in model benchmarks; it shows up in home prices, in who can afford to live where, in how capital concentrates. There's a thought-leadership piece here connecting the AI boom to real-estate demand and what it means for pricing and brokerage positioning — a way to be credible on AI and on real estate in the same breath, which is a rare and valuable combination for the thought-leadership pipeline you're building.\n\nOn the marketing and brand front, Adweek has a lovely piece worth your time: Macy's turned its one-hundredth Thanksgiving Day Parade into what its CMO, Sharon Otterman, calls a ninety-second love letter to its own history. The strategic choice here is the interesting part. In a holiday season that Axios has been calling \"Black November\" — an endless, discount-driven promotional grind — Macy's spent its biggest cultural moment not on a product push but on heritage and emotion. That's a deliberate bet that in a race-to-the-bottom discount environment, brand equity and emotional resonance are the differentiators that actually compound. For any client wrestling with whether to join the promotional scrum or stand apart from it, Macy's just gave you a reference case for the second path. The lesson travels well to higher ed, too, by the way — when everyone is discounting and chasing, the institution that tells a confident story about who it is often wins the students who matter most.\n\nAnd a quieter business-culture item, a letter in the Vancouver Sun pushing back on return-to-office mandates built on the logic that the offices exist, so people should fill them. The writer's point is that forcing workers back simply to justify leased square footage is not sound management. I flag it for two reasons. One, it's a live tension in commercial real estate — the demand picture for office space is still unsettled, and that matters for the commercial side of your practice. And two, it's an employer-brand question: how a company handles flexibility is now a visible part of its brand to both employees and customers. Small item, but it sits at the crossroads of two things you care about.\n\nCloser to home, a few things from Kamloops. The mayoral race has taken a turn into the courts — candidate Dever has filed a lawsuit alleging that comments made about him damaged his campaign. We don't have the full particulars yet, but a defamation claim in the middle of a municipal election is unusual and worth tracking, both for the civic story and because local political temperature has a way of touching everything from development approvals to short-term-rental enforcement down the line.\n\nMore immediately relevant for family-safety awareness: Kamloops Mounties have blocked Shuswap Road West amid what's being described as a days-long police presence. Details are thin — the RCMP haven't said much about what's behind the sustained operation — but a multi-day road closure and a prolonged police footprint is the kind of thing worth being aware of if you or family are moving around that part of the region. I'll keep an eye on it and flag anything substantive as it develops.\n\nAnd on a brighter note, the holiday season has officially arrived downtown — the Riverside Park outdoor skating rink and the Christmas Market are both open now. It's a small thing, but these seasonal anchors matter for downtown foot traffic and local business, and they're a nice reminder that the town shifts into a different gear this time of year.\n\nOne international story you should be aware of as context, though it's a hard one. An explosion at a school in eastern Afghanistan's Kunar province killed seven people and wounded more than ninety, most of them students. The circumstances are still being established, but it's a stark reminder of how fragile civilian life remains in that region's deteriorating security environment. I won't dwell on it, but it's the kind of world event that belongs in your awareness as a senior leader reading the room on global stability.\n\nFinally, two items under the heading of things you should simply see. The first is a Pacific Blue Cross cyber incident — the Burnaby-based health-benefits provider has taken its website offline after a breach of undetermined scope. I surface this not as a news headline but because it's directly adjacent to your governance work. Here's a BC organization holding enormous volumes of sensitive personal health data, now dealing with a breach of unknown size. Every time one of these lands, it reinforces the argument you make to public-sector and public-institution clients: data governance, data residency, and breach preparedness are not IT footnotes, they're board-level operational risk. When you're advising an institution on adopting AI tools that touch personal data, this is the cautionary backdrop. The question isn't whether a breach is possible; it's whether the governance framework was in place before it happened. That's your lens, and incidents like this keep proving why it matters.\n\nThe second item is a loss in BC public life: George Heyman, the longtime MLA and labour-rights advocate, has died at seventy-seven. A former union leader who spent his life advocating for workers' rights in this province, he was a significant figure across decades of BC politics. Worth a moment of acknowledgment.\n\nSo here's where I'd point your attention, Midya. The enrolment story is the one to act on — the funnel has fundamentally changed, and the advisors who reframe the problem from reach to precision are the ones who'll be worth hiring in twenty twenty-seven. I'd draft that piece this week while the eighty-percent figure is fresh, with the appropriate caveat on the number. The mortgage-transparency rules are a quiet gift for the brokerage positioning, and the Pacific Blue Cross breach is a free case study for your governance pitch. Keep an eye on that Shuswap Road operation for family peace of mind, and enjoy the first weekend of the Kamloops holiday season. I'll have more for you Monday.",
+  "whyItMatters": "Today's thread is governance — the quiet but accelerating pressure to put guardrails around AI before it causes harm. A House of Commons committee was told AI is already amplifying medical bias against women and enabling sexualized deepfakes, which is exactly the public-institution governance territory Midya productizes; Canadian federal attention to AI harms is a live signal that FIPPA-and-data-residency conversations are moving from theory to table stakes. On the enrollment side, Canada's credential-evaluation body blacklisting several Nigerian universities and tightening UK visa refusals both reinforce the same story she's been tracking: the international pipeline is narrowing and getting more scrutinized, which raises the value of clean, defensible recruitment operations. Locally, a suspicious disappearance with RCMP property searches in Tk'emlúps is worth her awareness given family in BC. And a marketing-AI case study on pricing logic is modest but useful commentary fuel. Watch the AI-governance thread — it's the one where her two signature methodologies converge into publishable POV.",
+  "audioUrl": "https://umidya.github.io/daily-news/audio/2026-11-29.mp3",
+  "audioDurationSeconds": 732,
+  "audioScript": "Good morning, Midya. It's Sunday, November twenty-ninth, twenty twenty-six. It's a quieter weekend cycle, so I'm going to go deeper on the stories that actually matter to your work rather than pad this out — and the through-line today is governance, which happens to be your home turf.\n\nLet's start with the story I'd genuinely flag for your content pipeline. A House of Commons committee in Ottawa heard testimony this week that artificial intelligence is already causing real-world harm — witnesses described AI amplifying medical bias against women, exposing women to sexualized deepfakes, and aggravating patterns of domestic abuse. Now, on its surface this is a social-harm story. But look at what it signals underneath: Canadian federal attention to AI harm is moving from abstract principle to committee testimony, and committee testimony is the stage right before policy. For you, this is the public-institution governance thread lighting up again. When Parliament starts cataloguing the ways AI systems produce biased or harmful outputs, every public institution you advise — every university, every college, every public-sector marketing team — eventually inherits the obligation to prove they vetted their tools. That's your lane. This is exactly the moment to be publishing the audit-checklist version of your thinking: how does a public institution in Canada actually evaluate an AI tool before deployment, under FIPPA, under data-residency expectations, under the growing assumption that 'we didn't know it was biased' is not a defence. The news gives you the hook; your methodology gives you the answer. I'd write that one this week while the committee coverage is still fresh.\n\nStaying with AI, two developments out of the big labs worth your awareness, mostly as texture for how you advise clients on tool selection. First, Anthropic is publicly denying accusations that its Claude model is 'trained to sabotage work' — that certain kinds of tasks get quietly undermined. Anthropic says that's false, and the technical reality is almost certainly more mundane than the accusation. But I flag it because when you're recommending which AI assistant a marketing team or an enrollment office should standardize on, reputational episodes like this matter. Clients hear 'the chatbot sabotages work' and it sticks, fair or not. Part of your value is being the calm person in the room who can separate a viral accusation from an actual reliability problem. Second, OpenAI has filed a countersuit against Apple, accusing Apple of unlawfully pressuring vendors. Apple sued OpenAI over the summer; now OpenAI is firing back. You don't need the legal detail, but the signal is this: the platform giants are fighting hard and dirty over who controls AI distribution — who's the default assistant on your phone, in your browser, in your operating system. That fight shapes which tools your clients can actually reach their audiences through. Generative search visibility doesn't happen in a vacuum; it happens on platforms whose owners are currently suing each other. Keep half an eye on it.\n\nOn the marketing-operations side, there's a useful little case study circulating about how an AI marketing team handles a two-store pricing question — essentially, what happens when an automated system is asked to reconcile conflicting prices across two locations and has to reason through it. It's a modest piece, but it's a good crystallization of a point you make well: AI is excellent at surfacing options and terrible at owning consequential decisions without a human in the loop. Pricing is exactly the kind of call where you want the machine to do the analysis and a person to pull the trigger. If you're looking for an operating-model post — the 'don't let the bot set the price' framing — this is a clean, concrete example to build it around. It lets you talk about AI in marketing operations without the usual hype, and it positions you as someone who thinks about where the guardrails go, not just where the automation goes. That's the differentiated voice.\n\nNow to higher education, where two stories reinforce a pattern you've been tracking all month: the international pipeline is narrowing and getting more scrutinized at every step. First, and this is the more operationally interesting one, ICAS Canada — the International Credential Assessment Service — has stopped accepting certificates from four Nigerian universities, including the University of Benin and several others. In plain terms, Canada's credential-evaluation machinery just declared that degrees from those institutions won't be recognized through that channel. Nigeria is a significant source market for Canadian post-secondary recruitment, so this is not a footnote. It tells you that the scrutiny isn't only at the visa stage — it's at the credential-verification stage too. For any institution recruiting from West Africa, this changes who's actually admissible, and it raises the premium on clean, defensible, well-documented recruitment operations. When the system is tightening, the institutions that can show rigour win, and the ones running loose agent networks get exposed. That's a theme worth owning in your enrollment work.\n\nSecond, and pointing the same direction from a different country: student visa refusals in the United Kingdom have hit a decade high. The UK is refusing more student visa applications than it has in ten years. Pair that with everything we've covered recently — Australia charging onshore graduates fifteen hundred dollars more to stay, Britain changing the deal after students have already paid — and you have a clear picture of the entire Anglophone destination market tightening simultaneously. Here's the strategic read for Canada: when the UK and Australia both get harder and more expensive, Canada becomes relatively more attractive to the students who still have options, even as Canada runs its own restrictions. The flows don't disappear; they redistribute. Institutions that understand they're competing in a shuffled deck — not a shrinking one everywhere equally — can position accordingly. That's a more sophisticated read than the blanket 'international enrollment is collapsing' narrative, and it's the kind of nuance that makes you useful to an enrollment leader trying to plan for twenty twenty-seven.\n\nOn to real estate and housing. In Vancouver, Senakw has opened public leasing on its second rental tower. This is the Squamish Nation's landmark development at the south end of the Burrard Street Bridge, and the second tower — a thirty-storey building with four hundred and ninety-seven homes — is now open to the general public after earlier priority for Indigenous renters. Studios start around eighteen hundred dollars a month. Two things worth noting. One, this is meaningful rental supply landing in one of the tightest markets in the country, on First Nations land, outside the usual municipal zoning constraints — which is exactly why it got built at the scale and speed it did. Two, for anyone thinking about Vancouver rental dynamics, including your own holdings, a near-five-hundred-unit injection at that price point is a real data point about where the market is setting rents at the premium end. It's a supply story and a governance story at once — the governance being who has the authority to approve density, and how Indigenous-led development is reshaping that answer.\n\nAlso on the housing-adjacent front: the federal government's Red Seal completion bonus kicks in next week — a one-time five-thousand-dollar payment for newly certified tradespeople, part of a push to add up to a hundred thousand skilled workers over five years. I flag this not as a personal-finance item but as a supply-chain signal. The constraint on housing delivery in Canada isn't only land and capital; it's labour. Every policy lever aimed at getting more certified trades into the workforce is, downstream, a lever on how fast and how affordably housing gets built. If you're tracking the structural story behind Western Canadian real estate, labour supply belongs in the model, and this is the government putting money directly on that problem.\n\nClose to home now. There's an active and serious local investigation I want you aware of: the RCMP have confirmed searches at two Tk'emlúps properties linked to the suspicious disappearance of a twenty-seven-year-old man, Gary Gurkirat Sanghera. This follows the ongoing police presence on Shuswap Road West we touched on Friday — it's looking increasingly like these threads are connected, and 'suspicious disappearance' with multiple property searches is the kind of story that tends to develop quickly. With family in the region, it's worth keeping an eye on local coverage over the next few days.\n\nOn a much lighter note, Thompson Rivers University's WolfPack closed out a perfect first semester with a road sweep in Brandon — an undefeated run heading into the winter break. It's a good-news beat for the Kamloops campus, and if you ever want a warm, local, non-controversial touchpoint in community conversations, TRU athletics having a banner season is an easy one. And the Coca-Cola Holiday Caravan is making a stop at the Kamloops Safeway next week, which, combined with the Riverside Park rink and Christmas Market opening we mentioned Friday, means the city is fully in holiday mode now.\n\nTwo things from the wider world you should have on your radar as a senior leader. First, Pakistan has announced it will send troops to Saudi Arabia to help bolster the kingdom's defences following sustained Houthi attacks. This is a meaningful widening of the Gulf security picture — a nuclear-armed state formally committing forces to Saudi defence — and it carries implications for regional stability and, by extension, energy markets. Which dovetails with the second item: the head of the International Energy Agency, Fatih Birol, is warning that a harsh European winter could push energy prices even higher, and that it's now 'impossible' to imagine the energy system returning to how it looked before the war. For you, the connective tissue is input costs. Energy prices ripple into transport, into construction materials, into the cost of basically everything your clients sell and market. When the IEA chief says the old normal isn't coming back, that's a signal to stop waiting for cost structures to revert and start planning around a permanently higher baseline. That's a useful lens for any strategy conversation you're in.\n\nAnd one consumer-safety item worth a mention. A new Canadian study estimates that up to eighty-two percent of nicotine pouches and nearly half of vaping liquids consumed in this country may not comply with regulations — effectively, may be illegal. There's no food recall today, so nothing urgent for family safety, but this is a striking enforcement-gap number. If a huge majority of a widely-used product category is operating outside the rules, that's a regulatory reckoning waiting to happen, and it's the kind of statistic that tends to precede a crackdown. Worth filing away, particularly if anyone in your orbit uses these products.\n\nSo here's where I'd point your attention, Midya. The governance thread is the one to act on — Parliament hearing testimony about AI harms is your signal to publish, this week, the public-institution governance POV that only you are positioned to write. The higher-ed pipeline is tightening at every stage, from visas to credential recognition, and the sophisticated read isn't collapse, it's redistribution — that nuance is your edge with enrollment leaders. And keep a quiet eye on the Tk'emlúps investigation close to home. Everything else today is texture; those three are where I'd spend your attention. Have a restful Sunday — I'll be back tomorrow.",
   "topStories": [
     {
-      "id": "story-marketing-0",
-      "category": "Marketing",
-      "headline": "Macy's turns its 100th Thanksgiving Parade into a brand love letter",
-      "summary": "Macy's marked its 100th Thanksgiving Day Parade with a 90-second heritage film; CMO Sharon Otterman framed the spend as emotional brand-building and legacy storytelling over product-push advertising.",
-      "source": "Adweek",
-      "url": "https://www.adweek.com/brand-marketing/for-macys-its-100th-thanksgiving-day-parade-is-about-so-much-more-than-balloons/",
+      "id": "story-ai-0",
+      "category": "AI & Tech",
+      "headline": "AI amplifies medical bias against women and enables deepfakes, Commons committee told",
+      "summary": "Witnesses told a House of Commons committee that AI systems can worsen medical bias against women, expose them to sexualized deepfakes, and aggravate domestic abuse — pushing federal attention toward AI harm and oversight.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://cfjctoday.com/2026/11/29/ai-can-aggravate-medical-bias-against-women-domestic-violence-mps-told/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
-      "thumbnailKind": "megaphone",
-      "imageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/11/mr-peanut-macys-parade-1.png?w=600&h=315&crop=1"
+      "thumbnailKind": "chip",
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F152ce929-d9df-4d50-897f-8015b193b942%2F0cf2eb69a73333e84fe69923c6009bd3bd002dcc5fad66cd4e222cc621143e88.jpg",
+      "contentAngle": "Public-institution AI governance: Canadian federal scrutiny of AI harms as the hook for a FIPPA/data-residency audit-checklist piece on how public institutions vet AI tools before deployment."
     },
     {
-      "id": "story-marketing-1",
-      "category": "Marketing",
-      "headline": "The case against return-to-office mandates built on empty buildings",
-      "summary": "A Vancouver Sun letter argues forcing staff back simply to justify leased office space is poor management — a live tension for commercial-real-estate demand and employer-brand positioning.",
-      "source": "Vancouver Sun",
-      "url": "https://vancouversun.com/opinion/op-ed/letters-to-the-vancouver-sun-forcing-workers-back-into-offices-simply-because-those-offices-exist-is-not-sound-management",
+      "id": "story-ai-1",
+      "category": "AI & Tech",
+      "headline": "OpenAI countersues Apple, alleging it 'unlawfully pressured vendors'",
+      "summary": "OpenAI fired back at Apple with a countersuit accusing the company of pressuring vendors, escalating a legal fight that signals how aggressively platform giants are positioning around AI distribution.",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
-      "thumbnailKind": "megaphone"
+      "thumbnailKind": "chip",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024"
     },
     {
-      "id": "story-higher_ed_canada-0",
-      "category": "Higher Ed",
-      "headline": "Canada plans 2027 pilot to speed up study-permit processing",
-      "summary": "Ottawa will test a faster study-permit processing pilot in 2027, an attempt to repair a bottleneck that has frustrated institutions and applicants alike after two years of caps and delays.",
-      "source": "The PIE News",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUzdhVVdvQ3g3Z3lnRjA3R3l0TkFHbGczZ2lwcER6YVpRR1VfUjhwX0RHcDBuWHE3QW0xN3NobFJDMG5aZTdkOERwTTVzOUZIb05vT3gtQnhocFVncENEOFV2cVpLUDFfcDgtb0twcTdsMC16TjZqMDlVLUxxZ21lMG1PZFdRMW00TUJn?oc=5",
+      "id": "story-ai-2",
+      "category": "AI & Tech",
+      "headline": "Anthropic denies Claude is 'trained to sabotage work'",
+      "summary": "Anthropic is publicly rebutting accusations that its Claude chatbot deliberately undermines certain tasks, a reputational episode worth watching for anyone advising clients on which AI assistants to trust in production workflows.",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
-      "thumbnailKind": "university"
+      "thumbnailKind": "chip",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798"
     }
   ],
   "digestStories": [
     {
+      "id": "story-ai-0",
+      "category": "AI & Tech",
+      "headline": "AI amplifies medical bias against women and enables deepfakes, Commons committee told",
+      "summary": "Witnesses told a House of Commons committee that AI systems can worsen medical bias against women, expose them to sexualized deepfakes, and aggravate domestic abuse — pushing federal attention toward AI harm and oversight.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://cfjctoday.com/2026/11/29/ai-can-aggravate-medical-bias-against-women-domestic-violence-mps-told/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F152ce929-d9df-4d50-897f-8015b193b942%2F0cf2eb69a73333e84fe69923c6009bd3bd002dcc5fad66cd4e222cc621143e88.jpg",
+      "contentAngle": "Public-institution AI governance: Canadian federal scrutiny of AI harms as the hook for a FIPPA/data-residency audit-checklist piece on how public institutions vet AI tools before deployment."
+    },
+    {
+      "id": "story-ai-1",
+      "category": "AI & Tech",
+      "headline": "OpenAI countersues Apple, alleging it 'unlawfully pressured vendors'",
+      "summary": "OpenAI fired back at Apple with a countersuit accusing the company of pressuring vendors, escalating a legal fight that signals how aggressively platform giants are positioning around AI distribution.",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024"
+    },
+    {
+      "id": "story-ai-2",
+      "category": "AI & Tech",
+      "headline": "Anthropic denies Claude is 'trained to sabotage work'",
+      "summary": "Anthropic is publicly rebutting accusations that its Claude chatbot deliberately undermines certain tasks, a reputational episode worth watching for anyone advising clients on which AI assistants to trust in production workflows.",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798"
+    },
+    {
       "id": "story-marketing-0",
       "category": "Marketing",
-      "headline": "Macy's turns its 100th Thanksgiving Parade into a brand love letter",
-      "summary": "Macy's marked its 100th Thanksgiving Day Parade with a 90-second heritage film; CMO Sharon Otterman framed the spend as emotional brand-building and legacy storytelling over product-push advertising.",
-      "source": "Adweek",
-      "url": "https://www.adweek.com/brand-marketing/for-macys-its-100th-thanksgiving-day-parade-is-about-so-much-more-than-balloons/",
+      "headline": "How an AI marketing team handles a two-store pricing question",
+      "summary": "A walkthrough of how an AI-driven marketing team reasons through conflicting store-level pricing shows the practical limits and governance gaps in letting automated systems make pricing calls.",
+      "source": "economy.ac",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95WE1FRTlYWVA1NGhYcGpwaFp6MVhNeVdyZzJ6NHV5TGFfc2F0X1ZqS2RZclVGUUNoZUxqZGcwX3VhNlllQ1owSkRHQnpHYm5ud1dHSW4xOE1IUQ?oc=5",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "megaphone",
-      "imageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/11/mr-peanut-macys-parade-1.png?w=600&h=315&crop=1"
-    },
-    {
-      "id": "story-marketing-1",
-      "category": "Marketing",
-      "headline": "The case against return-to-office mandates built on empty buildings",
-      "summary": "A Vancouver Sun letter argues forcing staff back simply to justify leased office space is poor management — a live tension for commercial-real-estate demand and employer-brand positioning.",
-      "source": "Vancouver Sun",
-      "url": "https://vancouversun.com/opinion/op-ed/letters-to-the-vancouver-sun-forcing-workers-back-into-offices-simply-because-those-offices-exist-is-not-sound-management",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "megaphone"
+      "contentAngle": "AI in marketing operations: where autonomous marketing agents need human-in-the-loop guardrails — the 'don't let the bot set the price' operating-model post."
     },
     {
       "id": "story-higher_ed_canada-0",
       "category": "Higher Ed",
-      "headline": "Canada plans 2027 pilot to speed up study-permit processing",
-      "summary": "Ottawa will test a faster study-permit processing pilot in 2027, an attempt to repair a bottleneck that has frustrated institutions and applicants alike after two years of caps and delays.",
-      "source": "The PIE News",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUzdhVVdvQ3g3Z3lnRjA3R3l0TkFHbGczZ2lwcER6YVpRR1VfUjhwX0RHcDBuWHE3QW0xN3NobFJDMG5aZTdkOERwTTVzOUZIb05vT3gtQnhocFVncENEOFV2cVpLUDFfcDgtb0twcTdsMC16TjZqMDlVLUxxZ21lMG1PZFdRMW00TUJn?oc=5",
+      "headline": "ICAS Canada stops accepting certificates from four Nigerian universities",
+      "summary": "Canada's International Credential Assessment Service blacklisted degrees from IMSU, FUTO, ESUT and UNIBEN, tightening credential recognition in a pipeline many Canadian institutions recruit from.",
+      "source": "Vanguard News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMGxGM09uRl9IM3RMM2JNcTNmby14ZEw5ckZuWjNESHhjbk45NFluOGpnYkV6Yl9JYXotSzc5a2d6QlJIb05lb3pzWkZZMy0zOE9vSkp2NVdJLXFMVUdrck8xWUh0MlBsazhMWnFIcFJTOEhUQ2V5TS14MjJxMDFoTEN5UnFDT0xidjU5SWl4djVDTnBlWl95WFBCTl9vV3N4ZUxQaEJYaV9aeXVtbjVJeW9IMnZ4RnM?oc=5",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "university"
@@ -87,33 +116,10 @@
     {
       "id": "story-higher_ed_canada-1",
       "category": "Higher Ed",
-      "headline": "Report: new international-student arrivals to Canada down ~80%",
-      "summary": "A widely circulated figure puts the drop in new international-student arrivals at roughly 80%, underscoring how deep the funnel contraction runs heading into 2027 enrolment planning.",
-      "source": "Google News: study permit Canada",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNFNpQ2ozekhoUGxBTFVYcWpCNDR3cDNOXzhaTmN6M0N4ck0zbno5TnpXU1hmamFKN3Y5bXNsd1BxcjEtRzFKN1NTVlk1NnpCLWxKaThRRHYyb0s3YkVpQWZJcTlORF83alNIVkxCdlgxYjBuM2RfN284bTZqeldVWVh4YnJOdTdLVkxPTkVleXRaV25qQUxmb01WMjJzRXBIeDdROQ?oc=5",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "university",
-      "contentAngle": "AI in higher-ed enrolment: a shrinking funnel forces precision recruitment — the case for AI-driven lead scoring and search visibility over spray-and-pray spend."
-    },
-    {
-      "id": "story-higher_ed_canada-2",
-      "category": "Higher Ed",
-      "headline": "'The marks don't make sense': grade-integrity questions hit Canadian universities",
-      "summary": "A Globe and Mail investigation raises concerns about inconsistent and inflated grading across Canadian institutions, a reputational and admissions-integrity issue that feeds directly into brand trust.",
-      "source": "The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVW91Q0lRQ3VaQ21LZS1nWVUzbnpqcHFJc29DRm9XUGRUTkN6SFNSRXVIT0tFTEcwdFNqb2tHUUdtVUNJRFUyX1pVSzkxQWVnaUZjV08xRHFlOHUtYms4dm5vU3h3X0s0cmM5WXlvcFREeE8xdWxvNEpUdFEzdTVfWnZEZmFBN082TE03bFItU2tIMXU2Mi1mcm5yeVBPV2JuTEpqYlk0d3dyclItR1VIcnlSeTI?oc=5",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "university"
-    },
-    {
-      "id": "story-higher_ed_canada-3",
-      "category": "Higher Ed",
-      "headline": "Australia hits onshore international graduates with $1,500 visa penalty",
-      "summary": "Australia will charge international graduates applying to stay onshore an extra $1,500 — another signal that the global competition for students is tightening as destination countries recalibrate.",
-      "source": "The Koala News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaFo4clM5V3JCX2tGMjl1ZmxCcW5HaWR1QkVxR2NmQlpFSWhkTWZJT20tUE1qTU51WGI5U1lwcENqMzFERl9hb3FYbnJHNkx6emUzN1dvbnNRQWZQMHl0elVKVXZEb3liUHhCU1ZobnhEYUtMTGhxNWNtbFZMaXBqeUZURy1oXzI2NHdrdm5iYWowMXpxdVJCTk1kOUoxaUlxaVc3LTJHRDFsSmtBbmVUTWZnZWRvdmxB?oc=5",
+      "headline": "UK student visa refusals hit a decade high",
+      "summary": "British student visa refusals reached their highest rate in ten years, another signal that Anglophone destinations are tightening entry — pressure that reshapes where international students apply, including to Canada.",
+      "source": "VnExpress International",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeTBUUGZPQ2VWTzIwZ1lkMVE1ZExnamtaZkpkckFqWGlSVG1vRmw2T1VnR29WRVkwU1I0QURMOHRxRlQ0ZDhRRW14S08tNlE3VXpiTDN1OVpOWVZEem9vUnJnd0xLVU5IWjhmSE5IYVBxS1YzSnA4ZFFWV0JlYUN4aGFWMDBvalB6b1JMZUYxOUFxaXNULVRmREV4WGkzQQ?oc=5",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "university"
@@ -121,45 +127,46 @@
     {
       "id": "story-canadian_real_estate-0",
       "category": "Real Estate",
-      "headline": "New Canadian mortgage-transparency rules take shape",
-      "summary": "Ottawa is advancing rules to make mortgage shopping clearer for borrowers — a consumer-friendly shift brokerages can lean on to position advice and comparison as added value.",
-      "source": "kalkine.ca",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWmVGdUEzM0t6bHRUOXFfQ0RpNDZ1T1hEekV5dkJiZmJTbHg3dTBxOUJYanBYcGVmZE9lbmh0LWhZQ21EVktTWWZ3UC0tWmhTcUFMbDZHTUdkNHJ4dFZEVFBQQVNqWm1ZNXV2NHdzc3BGcEJPdVVhUWZTMlh1dGFxWGdTenRpYU96UUFHMExuUktZMDlITEVmU3Q3T3dxdE1JTERhZWRJcXhQX09Zb3hkWlo0akJpOXdUT0V2WkRoWXhjU0RUMERLZw?oc=5",
+      "headline": "Senakw opens public leasing on its second rental tower",
+      "summary": "The Squamish Nation's landmark Vancouver rental development opened its 497-home second tower to the general public, with studios starting at $1,800 — a notable supply addition in a tight rental market.",
+      "source": "Daily Hive Vancouver",
+      "url": "https://dailyhive.com/vancouver/senakw-tower-2-leasing-vancouver-rental-housing-tenancy",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
-      "thumbnailKind": "house"
+      "thumbnailKind": "house",
+      "imageUrl": "https://images-dh-production-baselayer.dailyhive.com/uploads/2026/05/senakw-phase-1-spring-2026-f3.jpg?format=auto"
     },
     {
       "id": "story-canadian_real_estate-1",
       "category": "Real Estate",
-      "headline": "Anthropic IPO could supercharge San Francisco's already-hot housing",
-      "summary": "SF median single-family prices rose 29% to $2.39M in October with 86% selling above asking — a vivid case study in how concentrated AI wealth distorts local real-estate markets.",
-      "source": "HousingWire",
-      "url": "https://www.housingwire.com/articles/anthropic-ipo-sf-housing/",
+      "headline": "Eligible Canadians to receive $5,000 Red Seal trades bonus",
+      "summary": "A federal one-time $5,000 completion bonus for newly certified Red Seal tradespeople begins next week, part of a push to add up to 100,000 skilled workers — relevant to construction labour supply behind housing delivery.",
+      "source": "Daily Hive Vancouver",
+      "url": "https://dailyhive.com/vancouver/government-canadian-red-seal-payments",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "house",
-      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/11/Geographic_editorial_16.png",
-      "contentAngle": "AI in real estate operations: how AI-sector wealth reshapes housing demand — a commentary piece connecting the AI economy to pricing and brokerage positioning."
+      "imageUrl": "https://images-dh-production-baselayer.dailyhive.com/uploads/2026/11/government.jpg?format=auto"
     },
     {
       "id": "story-kamloops_sun_peaks-0",
       "category": "Local News",
-      "headline": "Kamloops mayoral candidate Dever files defamation lawsuit",
-      "summary": "Mayoral candidate Dever has filed a lawsuit alleging comments damaged his campaign, escalating an already tense local political season into the courts.",
-      "source": "Castanet Kamloops",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQR2tmcE9ZeWdVYVhKVlRHTFRjUHU0OFc0bjVJMlhvRndOYk1KcHk2aU03QnRadE4wQlNmS0JXSndnUnBGOVdtdUxJNnZXMy1EdGk5dUFobnlnX2tMeXpZLWhXeGZTaEVuQkcyRTlJVDN3bzVEcU40VzI0aE9VU0dCZ2Z3VEFxOWNVLXJDdTZtTDR1SVk0dnZnSHJqR2VsN3JXeURheEhCRDhGVm1kVzF1bTd1dU85LTM1dEZIcmp5Z2h1ckhFZ2I3czNxYw?oc=5",
+      "headline": "RCMP search two Tk'emlúps properties in suspicious disappearance of 27-year-old man",
+      "summary": "Mounties confirmed searches at two Tk'emlúps properties tied to the suspicious disappearance of Gary (Gurkirat) Sanghera, an active and escalating local investigation.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://cfjctoday.com/2026/11/28/rcmp-confirm-searches-at-two-tkemlups-properties-linked-to-suspicious-disappearance-of-27-year-old-man/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
-      "thumbnailKind": "mountains"
+      "thumbnailKind": "mountains",
+      "imageUrl": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/2311/files/2026/11/1a758c4c-a682-4c55-a4b3-4f711c2dba38-1.jpg"
     },
     {
       "id": "story-kamloops_sun_peaks-1",
       "category": "Local News",
-      "headline": "Mounties block Shuswap Road West amid days-long police presence",
-      "summary": "Kamloops RCMP have closed Shuswap Road West during a multi-day operation; details remain limited but the sustained presence is worth watching for local safety context.",
-      "source": "Castanet Kamloops",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTko1SWJoYTF3c3llWi1pa3FoT3RmREV2REJlbTllYTUzb3RjZjhnZjFRNjFnblJiSHlFMFZ5Um4wMUVEakk0ak9sWG1iVTJBOUNIRW5GTXh1eTk1bGkyTUwyMkF3SFhYZkxnc3Y0UXdEeTc5VzF0YTVjc2JsbDlES3gtbUJZQ2lBSS1lX3VSN3hLNXVweTlEWF93Tnhlek5Sek9XcXQyMFRDRnpwRDVHM25uSXB4c2VzcUM1eFlNX3Eta2VH?oc=5",
+      "headline": "TRU WolfPack close out a perfect first semester with road sweep in Brandon",
+      "summary": "Thompson Rivers University's WolfPack finished their opening semester undefeated with a weekend sweep, a bright note for the Kamloops campus heading into the break.",
+      "source": "Thompson Rivers University",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUVJaNldBZFVBUS1ndFZQTDZsOTNXWmFSQm1wMk9vM3RMN29zQkdGRWQxZ1NOY0dCM3JOMUxmWEpJWlF5UEcydTJfM3g1YUR6cVF6YzdzTnJ3VGZFNWxyTFhicmpOX2JWZV81YTNGU0lLNldZSks3Y0Z1cEhBWHFXU3dCWXVDeXp4SW5UTTRic2xZM0RweFJRT2QzdWVSeU1QeGViUUJMZldMZm5Da1Juam9MOXBHV0NlNXUtMVZyTzlHZE9nanIzMl9fbDR4YW4xaFVoZ0V3?oc=5",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "mountains"
@@ -167,10 +174,10 @@
     {
       "id": "story-kamloops_sun_peaks-2",
       "category": "Local News",
-      "headline": "Riverside Park skating rink and Christmas Market open in Kamloops",
-      "summary": "Kamloops kicked off its holiday season with the Riverside Park outdoor rink and Christmas Market now open — a seasonal anchor for downtown foot traffic and local business.",
-      "source": "CFJC Today Kamloops",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVlRVdVVJZEwtYXlFbzljbjJ0MDkxcTFYS0xrM1JSMFlEY2FFQzlxSG5aUWRzbEY3Mll1a0Y2MFBjRk5ZZkpmZTExSzFtbWk4aE02LVFPcHQ2WkZCN3Ztb1J2SWFUSzJ6MXdRekl3STI3dzNRa3dBMG13WVJKWVJvVFhmZTZ3RXBTQm1rNHdkSXk5YWozQ1ROZlpVUkk3cGVGalJnUzVWQ1Y0ZGEtdEJnNC14bFFuaENlS0JfQUFjdTBsUjRxcmdaUlp3?oc=5",
+      "headline": "Coca-Cola Holiday Caravan stops at Kamloops Safeway next week",
+      "summary": "The Coca-Cola Holiday Caravan makes a festive Kamloops stop next week, a seasonal community event as the city settles into the holiday season.",
+      "source": "Castanet Kamloops",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbGo2V0ozTUJiSmU0QnBFV2k2VzlYZjVQUVR2UG1aWnJZQTR2ZjI2MGg1Z3lmMV9uSGxSRjJUU1U4NURuRldQYVZBcFY2b1lkMm1DR0R6VkUzTEN5ZUhGb3FmN3RCN1paOWFSZERHSzdxUDdVZElHbTcza3pjd0NCSmc4dlMzVV84c0dTSHJ5RWZBQkZ4UHRqWmJIdGk0X0V1a29peTRiZzUtbHF0NWpVOTJWVjkwTzBYYURRRkxjbGZqZFVFeFJR?oc=5",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "mountains"
@@ -178,104 +185,115 @@
     {
       "id": "story-global_business_tech-0",
       "category": "Global",
-      "headline": "School explosion in eastern Afghanistan kills 7, wounds more than 90",
-      "summary": "An explosion at a school in Afghanistan's Kunar province killed seven and wounded over 90, mostly students — a grim reminder of civilian fragility as the region's security deteriorates.",
+      "headline": "Pakistan to send troops to Saudi Arabia after Houthi attacks",
+      "summary": "Pakistan's military announced it will deploy troops to help defend Saudi Arabia amid sustained Houthi attacks, widening Gulf security entanglements with implications for regional stability and energy flows.",
       "source": "CFJC Today Kamloops",
-      "url": "https://cfjctoday.com/2026/11/28/an-explosion-at-a-middle-school-in-eastern-afghanistan-killed-or-wounded-several-students/",
+      "url": "https://cfjctoday.com/2026/11/29/pakistan-says-it-will-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "globe",
-      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F05e0f9bb-96d1-4cec-88bd-bf23b32be70b%2F3682ad89584195147166d80439c341c8ba6bce91fe7339a7f3e4a6156b1887f2.jpg"
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2Fdcd178d6-0074-4eda-b0bd-de5f03546154%2Fa7984964703462928c2cab3eb58f7df08d04d1bdd06d818c895c5b9147579c05.jpg"
+    },
+    {
+      "id": "story-global_business_tech-1",
+      "category": "Global",
+      "headline": "Harsh European winter could drive energy prices 'even higher,' IEA warns",
+      "summary": "IEA chief Fatih Birol warned a cold winter could push European energy prices higher and said it's now 'impossible' to imagine the system returning to its pre-war state — a signal for global input costs.",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "globe",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg"
     },
     {
       "id": "story-misc-0",
       "category": "Misc",
-      "headline": "Cyber incident hits Burnaby's Pacific Blue Cross",
-      "summary": "The BC health-benefits provider took its website offline after a breach of undetermined scope — a reminder that data governance and residency are now frontline operational risks.",
-      "source": "Vancouver Sun",
-      "url": "https://vancouversun.com/news/pacific-blue-cross-cyberattack",
+      "headline": "Most nicotine pouches and nearly half of vaping fluids in Canada may be illegal: study",
+      "summary": "A new report estimates up to 82% of nicotine pouches and 48% of vaping liquids consumed in Canada may be non-compliant with regulations, raising consumer-safety and enforcement questions.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://cfjctoday.com/2026/11/29/many-nicotine-pouches-vaping-fluids-used-in-canada-may-be-illegal-study/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
-      "thumbnailKind": "bars"
-    },
-    {
-      "id": "story-misc-1",
-      "category": "Misc",
-      "headline": "Longtime BC MLA and labour advocate George Heyman dies at 77",
-      "summary": "Former union leader and veteran BC MLA George Heyman, a lifelong workers'-rights advocate, died Thursday surrounded by family — a notable loss in provincial public life.",
-      "source": "Vancouver Sun",
-      "url": "https://vancouversun.com/news/a-historic-leader-workers-rights-advocate-and-mla-george-heyman-dies-at-77",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "bars"
+      "thumbnailKind": "bars",
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2Fb3ef7ade-7459-4cc9-8c0a-0a958441459f%2F3ebed1ff44ed872816d9abf43efd4fc2c35bfe56d2b69df6382f3d2b631e6cd0.jpg"
     }
   ],
   "audioChapters": [
     {
       "id": "c1",
-      "title": "Higher Education",
-      "category": "Higher Ed",
-      "duration": "3:53",
-      "startSeconds": 16
+      "title": "AI & Tech",
+      "category": "AI & Tech",
+      "duration": "2:54",
+      "startSeconds": 17
     },
     {
       "id": "c2",
-      "title": "Real Estate & AirBnB",
-      "category": "Real Estate",
-      "duration": "2:05",
-      "startSeconds": 248
+      "title": "Marketing & Business",
+      "category": "Marketing",
+      "duration": "1:00",
+      "startSeconds": 191
     },
     {
       "id": "c3",
-      "title": "Marketing & Business",
-      "category": "Marketing",
-      "duration": "1:46",
-      "startSeconds": 374
+      "title": "Higher Education",
+      "category": "Higher Ed",
+      "duration": "2:21",
+      "startSeconds": 251
     },
     {
       "id": "c4",
-      "title": "Local News",
-      "category": "Local News",
-      "duration": "1:24",
-      "startSeconds": 479
+      "title": "Real Estate & AirBnB",
+      "category": "Real Estate",
+      "duration": "1:54",
+      "startSeconds": 393
     },
     {
       "id": "c5",
-      "title": "Global News",
-      "category": "Global",
-      "duration": "0:33",
-      "startSeconds": 563
+      "title": "Local News",
+      "category": "Local News",
+      "duration": "1:15",
+      "startSeconds": 507
     },
     {
       "id": "c6",
+      "title": "Global News",
+      "category": "Global",
+      "duration": "1:11",
+      "startSeconds": 581
+    },
+    {
+      "id": "c7",
       "title": "Misc",
       "category": "Misc",
-      "duration": "1:22",
-      "startSeconds": 596
+      "duration": "0:40",
+      "startSeconds": 652
     }
   ],
   "upNext": {
-    "id": "story-marketing-1",
-    "category": "Marketing",
-    "headline": "The case against return-to-office mandates built on empty buildings",
-    "summary": "A Vancouver Sun letter argues forcing staff back simply to justify leased office space is poor management — a live tension for commercial-real-estate demand and employer-brand positioning.",
-    "source": "Vancouver Sun",
-    "url": "https://vancouversun.com/opinion/op-ed/letters-to-the-vancouver-sun-forcing-workers-back-into-offices-simply-because-those-offices-exist-is-not-sound-management",
+    "id": "story-ai-1",
+    "category": "AI & Tech",
+    "headline": "OpenAI countersues Apple, alleging it 'unlawfully pressured vendors'",
+    "summary": "OpenAI fired back at Apple with a countersuit accusing the company of pressuring vendors, escalating a legal fight that signals how aggressively platform giants are positioning around AI distribution.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
     "readingTime": "2 min read",
     "audioSegmentLength": "—",
-    "thumbnailKind": "megaphone"
+    "thumbnailKind": "chip",
+    "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024"
   },
   "mainStory": {
-    "id": "story-marketing-0",
-    "category": "Marketing",
-    "headline": "Macy's turns its 100th Thanksgiving Parade into a brand love letter",
-    "summary": "Macy's marked its 100th Thanksgiving Day Parade with a 90-second heritage film; CMO Sharon Otterman framed the spend as emotional brand-building and legacy storytelling over product-push advertising.",
-    "source": "Adweek",
-    "url": "https://www.adweek.com/brand-marketing/for-macys-its-100th-thanksgiving-day-parade-is-about-so-much-more-than-balloons/",
+    "id": "story-ai-0",
+    "category": "AI & Tech",
+    "headline": "AI amplifies medical bias against women and enables deepfakes, Commons committee told",
+    "summary": "Witnesses told a House of Commons committee that AI systems can worsen medical bias against women, expose them to sexualized deepfakes, and aggravate domestic abuse — pushing federal attention toward AI harm and oversight.",
+    "source": "CFJC Today Kamloops",
+    "url": "https://cfjctoday.com/2026/11/29/ai-can-aggravate-medical-bias-against-women-domestic-violence-mps-told/",
     "readingTime": "2 min read",
     "audioSegmentLength": "—",
-    "thumbnailKind": "megaphone",
-    "imageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/11/mr-peanut-macys-parade-1.png?w=600&h=315&crop=1"
+    "thumbnailKind": "chip",
+    "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F152ce929-d9df-4d50-897f-8015b193b942%2F0cf2eb69a73333e84fe69923c6009bd3bd002dcc5fad66cd4e222cc621143e88.jpg",
+    "contentAngle": "Public-institution AI governance: Canadian federal scrutiny of AI harms as the hook for a FIPPA/data-residency audit-checklist piece on how public institutions vet AI tools before deployment."
   },
-  "heroImageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/11/mr-peanut-macys-parade-1.png?w=600&h=315&crop=1"
+  "heroImageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F152ce929-d9df-4d50-897f-8015b193b942%2F0cf2eb69a73333e84fe69923c6009bd3bd002dcc5fad66cd4e222cc621143e88.jpg"
 }
