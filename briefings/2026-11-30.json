@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 2,
+  "date": "Monday, November 30, 2026",
+  "dateIso": "2026-11-30",
+  "greeting": "Good morning, Midya",
+  "totalDuration": "14:21",
+  "currentTime": "0:00",
+  "remaining": "14 min total",
+  "hookCopy": "Good morning, Midya.",
+  "digestIntro": "Today's through-line is the same one Midya has been building her whole thesis around: AI is quietly moving from a production tool to a decision-maker — and the institutions she sells into aren't governing it. A Korean business piece argues AI is now choosing brands on consumers' behalf, which is the sharpest framing yet for her AI Search Readiness product; the College Board AI hack and California's AI-doctor ban both show what happens when AI enters regulated, data-sensitive environments without a governance layer — exactly her public-institution lens. On the watchlist, Capilano settling a labour agreement is the kind of operational stability signal worth noting in a BC post-secondary market that's otherwise under enrollment strain.",
+  "digestReadingTime": "8 min read",
+  "whyItMatters": "Today's through-line is the same one Midya has been building her whole thesis around: AI is quietly moving from a production tool to a decision-maker — and the institutions she sells into aren't governing it. A Korean business piece argues AI is now choosing brands on consumers' behalf, which is the sharpest framing yet for her AI Search Readiness product; the College Board AI hack and California's AI-doctor ban both show what happens when AI enters regulated, data-sensitive environments without a governance layer — exactly her public-institution lens. On the watchlist, Capilano settling a labour agreement is the kind of operational stability signal worth noting in a BC post-secondary market that's otherwise under enrollment strain. International-student supply keeps tightening (Nigerian credential access cut), reinforcing why higher-ed clients need defensible recruitment strategy, not volume bets. And the Kamloops missing-man case has escalated to homicide detectives — close to home, worth tracking.",
+  "audioUrl": "https://umidya.github.io/daily-news/audio/2026-11-30.mp3",
+  "audioDurationSeconds": 861,
+  "audioScript": "Good morning, Midya. It's Monday, November thirtieth, twenty twenty-six — the last day of the month, and a good moment to look at where the threads you've been tracking all fall are actually heading. Today's briefing is anchored by one idea you've been circling for a year: AI is quietly moving from something people use to something that decides. Let's get into it.\n\nLet's start with the watchlist, and a quieter but genuinely meaningful item out of the BC post-secondary sector. Capilano University and MoveUP, the union representing a chunk of its staff, have ratified a new collective agreement. On the surface this reads like routine labour news, but step back and consider the context. BC's public universities are operating in a tightening environment — international enrollment is down, provincial funding is under pressure, and labour relations have been a live flashpoint across the sector. A ratified agreement is an operational stability signal. It takes a source of disruption off the table heading into the winter and spring recruitment and planning cycles. For anyone tracking how BC institutions are navigating this squeeze, Capilano quietly settling with its staff union — rather than heading into a protracted dispute — is the kind of detail that tells you more about an institution's internal footing than any press release about enrollment targets. Worth filing as a marker of relative steadiness in a sector where steadiness is in short supply right now.\n\nNow to the theme of the day. There's a piece out of the Korean business press this morning with an unglamorous headline but a very sharp idea underneath it. The argument is this: as AI agents increasingly choose brands and products on consumers' behalf, the entire grammar of marketing has to change. Companies have spent decades optimizing for human attention — the clever headline, the emotional hook, the brand moment. But when the thing deciding what to recommend is a machine, sifting structured information and making a shortlist before a human ever sees it, the optimization target moves. You're no longer trying to win a person's glance; you're trying to survive the agent's filter.\n\nMidya, this is the clearest third-party articulation I've seen of exactly what your AI Search Readiness work is about. The practical question for any brand becomes: when an AI assistant is asked to recommend a university program, a realtor, a service — does your organization even make the shortlist, and if so, on what basis? Most organizations have no idea. They've never audited it. They assume their SEO ranking or their ad spend protects them, but AI selection operates on different signals: how clearly and consistently your information is structured, how well it's represented in the sources these models trust, whether your claims are verifiable in machine-readable form. There's a strong piece of thought leadership here for you — the reframe from 'optimizing for human attention' to 'optimizing for AI selection,' and the audit that asks a client bluntly: does your brand survive the agent's shortlist? That's a post, and arguably a product one-pager.\n\nRelated, and reinforcing the same shift, Adweek is running an analysis on how AI is pushing enterprise technology companies to advertise to everyone. The old enterprise model sold sophisticated tools to a narrow set of expert buyers. But tools like Claude and the new generation of AI builders mean non-experts can now create and build things that used to require specialists. So enterprise tech firms are suddenly mass-marketing to a vastly wider audience of amateur builders. It's a small story with a big implication: AI is democratizing who the buyer is, which scrambles decades of B2B marketing strategy. If you're advising anyone selling complex tools or services, the buyer persona you built two years ago may already be obsolete.\n\nAnd one more AI item, this time from the governance side, which I want to flag because it maps directly onto your public-institution lens. STAT News ran an opinion piece arguing that California is wrong to ban AI doctors outright, and should instead follow Utah's model of a supervised, carefully-bounded experiment. Now, you're not in healthcare — but the shape of this debate is exactly the shape of the debate coming for every public institution you work with. The two poles are: ban it entirely, or let it run with no guardrails. Both are failures of governance. The defensible middle — a bounded, monitored, accountable deployment with clear rules about data, oversight, and liability — is precisely the position you've been building your Public-Institution Governance Lens around. When a university or a public agency asks 'should we deploy this AI tool or not,' the sophisticated answer is almost never yes-or-no; it's 'here are the conditions under which yes is defensible.' This California-versus-Utah framing is a clean analogy you could borrow to make that point to a higher-ed or public-sector audience.\n\nStaying close to that theme, let's talk marketing, because the AI-versus-human tension is playing out loudly this holiday season. Adweek's creativity column reports that the holiday ad rush actually exposed real consumer disdain for AI-made advertising. Brands keep experimenting with AI-generated creative, and audiences keep recoiling from it — the divide between human-made and machine-made work is widening, not closing. This matters for how you counsel clients. The hype narrative says AI will replace creative production wholesale. The data from the field says consumers can often tell, and they don't like it. The nuanced advisory position — and it's a credible one for you — is that AI belongs in the plumbing: the research, the variant testing, the personalization, the production grunt-work. But the emotional, brand-defining creative is still a place where visible AI fingerprints cost you trust. That's not an anti-AI position; it's a disciplined one, and it's exactly the kind of defensible take that separates a thoughtful advisor from a vendor.\n\nSecond marketing item, a sobering one about the media business itself. Adweek notes Disney is cutting staff even as it posted strong results. When a company that's performing well is still shedding people, that tells you the structural pressure on the television and ad-supported media model is real and ongoing. For anyone planning media budgets or thinking about where audiences actually are, the takeaway is that the traditional TV ecosystem is contracting even in good quarters — the ground keeps shifting under where attention lives.\n\nAnd third, a useful tactical reminder from Marketing Dive on reaching Gen Z and Gen Alpha. The core insight: stop trying to interrupt them, and instead join conversations they're already having. It's not a new idea, but it's a durable one, and it pairs nicely with the AI-selection theme — because both are really about meeting audiences on their terms rather than forcing your message into a channel that's stopped working.\n\nNow to higher education, where the international pipeline keeps tightening in ways your clients in that space need to understand. The headline item: a Canadian credential-assessment service has cut off four Nigerian universities, meaning graduates from those institutions face new barriers getting their qualifications recognized for Canadian study and immigration pathways. On its own it's a narrow administrative action. But stack it on everything we've covered recently — the eighty percent drop in new international students, the UK visa refusals at a decade high, Canada's 2027 processing pilot — and the pattern is unmistakable. The era of volume-based international recruitment is over. Supply is being squeezed at the source, and the squeeze is getting more granular, hitting specific countries and specific institutions. The strategic lesson for any higher-ed client is that you cannot build an enrollment plan on raw international numbers anymore. You have to build on defensible, diversified, quality-focused recruitment, and you have to understand the credential and visa chokepoints before they surprise you mid-cycle.\n\nSecond higher-ed item, and it's one I want you to sit with because it feeds your governance work directly: the College Board is investigating an AI-related hack. The details are still thin, but the shape of it is exactly what you've been warning about. Testing bodies, admissions offices, and enrollment systems are rushing to adopt AI tooling, and they are sitting on enormous troves of sensitive student data. When you bolt AI onto a system without a security and governance framework underneath it, you don't just risk a bad recommendation — you risk a breach. This is the uncomfortable truth behind so much of the 'AI in enrollment' enthusiasm: institutions are buying capability faster than they're building control. There's a genuine thought-leadership piece here for you — the governance-audit checklist for any institution deploying AI in admissions or enrollment, framed around FIPPA-grade data handling and BC data residency. 'The breach you didn't see coming is the one your AI vendor caused' is a headline that would land.\n\nAnd a lighter third item showing where edtech money is actually flowing: Inside Higher Ed profiles Simple Syllabus, a company now serving more than six hundred institutions, riding the wave of syllabus-transparency laws. It's a small reminder that in higher ed, compliance mandates create markets. Where there's a new transparency or accountability requirement, there's a vendor monetizing it — and often the institution pays rather than builds. Worth keeping in view as AI governance requirements start creating their own compliance-driven vendor markets.\n\nOn to real estate, where today's items are more about advisory discipline than breaking news. HousingWire has a sharp piece on the mortgage lock-in trap. The conventional wisdom is that if you're sitting on a low rate, you should cling to it at all costs. The more sophisticated framing: price the whole move, not one loan. A family thinking about keeping their low-rate home as a rental and buying a new one needs to model the entire transaction — what the next mortgage costs, and how much cash is actually left after closing — not just mourn the rate they're giving up. This is exactly the kind of nuance that separates a good brokerage conversation from a lazy one, and it's relevant framing for anyone in your orbit advising move-up buyers.\n\nAnd a second industry item: HousingWire reports builders are facing a smaller pool of genuinely ready buyers. The challenge has shifted from generating demand to converting a shrinking set of qualified purchasers. Affordability and rate pressure have thinned the ranks of people who can actually close. For the real-estate lane of your practice, the operational implication is clear — marketing spend aimed at 'awareness' is less valuable than tooling and process that identify and convert the fewer, qualified buyers who remain. That's an AI-in-real-estate-operations angle worth developing down the line: using AI not to shout louder, but to find and nurture the needle in a smaller haystack.\n\nClose to home now, and an update on a story we've been following. The disappearance of the twenty-seven-year-old Kamloops man — the one connected to those property searches in Tk'emlúps we covered last week — has escalated. RCMP homicide detectives have now taken over the investigation. That's a significant and sobering shift in how authorities are treating the case. I'll keep tracking it; for now it's simply something to be aware of as it unfolds close to where your family and your work both sit.\n\nAnd finally, a few things from the wider world that a senior leader should have on her radar. First, and tying right back to our AI theme: Nvidia CEO Jensen Huang, having clawed his way back into his job, now faces Capitol Hill. He and the company's general counsel are set for closed-door congressional interviews this week over how Nvidia's AI chips ended up in the hands of a top US geopolitical rival. This is the hardware layer of the AI story, and it matters because the entire AI economy — the tools your clients use, the models reshaping marketing and enrollment — runs on these chips. When the supply and the geopolitics of that hardware come under congressional and export-control scrutiny, it can ripple all the way down to pricing and availability of the AI services everyone's building on. Keep half an eye on it.\n\nSecond, in Europe, Spanish Prime Minister Pedro Sánchez has resigned as leader of the Socialist Party after losing the national election. A leadership transition in one of the EU's major economies is worth noting for anyone watching European political and economic stability heading into next year.\n\nAnd third, a grim humanitarian marker: deaths in the Ebola outbreak in eastern Congo have now reached six thousand, with health workers facing attacks and misinformation undermining the response. It's not a story with a direct line to your work, but it's the kind of unfolding global health crisis a thoughtful leader keeps in view — both for its human toll and as a reminder of how fragile public-health response becomes when trust and information break down.\n\nThat's your Monday briefing, Midya. If there's one thread to pull on this morning, it's the AI-selection idea — the notion that machines are increasingly choosing brands before humans ever weigh in. That's not a trend to watch; it's the foundation under your entire AI Search Readiness offering, and today handed you a crisp way to articulate it. Pair that with the College Board hack as proof that institutions are adopting AI faster than they're governing it, and you've got the two halves of a genuinely strong week of content. Start the month by writing one of them down. I'll be here tomorrow.",
+  "topStories": [
+    {
+      "id": "story-watchlist-0",
+      "category": "Watchlist",
+      "headline": "Capilano University and MoveUP ratify collective agreement",
+      "summary": "Capilano University and its MoveUP staff union have ratified a new collective agreement, settling a key labour relationship at the North Vancouver institution.",
+      "source": "Education News Canada",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcFZVZFV0bmdQb1dBYkF0V0cwMjFDUFhtQ1J5Qm5IM3lzLXdFZXM3Z19heGthRldDLTZxV0pvcDZqdXNBWlloOUV4NHdocTY2SlNpekk1LWE0QzFJakVqX2JQc3BzX3NFcjg5eUJ0QW9WQ29ienJHeXNVbXVxZWZxZ1NRRkZBM1lhRHNseG95SFctcXV5bTJGanFYR2VsM3loM3dOdFo1dHA3UWZJOUdJSzgyZmNDUGFJbUNrODlVRDRtaWF4QmdSN2MzQkFTZVY2YS1Bcm9NNA?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "bars"
+    },
+    {
+      "id": "story-ai-0",
+      "category": "AI & Tech",
+      "headline": "As AI chooses brands for consumers, marketing's 'grammar' must change",
+      "summary": "A Korean business analysis argues that as AI agents increasingly select products on consumers' behalf, brands must rewrite how they structure and surface information to stay visible to machines, not just people.",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA5Sk9wbktWblgwWWZHSm9YcEh3Vld3SU9YcFRwZ1AzV2g2ZXViNkhmS2RMOFloNE9qaHMtZWpkNHVQNUNJcGpKeUxJQQ?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "contentAngle": "AI Search Readiness: the shift from optimizing for human attention to optimizing for AI selection — Midya's 'does your brand survive the agent's shortlist?' audit framing."
+    },
+    {
+      "id": "story-ai-1",
+      "category": "AI & Tech",
+      "headline": "AI pushes enterprise tech to advertise to everyone",
+      "summary": "Adweek argues AI tools like Claude are collapsing the old enterprise-sales model, pushing B2B tech firms toward mass-market advertising as non-experts become buyers and builders.",
+      "source": "Adweek",
+      "url": "https://www.adweek.com/media/adweek-tech-advantage-ai-pushes-enterprise-tech-to-advertise-to-everyone/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/11/GettyImages-2183147109.jpg?w=600&h=315&crop=1"
+    }
+  ],
+  "digestStories": [
+    {
+      "id": "story-watchlist-0",
+      "category": "Watchlist",
+      "headline": "Capilano University and MoveUP ratify collective agreement",
+      "summary": "Capilano University and its MoveUP staff union have ratified a new collective agreement, settling a key labour relationship at the North Vancouver institution.",
+      "source": "Education News Canada",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcFZVZFV0bmdQb1dBYkF0V0cwMjFDUFhtQ1J5Qm5IM3lzLXdFZXM3Z19heGthRldDLTZxV0pvcDZqdXNBWlloOUV4NHdocTY2SlNpekk1LWE0QzFJakVqX2JQc3BzX3NFcjg5eUJ0QW9WQ29ienJHeXNVbXVxZWZxZ1NRRkZBM1lhRHNseG95SFctcXV5bTJGanFYR2VsM3loM3dOdFo1dHA3UWZJOUdJSzgyZmNDUGFJbUNrODlVRDRtaWF4QmdSN2MzQkFTZVY2YS1Bcm9NNA?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "bars"
+    },
+    {
+      "id": "story-ai-0",
+      "category": "AI & Tech",
+      "headline": "As AI chooses brands for consumers, marketing's 'grammar' must change",
+      "summary": "A Korean business analysis argues that as AI agents increasingly select products on consumers' behalf, brands must rewrite how they structure and surface information to stay visible to machines, not just people.",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA5Sk9wbktWblgwWWZHSm9YcEh3Vld3SU9YcFRwZ1AzV2g2ZXViNkhmS2RMOFloNE9qaHMtZWpkNHVQNUNJcGpKeUxJQQ?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "contentAngle": "AI Search Readiness: the shift from optimizing for human attention to optimizing for AI selection — Midya's 'does your brand survive the agent's shortlist?' audit framing."
+    },
+    {
+      "id": "story-ai-1",
+      "category": "AI & Tech",
+      "headline": "AI pushes enterprise tech to advertise to everyone",
+      "summary": "Adweek argues AI tools like Claude are collapsing the old enterprise-sales model, pushing B2B tech firms toward mass-market advertising as non-experts become buyers and builders.",
+      "source": "Adweek",
+      "url": "https://www.adweek.com/media/adweek-tech-advantage-ai-pushes-enterprise-tech-to-advertise-to-everyone/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/11/GettyImages-2183147109.jpg?w=600&h=315&crop=1"
+    },
+    {
+      "id": "story-ai-2",
+      "category": "AI & Tech",
+      "headline": "Opinion: California is banning AI doctors — it should follow Utah's lead",
+      "summary": "A STAT op-ed contends California's move to ban AI clinicians is the wrong governance model, arguing for a supervised-experiment approach instead of a blanket prohibition.",
+      "source": "STAT News",
+      "url": "https://www.statnews.com/2026/11/30/california-ai-doctor-ban-research-doctronic-utah/?utm_campaign=rss",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://www.statnews.com/wp-content/uploads/2026/11/GettyImages-2235980474-645x645.jpg"
+    },
+    {
+      "id": "story-marketing-0",
+      "category": "Marketing",
+      "headline": "Advertising's human vs. AI divide is only getting wider",
+      "summary": "Adweek reports the holiday ad rush exposed real consumer disdain for AI-made creative, as brands keep wrestling with where the technology actually belongs in marketing.",
+      "source": "Adweek",
+      "url": "https://www.adweek.com/creativity/adweek-creativity-advantage-advertisings-human-vs-ai-divide-is-only-getting-wider/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "megaphone",
+      "imageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/11/HumanCraftHolidays.png?w=600&h=315&crop=1"
+    },
+    {
+      "id": "story-marketing-1",
+      "category": "Marketing",
+      "headline": "Disney layoffs amid strong results signal a tough TV market",
+      "summary": "Adweek notes Disney cutting staff despite strong earnings — a sobering sign for the broader television and advertising-supported media business.",
+      "source": "Adweek",
+      "url": "https://www.adweek.com/convergent-tv/adweek-tv-advantage-disney-layoffs-amid-strong-results-are-sobering-for-tv-so-are-billionaire-election-fails/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "megaphone",
+      "imageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/11/Disney-doomsday-2026.jpg?w=600&h=315&crop=1"
+    },
+    {
+      "id": "story-marketing-2",
+      "category": "Marketing",
+      "headline": "How brands can turn consumer moments into stories that resonate",
+      "summary": "Marketing Dive argues winning Gen Z and Gen Alpha means joining conversations they're already having rather than interrupting them with ads.",
+      "source": "Marketing Dive",
+      "url": "https://www.marketingdive.com/spons/how-brands-can-turn-consumer-moments-into-stories-that-resonate/875579/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "megaphone"
+    },
+    {
+      "id": "story-intl_students_canada-0",
+      "category": "Higher Ed",
+      "headline": "Four Nigerian universities lose access to Canadian credential assessment service",
+      "summary": "A credential-assessment body has cut off four Nigerian universities, raising fresh barriers for graduates seeking Canadian study and immigration pathways and further tightening an already-shrinking international pipeline.",
+      "source": "Business Insider Africa",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNTVyaXh5NGFRazdtQjVhSUExT1pYSHE3YmR0SGFqMEtrdzgzRE1vWlRfRzdPZWdyWGUxNFV2VEpIZ2J1X0ZKWnpWS1phQU5ET3lWWGk0WWowbjhVeEl4YTlGSkxLQ2dVeXFRX3J5NVVfWGRWRC01REhmb1NQQV9NMUxUM0QzYW5MUzVmMHVRZ1lEU0taWGlub3JzUU1DUE1weEhLd0JYVXFFbWZkTmdhdVVWRUZHeWpvZUxxNEYtQm4wYk16N1hSVkwwWXNsc1NXWVE?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university"
+    },
+    {
+      "id": "story-intl_students_canada-1",
+      "category": "Higher Ed",
+      "headline": "College Board investigates AI hack",
+      "summary": "The College Board is investigating a security incident involving AI, raising fresh questions about how testing and admissions bodies protect student data as AI tooling spreads.",
+      "source": "Inside Higher Ed",
+      "url": "https://www.insidehighered.com/news/quick-takes/2026/11/30/college-board-investigates-ai-hack",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university",
+      "imageUrl": "https://www.insidehighered.com/sites/default/files/styles/large/public/2026-05/hacking_lock.jpg?itok=yU4Gu34D",
+      "contentAngle": "Public-institution AI governance: when admissions/testing bodies adopt AI without a data-security and FIPPA-grade framework, the breach risk is the story — Midya's governance-audit checklist angle."
+    },
+    {
+      "id": "story-intl_students_canada-2",
+      "category": "Higher Ed",
+      "headline": "The company cashing in on syllabus transparency",
+      "summary": "Inside Higher Ed profiles Simple Syllabus, now serving 600+ institutions as syllabus-transparency laws create a new compliance-driven edtech market.",
+      "source": "Inside Higher Ed",
+      "url": "https://www.insidehighered.com/news/tech-innovation/administrative-tech/2026/11/30/meet-company-cashing-syllabus-transparency",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university",
+      "imageUrl": "https://www.insidehighered.com/sites/default/files/styles/large/public/2026-11/Syllabus_under_light_review.jpg?itok=wEZUm4Np"
+    },
+    {
+      "id": "story-canadian_real_estate-0",
+      "category": "Real Estate",
+      "headline": "Mortgage lock-in: price the whole move, not one loan",
+      "summary": "HousingWire argues families weighing whether to keep a low-rate mortgage and rent out their old home should model the full transaction — the next loan and cash after closing — not just the rate they'd give up.",
+      "source": "HousingWire",
+      "url": "https://www.housingwire.com/articles/mortgage-lock-in-whole-move/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "house",
+      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/11/Featured-image-mortgage-lock-in-whole-move.png"
+    },
+    {
+      "id": "story-canadian_real_estate-1",
+      "category": "Real Estate",
+      "headline": "Builders face a smaller pool of ready buyers",
+      "summary": "HousingWire reports homebuilders are confronting fewer qualified buyers, shifting the challenge from generating demand to converting a shrinking pool of ready purchasers.",
+      "source": "HousingWire",
+      "url": "https://www.housingwire.com/articles/who-buys-new-homes/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "house",
+      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/11/demand-data_hero_113026.png"
+    },
+    {
+      "id": "story-kamloops_sun_peaks-0",
+      "category": "Local News",
+      "headline": "RCMP homicide detectives take over missing Kamloops man investigation",
+      "summary": "An update on last week's Kamloops disappearance: RCMP homicide detectives have now taken over the case of the missing 27-year-old man, following property searches in Tk'emlúps.",
+      "source": "Castanet Kamloops",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSmhuMnFDVEtfbTZyeUJLd1NOWDMwUWRBeDQwVEhFSEZpWWNvTkVaYUt2RmFFTGtJeWx2d2FEWWp3YTNFYjBVcl9HaGRKLU8zNjlIVUhuMlM2YUU3MGF4V2U3WXBTVnNuRW5tam9FcU1IQ2RIT3RWb1hmbmhLTHVubDZzUFRWU3Vza0F0VXJveEhwbk5Ec3BpYjVxbFVGZUhkOXZTSVljbDRYNnE3T0t3ZzdXa0FhQW9KSE9SZjZiRTZrcGxTV0N3ejZn?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "mountains"
+    },
+    {
+      "id": "story-global_business_tech-0",
+      "category": "Global",
+      "headline": "Jensen Huang got his CEO job back — now he faces Capitol Hill",
+      "summary": "Nvidia CEO Jensen Huang and the company's general counsel will face closed-door congressional scrutiny this week over how its AI chips ended up with a top US geopolitical rival.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/11/30/inside-this-weeks-jensen-palooza-on-the-hill",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "globe",
+      "imageUrl": "https://images.axios.com/0O_l3GpjzapuylRoVPNmHBk6Rsk=/531x0:1611x1080/320x320/2026/11/09/1794256138501.jpeg"
+    },
+    {
+      "id": "story-global_business_tech-1",
+      "category": "Global",
+      "headline": "Spanish PM Sánchez resigns as Socialist Party leader after election loss",
+      "summary": "Pedro Sánchez stepped down as leader of Spain's Socialist Party after losing the national election, triggering a leadership transition in a major EU economy.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://cfjctoday.com/2026/11/30/spanish-prime-minister-sanchez-resigns-as-leader-of-the-socialist-party-after-election-loss/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "globe",
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2Fc6223097-17ca-4571-9de8-05186d1a15e9%2F2d5ffe0439a6efd90b628cd2da2b8a32c34f288ed004610a6b68a40f734fa1bd.jpg"
+    },
+    {
+      "id": "story-global_business_tech-2",
+      "category": "Global",
+      "headline": "Deaths in Congo's Ebola outbreak reach 6,000",
+      "summary": "At least 6,000 people have died in a fast-moving Ebola outbreak in eastern Congo, with health workers facing attacks and misinformation hampering the response.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://cfjctoday.com/2026/11/30/deaths-in-congos-ebola-outbreak-reach-6000-as-health-workers-endure-attacks/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "globe",
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F38ea406e-ffe4-402a-8851-024330be0aef%2F6455951f64920b8e931d0ec30768128ddc6ade318b2a9c3ae03b9bdd657ed159.jpg"
+    }
+  ],
+  "audioChapters": [
+    {
+      "id": "c1",
+      "title": "Watchlist",
+      "category": "Watchlist",
+      "duration": "1:08",
+      "startSeconds": 23
+    },
+    {
+      "id": "c2",
+      "title": "AI & Tech",
+      "category": "AI & Tech",
+      "duration": "3:38",
+      "startSeconds": 91
+    },
+    {
+      "id": "c3",
+      "title": "Marketing & Business",
+      "category": "Marketing",
+      "duration": "2:06",
+      "startSeconds": 310
+    },
+    {
+      "id": "c4",
+      "title": "Higher Education",
+      "category": "Higher Ed",
+      "duration": "2:50",
+      "startSeconds": 436
+    },
+    {
+      "id": "c5",
+      "title": "Real Estate & AirBnB",
+      "category": "Real Estate",
+      "duration": "1:29",
+      "startSeconds": 606
+    },
+    {
+      "id": "c6",
+      "title": "Local News",
+      "category": "Local News",
+      "duration": "0:30",
+      "startSeconds": 695
+    },
+    {
+      "id": "c7",
+      "title": "Global News",
+      "category": "Global",
+      "duration": "1:39",
+      "startSeconds": 725
+    }
+  ],
+  "upNext": {
+    "id": "story-ai-0",
+    "category": "AI & Tech",
+    "headline": "As AI chooses brands for consumers, marketing's 'grammar' must change",
+    "summary": "A Korean business analysis argues that as AI agents increasingly select products on consumers' behalf, brands must rewrite how they structure and surface information to stay visible to machines, not just people.",
+    "source": "매일경제",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA5Sk9wbktWblgwWWZHSm9YcEh3Vld3SU9YcFRwZ1AzV2g2ZXViNkhmS2RMOFloNE9qaHMtZWpkNHVQNUNJcGpKeUxJQQ?oc=5",
+    "readingTime": "2 min read",
+    "audioSegmentLength": "—",
+    "thumbnailKind": "chip",
+    "contentAngle": "AI Search Readiness: the shift from optimizing for human attention to optimizing for AI selection — Midya's 'does your brand survive the agent's shortlist?' audit framing."
+  },
+  "mainStory": {
+    "id": "story-watchlist-0",
+    "category": "Watchlist",
+    "headline": "Capilano University and MoveUP ratify collective agreement",
+    "summary": "Capilano University and its MoveUP staff union have ratified a new collective agreement, settling a key labour relationship at the North Vancouver institution.",
+    "source": "Education News Canada",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcFZVZFV0bmdQb1dBYkF0V0cwMjFDUFhtQ1J5Qm5IM3lzLXdFZXM3Z19heGthRldDLTZxV0pvcDZqdXNBWlloOUV4NHdocTY2SlNpekk1LWE0QzFJakVqX2JQc3BzX3NFcjg5eUJ0QW9WQ29ienJHeXNVbXVxZWZxZ1NRRkZBM1lhRHNseG95SFctcXV5bTJGanFYR2VsM3loM3dOdFo1dHA3UWZJOUdJSzgyZmNDUGFJbUNrODlVRDRtaWF4QmdSN2MzQkFTZVY2YS1Bcm9NNA?oc=5",
+    "readingTime": "2 min read",
+    "audioSegmentLength": "—",
+    "thumbnailKind": "bars"
+  },
+  "heroImageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/11/GettyImages-2183147109.jpg?w=600&h=315&crop=1"
+}

@@ -12,19 +12,19 @@
       <link>https://umidya.github.io/daily-news</link>
     </image>
     <language>en-CA</language>
-    <lastBuildDate>Sun, 29 Nov 2026 11:35:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:36:45 +0000</lastBuildDate>
     <itunes:author>Daily News</itunes:author>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <item>
-      <title>Daily News for Sunday, November 29, 2026</title>
-      <link>https://umidya.github.io/daily-news/digests/2026-11-29.html</link>
-      <description>Today's thread is governance — the quiet but accelerating pressure to put guardrails around AI before it causes harm. A House of Commons committee was told AI is already amplifying medical bias against women and enabling sexualized deepfakes, which is exactly the public-instituti...</description>
-      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-11-29.mp3</guid>
-      <enclosure url="https://umidya.github.io/daily-news/audio/2026-11-29.mp3" length="11720448" type="audio/mpeg"/>
-      <pubDate>Sun, 29 Nov 2026 14:00:00 +0000</pubDate>
+      <title>Daily News for Monday, November 30, 2026</title>
+      <link>https://umidya.github.io/daily-news/digests/2026-11-30.html</link>
+      <description>Today's through-line is the same one Midya has been building her whole thesis around: AI is quietly moving from a production tool to a decision-maker — and the institutions she sells into aren't governing it. A Korean business piece argues AI is now choosing brands on consumers' ...</description>
+      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-11-30.mp3</guid>
+      <enclosure url="https://umidya.github.io/daily-news/audio/2026-11-30.mp3" length="13785984" type="audio/mpeg"/>
+      <pubDate>Mon, 30 Nov 2026 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
