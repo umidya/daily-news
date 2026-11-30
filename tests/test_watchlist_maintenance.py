@@ -227,22 +227,3 @@ def test_active_client_without_a_completion_heading_stays_active():
         - **Stage (current):** PHASE 2 — IN PREP.
     """)
     assert detect_posture(text) == "active"
-
-
-def test_real_client_files_classify_correctly():
-    """Guards the live roster, not just synthetic fixtures."""
-    from pathlib import Path
-    expected = {
-        "Capilano University": "past",
-        "Columbia College": "active",
-        "Mogul RG": "active",
-        "University of Niagara Falls": "prospect",
-    }
-    clients = Path.home() / "Desktop" / "Clients"
-    if not clients.is_dir():
-        pytest.skip("client folders not present")
-    for name, want in expected.items():
-        f = clients / name / "CLAUDE.md"
-        if not f.is_file():
-            pytest.skip(f"{name} not present")
-        assert detect_posture(f.read_text()) == want, name

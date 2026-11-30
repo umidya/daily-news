@@ -10,8 +10,11 @@ import yaml
 
 from daily_news.config import WatchlistOrg
 from daily_news.sync_watchlist import (
+    _extract_client_org,
+    _extract_lead_org,
     build_watchlist_from_sources,
     classify_industry_from_text,
+    clean_org_name,
     extract_client_from_folder,
     write_watchlist_yaml,
 )
@@ -31,19 +34,19 @@ def test_extracts_org_name_from_first_h1(tmp_path):
 
 
 def test_strips_trailing_qualifier_from_h1():
-    """An H1 like '# Mogul Realty Group (Mogul RG) — Client File' should
+    """An H1 like '# Acme Realty Group (Acme RG) — Client File' should
     extract just the primary name; aliases come from a separate pattern."""
     import tempfile
     with tempfile.TemporaryDirectory() as td:
-        folder = Path(td) / "Mogul RG"
+        folder = Path(td) / "Acme RG"
         folder.mkdir()
         (folder / "CLAUDE.md").write_text(
-            "# Mogul Realty Group (Mogul RG) — Client File\n\nSome content"
+            "# Acme Realty Group (Acme RG) — Client File\n\nSome content"
         )
         org = extract_client_from_folder(folder)
         assert org is not None
-        assert org.org == "Mogul Realty Group"
-        assert "Mogul RG" in org.aliases
+        assert org.org == "Acme Realty Group"
+        assert "Acme RG" in org.aliases
 
 
 def test_returns_none_when_no_claude_md(tmp_path):
@@ -237,3 +240,131 @@ def test_write_watchlist_yaml_includes_header_comment(tmp_path):
     content = path.read_text()
     assert content.startswith("#")
     assert "auto-generated" in content.lower() or "sync_watchlist" in content.lower()
+
+
+# ----- Notion rows -------------------------------------------------------
+
+
+def _rt(text):
+    return {"type": "rich_text", "rich_text": [{"plain_text": text}]}
+
+
+def _title(text):
+    return {"type": "title", "title": [{"plain_text": text}]}
+
+
+def _select(name):
+    return {"type": "select", "select": {"name": name} if name else None}
+
+
+def test_lead_org_comes_from_company_not_the_contact_title():
+    page = {"properties": {
+        "Name": _title("Pat Contact"),
+        "Company": _rt("Example Rivers University"),
+        "Stage": _select("Initial Contact"),
+        "Notes": _rt("Small communications project."),
+    }}
+    org = _extract_lead_org(page)
+    assert org.org == "Example Rivers University"
+    assert org.stage == "Initial Contact"
+    assert org.industry == "higher_ed_canada"
+
+
+def test_lead_falls_back_to_title_when_company_is_blank():
+    page = {"properties": {"Name": _title("Sample College"), "Company": _rt(""), "Stage": _select(None)}}
+    assert _extract_lead_org(page).org == "Sample College"
+
+
+def test_lost_leads_are_dropped_and_on_hold_kept():
+    lost = {"properties": {"Name": _title("x"), "Company": _rt("Gone U"), "Stage": _select("Lost")}}
+    hold = {"properties": {"Name": _title("x"), "Company": _rt("Wait U"), "Stage": _select("On Hold")}}
+    assert _extract_lead_org(lost) is None
+    assert _extract_lead_org(hold).stage == "On Hold"
+
+
+@pytest.mark.parametrize("raw,org,aliases", [
+    ("Example University (West campus)", "Example University", []),
+    ("Example Polytechnic University (EPU)", "Example Polytechnic University", ["EPU"]),
+    ("Acme College — rebrand RFP (via a partner)", "Acme College", []),
+    ("Saint-Paul University", "Saint-Paul University", []),
+    ("Prairie Polytechnic", "Prairie Polytechnic", []),
+])
+def test_clean_org_name(raw, org, aliases):
+    assert clean_org_name(raw) == (org, aliases)
+
+
+def test_client_posture_is_the_notion_status():
+    page = {"properties": {
+        "Client": _title("Sample College"),
+        "Status": _select("Wrapping"),
+        "Engagement": _rt("Recruitment audit"),
+        "Notes": _rt(""),
+    }}
+    org = _extract_client_org(page)
+    assert (org.org, org.posture, org.industry) == ("Sample College", "wrapping", "higher_ed_canada")
+    blank = {"properties": {"Client": _title("New Co"), "Status": _select(None)}}
+    assert _extract_client_org(blank).posture == "active"
+
+
+def _sources(tmp_path):
+    clients_dir = tmp_path / "Clients"
+    clients_dir.mkdir()
+    peers = tmp_path / "peers.yaml"
+    peers.write_text(yaml.safe_dump([]))
+    themes = tmp_path / "themes.yaml"
+    themes.write_text(yaml.safe_dump([]))
+    return dict(clients_dir=clients_dir, peers_path=peers, themes_path=themes,
+                self_path=tmp_path / "no-self.yaml")
+
+
+def test_notion_clients_are_the_roster_and_folders_only_enrich(tmp_path):
+    src = _sources(tmp_path)
+    _make_client(src["clients_dir"], "Acme RG",
+                 "# Acme Realty Group (Acme RG) — Client File\n\nreal estate brokerage realtor")
+    # A dead lead's folder is still on disk. It must NOT reach the roster.
+    _make_client(src["clients_dir"], "Dead Lead University",
+                 "# Dead Lead University (DLU) — Client File\n\n## Status\n- LEAD — proposal sent\n")
+    # A live lead with a folder: stays a prospect, picks up its alias.
+    _make_client(src["clients_dir"], "Harbour Roads University",
+                 "# Harbour Roads University (HRU) — Client File\n\nuniversity enrolment")
+
+    wl = build_watchlist_from_sources(
+        **src,
+        notion_clients_fetcher=lambda: [WatchlistOrg(org="Acme Realty Group", posture="active")],
+        notion_fetcher=lambda: [
+            WatchlistOrg(org="Harbour Roads University", stage="Initial Contact"),
+            WatchlistOrg(org="Acme Realty Group", stage="Negotiating"),  # also a client
+        ],
+    )
+
+    assert [c.org for c in wl.clients] == ["Acme Realty Group"]
+    assert wl.clients[0].aliases == ["Acme RG"]
+    assert wl.clients[0].industry == "canadian_real_estate"
+    assert wl.clients[0].posture == "active"
+    assert [p.org for p in wl.prospects] == ["Harbour Roads University"]
+    assert wl.prospects[0].aliases == ["HRU"]
+    assert wl.prospects[0].stage == "Initial Contact"
+
+
+def test_clients_fall_back_to_folders_when_notion_fails(tmp_path, caplog):
+    src = _sources(tmp_path)
+    _make_client(src["clients_dir"], "Fallback University",
+                 "# Fallback University — Client File\n\nuniversity")
+
+    def boom():
+        raise RuntimeError("401")
+
+    with caplog.at_level("WARNING"):
+        wl = build_watchlist_from_sources(**src, notion_clients_fetcher=boom, notion_fetcher=lambda: [])
+    assert [c.org for c in wl.clients] == ["Fallback University"]
+    # The sync job greps for this exact phrase to refuse the push.
+    assert "Notion clients fetch failed" in caplog.text
+
+
+def test_empty_clients_table_counts_as_a_failure(tmp_path, caplog):
+    src = _sources(tmp_path)
+    _make_client(src["clients_dir"], "Fallback University", "# Fallback University\n\nuniversity")
+    with caplog.at_level("WARNING"):
+        wl = build_watchlist_from_sources(**src, notion_clients_fetcher=lambda: [], notion_fetcher=lambda: [])
+    assert [c.org for c in wl.clients] == ["Fallback University"]
+    assert "Notion clients fetch failed" in caplog.text

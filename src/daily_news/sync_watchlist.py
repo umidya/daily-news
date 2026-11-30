@@ -1,14 +1,20 @@
-"""Build config/watchlist.yaml from local client folders + Notion 🎯 Leads.
+"""Build config/watchlist.yaml from the Notion CRM + local client folders.
 
 Run locally when the roster changes:
 
     python -m daily_news.sync_watchlist
 
-The Notion fetch is the only network call. If the integration token can't see
-the Leads database, the script logs a clear warning + instructions and writes
-a watchlist with clients/peers/themes only (prospects left empty). The
-pipeline then runs as today — no client-aware enrichment lost on the things
-we *can* read.
+Notion is the authority on WHO is on the roster and in what state: the
+📁 Clients table supplies clients + posture, the 🎯 Leads "Pipeline" table
+supplies prospects + stage. The client folders (~/Desktop/Clients/*/CLAUDE.md)
+only enrich a Notion row with aliases and an industry tag. A folder that has
+no Notion row is NOT on the roster — folders outlive the relationship (a dead
+lead's folder stays on disk), the CRM does not.
+
+The Notion fetches are the only network calls. If the clients fetch fails the
+script falls back to the folders; if the leads fetch fails prospects are left
+empty. Both failures log loudly, and the monthly sync job refuses to push a
+roster built on either.
 """
 from __future__ import annotations
 
@@ -44,6 +50,29 @@ DEFAULT_WATCHLIST_PATH = DEFAULT_CONFIG_DIR / "watchlist.yaml"
 NOTION_TOKEN_PATH = Path.home() / ".claude" / ".notion-token"
 NOTION_VERSION = "2022-06-28"
 
+# Optional local file pinning the two CRM tables by ID:
+#
+#     leads_database_id: <uuid>
+#     clients_database_id: <uuid>
+#
+# Gitignored — this repo is public and workspace IDs do not belong in it.
+# Without the file the tables are found by exact title. The leads table is
+# titled "Pipeline" (it sits on a PAGE called 🎯 Leads), which is why the
+# original search for a database with "Leads" in its title never found it.
+NOTION_SOURCES_PATH = DEFAULT_CONFIG_DIR / "notion_sources.yaml"
+
+
+def _pinned_database_id(key: str) -> Optional[str]:
+    if not NOTION_SOURCES_PATH.exists():
+        return None
+    try:
+        raw = yaml.safe_load(NOTION_SOURCES_PATH.read_text()) or {}
+    except yaml.YAMLError as e:
+        log.warning("YAML parse failed for %s: %s", NOTION_SOURCES_PATH, e)
+        return None
+    value = raw.get(key) if isinstance(raw, dict) else None
+    return str(value).strip() or None if value else None
+
 
 # Folders under ~/Desktop/Clients that are containers, not clients. Without
 # this, "Lost Leads" (which holds archived prospect folders and has no
@@ -67,7 +96,7 @@ EXCLUDED_CLIENT_FOLDERS = {
 _INDUSTRY_KEYWORDS: dict[str, list[str]] = {
     "higher_ed_canada": [
         "university", "post-secondary", "enrolment", "enrollment",
-        "sem ", "irc c", "ircc", "pgwp", "college", "faculty",
+        "sem ", "irc c", "ircc", "pgwp", "college", "polytechnic", "faculty",
         "dean", "avp ", "academic", "registrar", "student recruitment",
         "international student",
     ],
@@ -288,86 +317,185 @@ def _notion_request(token: str, method: str, path: str, body: dict | None = None
         return json.loads(resp.read())
 
 
-def _find_leads_database_id(token: str) -> Optional[str]:
-    """Search Notion for an accessible database whose title contains 'Leads'."""
+def _database_title(db: dict) -> str:
+    return "".join(t.get("plain_text", "") for t in (db.get("title") or []))
+
+
+def _resolve_database_id(token: str, pinned_id: Optional[str], titles: tuple[str, ...]) -> Optional[str]:
+    """Return a queryable database ID: the pinned one if there is one and the
+    integration can open it, otherwise the first accessible database whose
+    title is exactly one of `titles` (case-insensitive). None when neither
+    works."""
+    if pinned_id:
+        try:
+            _notion_request(token, "GET", f"/v1/databases/{pinned_id}")
+            return pinned_id
+        except urlerror.HTTPError as e:
+            if e.code in (401, 403):
+                raise  # bad token — a title search would fail the same way
+            log.warning("pinned Notion database not reachable (%s); searching by title", e)
+    wanted = {t.lower() for t in titles}
     resp = _notion_request(token, "POST", "/v1/search", {
-        "query": "Leads",
         "filter": {"property": "object", "value": "database"},
     })
     for result in resp.get("results", []):
-        title_parts = result.get("title") or []
-        title = "".join(t.get("plain_text", "") for t in title_parts)
-        if "lead" in title.lower():
+        if _database_title(result).strip().lower() in wanted:
             return result.get("id")
     return None
 
 
-def _extract_lead_org(page: dict) -> Optional[WatchlistOrg]:
-    """Pull org + stage from a Notion page row in the Leads DB.
-
-    The Leads database schema is owned by Midya — this function defensively
-    looks for any title property and any select/status property containing
-    'stage'. Adjust here if the schema turns out to use different names.
-    """
-    props = page.get("properties", {})
-    title_text = ""
-    stage = None
-    for prop_name, prop in props.items():
-        ptype = prop.get("type")
-        if ptype == "title":
-            parts = prop.get("title") or []
-            title_text = "".join(t.get("plain_text", "") for t in parts).strip()
-        elif "stage" in prop_name.lower() or "status" in prop_name.lower():
-            if ptype == "select":
-                sel = prop.get("select")
-                stage = sel.get("name") if sel else None
-            elif ptype == "status":
-                st = prop.get("status")
-                stage = st.get("name") if st else None
-    if not title_text:
-        return None
-    if stage and stage.lower() == "lost":
-        return None  # filter out lost leads per spec
-    return WatchlistOrg(org=title_text, stage=stage)
-
-
-def fetch_notion_leads() -> list[WatchlistOrg]:
-    """Fetch all leads from the Notion 🎯 Leads database.
-
-    Raises RuntimeError with an actionable message when access fails so the
-    caller can decide whether to swallow (sync script) or bubble (other use).
-    """
-    token = _read_notion_token()
-    if not token:
-        raise RuntimeError(
-            f"Notion token not found at {NOTION_TOKEN_PATH}. "
-            f"See ~/.claude/bin/notion --help for setup."
-        )
-
-    db_id = _find_leads_database_id(token)
-    if not db_id:
-        raise RuntimeError(
-            "Could not find an accessible 'Leads' database in Notion. "
-            "Share the 🎯 Leads database with the 'Claude Code (Midya AI)' "
-            "integration: open the database in Notion → '...' → "
-            "'Connections' → add 'Claude Code (Midya AI)'."
-        )
-
-    leads: list[WatchlistOrg] = []
+def _query_all_rows(token: str, db_id: str) -> list[dict]:
+    rows: list[dict] = []
     cursor: Optional[str] = None
     while True:
         body: dict = {"page_size": 100}
         if cursor:
             body["start_cursor"] = cursor
         resp = _notion_request(token, "POST", f"/v1/databases/{db_id}/query", body)
-        for page in resp.get("results", []):
-            org = _extract_lead_org(page)
-            if org is not None:
-                leads.append(org)
+        rows.extend(resp.get("results", []))
         if not resp.get("has_more"):
-            break
+            return rows
         cursor = resp.get("next_cursor")
-    return leads
+
+
+def _prop_text(prop: dict | None) -> str:
+    """Plain text of a title / rich_text / select / status property."""
+    if not prop:
+        return ""
+    ptype = prop.get("type")
+    if ptype in ("title", "rich_text"):
+        return "".join(t.get("plain_text", "") for t in (prop.get(ptype) or [])).strip()
+    if ptype in ("select", "status"):
+        val = prop.get(ptype)
+        return (val.get("name") or "").strip() if val else ""
+    return ""
+
+
+def _prop_named(props: dict, *names: str) -> dict | None:
+    """Case-insensitive property lookup by exact name, first match wins."""
+    lowered = {k.lower(): v for k, v in props.items()}
+    for name in names:
+        if name.lower() in lowered:
+            return lowered[name.lower()]
+    return None
+
+
+_SPACED_DASH_RE = re.compile(r"\s+[—–-]\s+.*$")
+_PAREN_RE = re.compile(r"\s*\(([^)]*)\)")
+
+
+def clean_org_name(raw: str) -> tuple[str, list[str]]:
+    """Reduce a CRM company cell to a searchable org name + aliases.
+
+      'Example University (West campus)'         -> ('Example University', [])
+      'Example Polytechnic University (EPU)'     -> ('Example Polytechnic University', ['EPU'])
+      'Acme College — rebrand RFP (via partner)' -> ('Acme College', [])
+
+    A parenthetical is kept as an alias only when it is a bare acronym;
+    anything else is a note about the row, and a note inside a quoted Google
+    News query matches nothing. Only a dash WITH spaces around it starts a
+    qualifier, so hyphenated names survive.
+    """
+    text = _SPACED_DASH_RE.sub("", (raw or "").strip())
+    aliases = [
+        m.strip() for m in _PAREN_RE.findall(text)
+        if m.strip() and len(m.strip()) <= 6 and m.strip().isupper()
+    ]
+    return _PAREN_RE.sub("", text).strip(), aliases
+
+
+def _extract_lead_org(page: dict) -> Optional[WatchlistOrg]:
+    """Turn one Pipeline row into a prospect.
+
+    The org is the `Company` column. The row TITLE is the contact's name,
+    which is useless as a news query — it is only the
+    fallback for a row with no company filled in.
+    """
+    props = page.get("properties", {})
+    title_text = ""
+    for prop in props.values():
+        if prop.get("type") == "title":
+            title_text = _prop_text(prop)
+    company = _prop_text(_prop_named(props, "Company", "Organization", "Organisation"))
+    stage = _prop_text(_prop_named(props, "Stage", "Status")) or None
+
+    org, aliases = clean_org_name(company or title_text)
+    if not org:
+        return None
+    if stage and stage.lower() == "lost":
+        return None  # filter out lost leads per spec
+    notes = _prop_text(_prop_named(props, "Notes"))
+    return WatchlistOrg(
+        org=org,
+        aliases=aliases,
+        industry=classify_industry_from_text(f"{org} {notes}"),
+        stage=stage,
+    )
+
+
+def _extract_client_org(page: dict) -> Optional[WatchlistOrg]:
+    """Turn one 📁 Clients row into a client. Posture is the Status column
+    lower-cased (active | wrapping | paused | past); blank means active."""
+    props = page.get("properties", {})
+    title_text = ""
+    for prop in props.values():
+        if prop.get("type") == "title":
+            title_text = _prop_text(prop)
+    org, aliases = clean_org_name(title_text)
+    if not org:
+        return None
+    status = _prop_text(_prop_named(props, "Status")).lower()
+    context = " ".join(
+        _prop_text(_prop_named(props, name)) for name in ("Engagement", "Notes")
+    )
+    return WatchlistOrg(
+        org=org,
+        aliases=aliases,
+        industry=classify_industry_from_text(f"{org} {context}"),
+        posture=status or "active",
+    )
+
+
+def _require_token() -> str:
+    token = _read_notion_token()
+    if not token:
+        raise RuntimeError(
+            f"Notion token not found at {NOTION_TOKEN_PATH}. "
+            f"See ~/.claude/bin/notion --help for setup."
+        )
+    return token
+
+
+def _fetch_table(pinned_id: Optional[str], titles: tuple[str, ...], label: str,
+                 extract: Callable[[dict], Optional[WatchlistOrg]]) -> list[WatchlistOrg]:
+    token = _require_token()
+    db_id = _resolve_database_id(token, pinned_id, titles)
+    if not db_id:
+        raise RuntimeError(
+            f"Could not find an accessible {label} database in Notion. "
+            f"Share it with the integration this token belongs to: open the "
+            f"database in Notion → '...' → 'Connections' → add the integration."
+        )
+    out: list[WatchlistOrg] = []
+    for page in _query_all_rows(token, db_id):
+        org = extract(page)
+        if org is not None:
+            out.append(org)
+    return out
+
+
+def fetch_notion_leads() -> list[WatchlistOrg]:
+    """Fetch every live lead from the 🎯 Leads "Pipeline" table.
+
+    Raises with an actionable message when access fails so the caller can
+    decide whether to swallow (sync script) or bubble (other use).
+    """
+    return _fetch_table(_pinned_database_id("leads_database_id"), ("Pipeline", "Leads"), "🎯 Leads (Pipeline)", _extract_lead_org)
+
+
+def fetch_notion_clients() -> list[WatchlistOrg]:
+    """Fetch every row of the 📁 Clients table. Raises like fetch_notion_leads."""
+    return _fetch_table(_pinned_database_id("clients_database_id"), ("Clients",), "📁 Clients", _extract_client_org)
 
 
 # --- Curated YAML files -------------------------------------------------
@@ -436,6 +564,30 @@ def _load_themes(path: Path) -> list[str]:
 
 # --- Orchestration ------------------------------------------------------
 
+def _org_keys(org: WatchlistOrg) -> set[str]:
+    return {k.strip().lower() for k in [org.org, *org.aliases] if k and k.strip()}
+
+
+def _enrich_from_folders(org: WatchlistOrg, folder_orgs: dict[str, WatchlistOrg]) -> WatchlistOrg:
+    """Add what only the client file knows: aliases, and an industry tag read
+    from the whole file rather than one CRM cell. Never touches posture/stage
+    — Notion owns those."""
+    match = None
+    for key in _org_keys(org):
+        if key in folder_orgs:
+            match = folder_orgs[key]
+            break
+    if match is None:
+        return org
+    aliases = list(org.aliases)
+    for a in [match.org, *match.aliases]:
+        if a.strip().lower() not in _org_keys(org) | {x.lower() for x in aliases}:
+            aliases.append(a)
+    org.aliases = aliases
+    org.industry = match.industry or org.industry
+    return org
+
+
 def build_watchlist_from_sources(
     *,
     clients_dir: Path,
@@ -443,27 +595,57 @@ def build_watchlist_from_sources(
     themes_path: Path,
     self_path: Path = DEFAULT_SELF_PATH,
     notion_fetcher: Callable[[], list[WatchlistOrg]] = fetch_notion_leads,
+    notion_clients_fetcher: Optional[Callable[[], list[WatchlistOrg]]] = None,
 ) -> Watchlist:
-    """Read all four sources and assemble a Watchlist.
+    """Read every source and assemble a Watchlist.
 
-    Notion failures are caught here and logged — the rest of the watchlist
-    still gets produced.
+    `notion_clients_fetcher=None` means "folders only" (the pre-Notion
+    behaviour, and what the tests use); the CLI passes the real fetcher.
+    Notion failures are caught here and logged — a watchlist still gets
+    produced, and the log line is what the sync job keys its refusal on.
     """
-    clients: list[WatchlistOrg] = []
+    folder_list: list[WatchlistOrg] = []
+    folder_orgs: dict[str, WatchlistOrg] = {}
     for folder in iter_client_folders(clients_dir):
         org = extract_client_from_folder(folder)
-        if org is not None:
-            clients.append(org)
+        if org is None:
+            continue
+        folder_list.append(org)
+        for key in _org_keys(org) | {folder.name.strip().lower()}:
+            folder_orgs.setdefault(key, org)
+
+    clients: Optional[list[WatchlistOrg]] = None
+    if notion_clients_fetcher is not None:
+        try:
+            fetched = list(notion_clients_fetcher())
+            if not fetched:
+                raise RuntimeError("the Clients table returned no rows")
+            clients = [_enrich_from_folders(c, folder_orgs) for c in fetched]
+        except Exception as e:
+            log.warning(
+                "Notion clients fetch failed (%s); falling back to the client "
+                "folders, which may list orgs that are not clients. Resolve the "
+                "cause and re-run the sync.",
+                e,
+            )
+    if clients is None:
+        clients = folder_list
 
     prospects: list[WatchlistOrg] = []
     try:
-        prospects = list(notion_fetcher())
+        prospects = [_enrich_from_folders(p, folder_orgs) for p in notion_fetcher()]
     except Exception as e:
         log.warning(
             "Notion leads fetch failed (%s); watchlist will have no prospects. "
             "Resolve the cause and re-run the sync.",
             e,
         )
+
+    # An org is a client OR a prospect, never both; the client row wins.
+    client_keys: set[str] = set()
+    for c in clients:
+        client_keys |= _org_keys(c)
+    prospects = [p for p in prospects if not (_org_keys(p) & client_keys)]
 
     return Watchlist(
         clients=clients,
@@ -516,7 +698,7 @@ def write_watchlist_yaml(wl: Watchlist, path: Path) -> None:
     header = (
         "# AUTO-GENERATED by daily_news.sync_watchlist — do not hand-edit.\n"
         "# Re-run `python -m daily_news.sync_watchlist` after roster changes.\n"
-        "# Sources: ~/Desktop/Clients/*/CLAUDE.md, Notion 🎯 Leads, peer_orgs.yaml,\n"
+        "# Sources: Notion 📁 Clients + 🎯 Leads, ~/Desktop/Clients/*/CLAUDE.md, peer_orgs.yaml,\n"
         "# thought_leadership_themes.yaml, self.yaml.\n"
         "# Refreshed monthly by the com.midyau.daily-news-watchlist-sync launchd job.\n\n"
     )
@@ -562,7 +744,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--no-notion",
         action="store_true",
-        help="Skip the Notion fetch entirely; prospects will be empty.",
+        help="Skip Notion entirely: clients come from the folders, prospects are empty.",
     )
     parser.add_argument("--verbose", "-v", action="store_true")
     args = parser.parse_args(argv)
@@ -582,6 +764,7 @@ def main(argv: list[str] | None = None) -> int:
         themes_path=args.themes,
         self_path=args.self_path,
         notion_fetcher=fetcher,
+        notion_clients_fetcher=None if args.no_notion else fetch_notion_clients,
     )
     write_watchlist_yaml(wl, args.out)
     log.info(

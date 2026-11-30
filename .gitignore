@@ -21,6 +21,8 @@ config/watchlist.yaml
 config/peer_orgs.yaml
 # Midya's own identity — carries her legal name; repo is public.
 config/self.yaml
+# Notion table IDs for the watchlist sync — workspace-specific, local only.
+config/notion_sources.yaml
 
 # Local state and outputs (state lives in the `state` branch instead)
 data/*.db
