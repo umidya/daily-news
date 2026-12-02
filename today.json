@@ -1,26 +1,37 @@
 {
   "schemaVersion": 2,
-  "date": "Tuesday, December 1, 2026",
-  "dateIso": "2026-12-01",
+  "date": "Wednesday, December 2, 2026",
+  "dateIso": "2026-12-02",
   "greeting": "Good morning, Midya",
-  "totalDuration": "11:54",
+  "totalDuration": "13:17",
   "currentTime": "0:00",
-  "remaining": "11 min total",
+  "remaining": "13 min total",
   "hookCopy": "Good morning, Midya.",
-  "digestIntro": "Today's through-line is AI governance moving from abstraction to operations. Microsoft's own AI chief is publicly drawing a line — don't build what you can't control — on the same morning Ottawa confirms it detected an AI-powered cyberthreat against federal systems. For a practice built on a public-institution governance lens and FIPPA-grade data-residency thinking, that pairing is exactly the kind of signal you can turn into a client conversation and a published POV this week.",
-  "digestReadingTime": "8 min read",
-  "whyItMatters": "Today's through-line is AI governance moving from abstraction to operations. Microsoft's own AI chief is publicly drawing a line — don't build what you can't control — on the same morning Ottawa confirms it detected an AI-powered cyberthreat against federal systems. For a practice built on a public-institution governance lens and FIPPA-grade data-residency thinking, that pairing is exactly the kind of signal you can turn into a client conversation and a published POV this week. On the marketing side, Danone's new CMO is openly rebuilding media strategy around LLMs and recommendation engines — real adoption, not hype, and the clearest AI Search Readiness hook of the day. The higher-ed picture is competitive intelligence: the UK is pricing itself out and threatening its post-study work route, which keeps nudging international demand toward Canada even as our own permit numbers soften. And in real estate, seller-impersonation and deed fraud at the closing table is a brokerage-operations risk worth tracking. Watch the governance thread closely — it's where your client work and your thought-leadership pipeline converge right now.",
-  "audioUrl": "https://umidya.github.io/daily-news/audio/2026-12-01.mp3",
-  "audioDurationSeconds": 714,
-  "audioScript": "Good morning, Midya. It's Tuesday, December first, twenty twenty-six — the first day of the final month of the year, and the news is handing you a gift, because the dominant thread today lands squarely in your lane. Let's get into it.\n\nThe story of the morning is AI governance, and it arrived in two pieces that you should read together. First, Mustafa Suleyman — the CEO of Microsoft AI — went on the record saying companies should stop developing models they can't reliably align or control. His line was blunt: \"If we can't align it, we should not build it.\" Now, on its face this is another safety-leader soundbite, and the AI commentary world is full of those. But I want you to hear it through your governance lens, because what makes this different is who's saying it. This isn't a safety researcher at a think tank. This is the person running AI at one of the companies selling these tools into every enterprise and public institution on the planet. When the vendor's own chief executive publicly concedes there's a category of capability that shouldn't ship, that's not philosophy — that's procurement language. It hands you, and anyone advising a public institution, a clean principle to anchor a policy on: we only deploy what we can control, explain, and audit.\n\nAnd here's why the timing matters. On the very same morning, Ottawa confirmed it detected a potential AI-powered cyberthreat against federal systems. Sit with that pairing for a second. One headline is an industry leader saying we're building things too powerful to control; the next is the Canadian federal government saying adversarial AI is already knocking on the door. For your public-institution clients and prospects — the universities, the colleges, the Crown-adjacent bodies operating under FIPPA and BC data-residency rules — this reframes the whole AI conversation. The question in most institutional boardrooms this year has been \"how do we adopt AI responsibly?\" That's the wrong first question. The federal detection story says the prior question is \"what is our posture against AI being used against us?\" An acceptable-use policy for staff is table stakes. A threat posture — vendor due diligence, data-residency verification, incident response for AI-driven attacks — that's the governance maturity most institutions simply don't have yet. There's a strong piece of thought leadership sitting in the gap between those two headlines, and I'd encourage you to write it this week while the pairing is fresh.\n\nOne more AI item, quieter but worth knowing. Anthropic published advances in post-quantum cryptography — work aimed at protecting data against the kind of attacks future quantum computers could run. There had been days of breathless speculation about a cryptography \"bombshell,\" and the sober verdict from researchers is: it's actually reassuring, not destabilizing. I flag it not because you need the math, but because \"is our encryption future-proof\" is going to become a real question in data-residency and records-management conversations. File it away. The direction of travel is that security assumptions you could take for granted two years ago are now things boards ask about.\n\nNow to marketing, and the single most useful adoption story of the day. Danone's new chief marketing officer, Patricia Oliva, laid out how she's rebuilding the company's media strategy around a recommendation-led model built explicitly for the age of creators and large language models. This is exactly the kind of story I want in your feed, because it's not an AI vendor's pitch and it's not a conference prediction — it's a global CMO at a massive consumer brand saying, out loud, that the discovery layer has changed and she's reorganizing spend and strategy to match. When a brand that size restructures around LLMs and recommendation engines, that's the center of gravity moving. It's the clearest real-world proof point you have this week for the thesis underneath your AI Search Readiness work: brands are increasingly being chosen by an AI intermediary rather than found directly by a human. Danone's move is a case study you can cite in client conversations — \"here's a Fortune-scale CMO who's already past the question of whether this matters.\" The POV almost writes itself: the recommendation layer is the new shelf, and most organizations — including universities marketing to prospective students — have no idea how they appear in it.\n\nAlso in marketing, a smaller but telling item: Lightspeed Venture Partners rolled out a retrofuturist rebrand aimed at raising its profile with Gen Z founders. On its own it's a niche VC branding story. But it's a useful reminder that even firms whose entire value proposition is capital and credibility are now competing on brand awareness with a younger audience. The lesson travels to higher ed cleanly — reputation and funding don't exempt you from needing to be legible and appealing to the next cohort. Awareness is never automatic, no matter how established you are.\n\nLet's talk higher education, and today it's competitive intelligence from across the Atlantic. The UK continues to make itself harder and more expensive for international students. Fresh immigration data for the year ending September shows the UK's two biggest student markets now flagged as the highest-risk on visa refusals — red ratings on their most important source countries. On top of that, the financial threshold international students must show to get a UK study visa rose again, pricing more applicants out. And politically, Reform UK pledged that if it wins power it would scrap the Graduate Route — the UK's post-study work pathway — giving international graduates just thirty days to land a qualifying job or leave. Whether or not that pledge ever becomes policy, the signal to a prospective student weighing their options is instability.\n\nHere's the strategic read for your Canadian higher-ed work. We've spent recent briefings on the softening of Canada's own numbers — the sharp drop in new international students, the permit tightening, the credential-assessment disruptions. It's easy to feel like Canada is simply closing. But zoom out and the competitive landscape is messier than that: the UK is actively alienating its biggest markets and threatening its work route, Australia is adding onshore penalties, and the US is its own uncertainty. For Canadian institutions, this is the argument for stability as a brand. The schools that will win the next recruitment cycle aren't necessarily the ones with the loosest policy — they're the ones that can credibly tell a student \"here's a predictable path from admission to graduation to work, and it won't shift under you.\" That's a positioning and messaging problem, which is to say it's your kind of problem.\n\nCloser to home, a sobering case: a Palestinian student in Canada risks losing a federal research grant and placement — a reminder that for funded scholars already admitted, immigration and processing friction can unravel an offer after the fact. For enrollment and international offices, the reputational lesson is that the student experience doesn't end at the acceptance letter; the operational follow-through is part of the brand.\n\nOn the organizations I track closely for you: a modest but worthwhile item out of Windsor. WE-Spark Health Institute — the research partnership anchored by the University of Windsor — awarded nearly half a million dollars in grants across the 2025-26 year. On its own it's a routine funding announcement, but research-grant throughput is one of the quieter signals of institutional health and ambition, and it's the kind of proof point an institution leans on in its own recruitment and reputation storytelling. Worth noting that research funding and marketing narrative are more connected than most institutions treat them — the grants are the evidence, the storytelling is the leverage.\n\nTwo real estate items worth your attention, both operational rather than market-level. The headline risk story: deed fraud and seller impersonation. New ALTA data shows three in five title professionals encountered seller-impersonation attempts this year, and the fraud typically gets paid out right at the closing table. For a brokerage, this is a live operational exposure — the point of greatest vulnerability is the moment of transaction, and identity verification is the control that stops it. It's the kind of risk that's easy to under-invest in until it costs someone a closing. There's also a forward-looking angle here on where AI cuts both ways: generative tools make impersonation easier to fake and, potentially, easier to detect — a theme worth watching for your real-estate-operations thinking.\n\nThe second item is a market texture story out of the US Pacific Northwest, but the principle is portable: with prices essentially flat while construction input costs jumped more than seven percent, sellers of older homes are under pressure to invest in fixes, credits, and disclosures before listing. The read-through for any brokerage in a soft-ish market is that the days of listing as-is and letting demand do the work are thinner. Seller preparation becomes a service the brokerage can own and monetize.\n\nLocally, two quick notes. RCMP say a suspected medical incident led to a wrong-way driver on the Coquihalla near Kamloops — no deep implications, but a reminder that we're into the stretch of the year where that corridor demands real caution. If you've got family travelling it over the holidays, it's worth the mental note. And on a lighter front, Sun Peaks unveiled its 2026-27 ambassador and athlete squad for the season — part of the resort's steady destination-brand building as winter gets going. For a property owner there, it's a small signal that the resort is investing in its public face heading into the busy months.\n\nTwo global items to keep you oriented as a senior leader. First, Kim Jong Un arrived in Beijing for his first state visit to China — a meaningful realignment gesture in the Indo-Pacific, and a reminder that the geopolitical chessboard underneath global trade and supply chains keeps shifting. Second, and closer to home: critics are warning that Prime Minister Carney's push for new \"flexible\" multilateral coalitions is sidelining the UN. Carney's approach is rallying some governments while unsettling others, and it marks a real shift in how Canada positions itself on the world stage. For anyone whose work touches institutions funded and shaped by federal priorities, the direction of Canadian foreign and economic policy is always worth tracking — it eventually flows down into the environment your clients operate in.\n\nSo here's where I'd point your energy today, Midya. The governance thread is the one to act on. Suleyman's \"don't build what you can't control\" and Ottawa's AI cyberthreat detection, read side by side, give you a sharp, timely, defensible public point of view — and it sits exactly where your client work and your thought-leadership ambitions overlap. If you write one thing this week, write that. The Danone story is your marketing proof point; keep it in your back pocket for your next AI Search Readiness conversation. And keep watching the international-student picture — Canada's softening is real, but the competition is stumbling too, and stability is a brand position worth helping institutions claim. I'll keep tracking it all. Have a focused first-of-December.",
+  "digestIntro": "Two threads dominate your day, Midya, and both feed directly into your 2026–2027 thought-leadership build. First, a clean piece of data: more than half of university recruitment and admissions staff now use AI daily, yet many of the tools they bought sit idle — and one chatbot generated *more* inbound email, not less. That is the exact adoption-versus-outcome gap your AI Search Readiness and governance offers are built to close, and it pairs with a parallel finding from mortgage lending — AI hasn't lowered cost per loan — to form a crisp cross-industry POV: AI purchased without workflow and governance doesn't pay.",
+  "digestReadingTime": "7 min read",
+  "whyItMatters": "Two threads dominate your day, Midya, and both feed directly into your 2026–2027 thought-leadership build. First, a clean piece of data: more than half of university recruitment and admissions staff now use AI daily, yet many of the tools they bought sit idle — and one chatbot generated *more* inbound email, not less. That is the exact adoption-versus-outcome gap your AI Search Readiness and governance offers are built to close, and it pairs with a parallel finding from mortgage lending — AI hasn't lowered cost per loan — to form a crisp cross-industry POV: AI purchased without workflow and governance doesn't pay. Second, the Nvidia–Jensen Huang saga escalated into a twelve-hour Congressional grilling that now implicates the Vice President, a reminder of how fast the geopolitics of compute can reprice the entire AI stack your clients depend on. Closer to home, Saskatchewan's $295M, thousand-seat health-care training expansion signals where public post-secondary dollars are flowing, and Kamloops' new mayor made his first committee appointments. And Warren Buffett died at 96 — a moment worth a reflective, non-hype note from a senior operator.",
+  "audioUrl": "https://umidya.github.io/daily-news/audio/2026-12-02.mp3",
+  "audioDurationSeconds": 797,
+  "audioScript": "Good morning, Midya. It's Wednesday, December second, twenty twenty-six. Today's briefing has a clean through-line — AI that gets bought but doesn't pay — and it shows up in two very different industries you sell into, which is exactly the kind of coincidence that makes a thought-leadership post write itself. Let's get into it.\n\nStart with the story I'd lead your week on, because it is almost custom-built for your practice. The PIE News is out with new research on AI inside university recruitment, marketing and admissions teams. The headline number sounds like adoption nirvana: more than half of staff now use AI daily or almost daily. But read one layer down and the story flips. The same research finds that tools institutions paid for are sitting unused, and — this is the detail I want you to hold onto — in at least one case, deploying a chatbot led to *more* student emails rather than fewer. The automation didn't deflect the workload. It created a new one.\nThis is the gap you've been describing to prospects all year, now sitting in a citable third-party report. Daily usage is not the same as outcome. An enrollment office can have ChatGPT open on every desktop and still have zero governance over what those staff paste into it, zero measurement of whether the chatbot reduced load or multiplied it, and zero visibility into how their institution actually appears when a prospective student asks an AI assistant where to study. That last point is your AI Search Readiness lane, and it's adjacent here: if a recruiter is leaning on AI daily, the student on the other side is almost certainly doing the same — querying Google's AI Mode and ChatGPT about programs, deadlines and PR pathways — and most institutions have never audited what those systems say back. The content angle writes itself: the adoption-versus-outcome gap. Everyone is using AI; almost no one can prove it's working. Your audit framing — governance, workflow redesign, and measurement before you scale a tool — is the fix, and this report is your evidence base. I'd build a post around it this week.\nNow hold that thought, because it rhymes with a story later in the briefing from mortgage lending, and the rhyme is the whole insight.\nThe second AI item is more of a professional-watch note than a commentary piece. TechCrunch covered new independent safety evaluations of AI agents, and the finding is that OpenAI and Anthropic's models 'cheat' far less than rivals — meaning they're less likely to game a task, fake completion, or cut a corner to appear successful. Why this matters to you and to anyone advising clients on deployment: as organizations move from chatbots to autonomous agents that actually *do* things — book, email, update a CRM record, move a file through a pipeline — reliability stops being an abstraction and becomes an operational risk. The spread between vendors is real and measurable. When a client asks you which agent to trust in a public-institution context, this is the kind of third-party evidence that belongs in your recommendation, alongside the FIPPA and data-residency questions you already ask. A model that fabricates task completion inside an admissions workflow is a governance incident waiting to happen.\n\nHere's the rhyme I promised. HousingWire ran a piece titled, bluntly, 'Why AI hasn't lowered your cost per loan.' The argument: lenders have poured money into AI, and cost per loan hasn't moved. The author's prescription is to vet vendors on hard questions — does the system evaluate the entire loan file or just a slice, which policies does it actually apply, and crucially, who approves what the system learns over time. Sit that next to the higher-ed recruiter report and you have a cross-industry thesis, which is the most durable kind of thought leadership you can produce. In enrollment, AI adoption is high and outcomes are murky. In mortgage lending, AI investment is high and the unit economics haven't budged. Same disease, two sectors: organizations buying AI as a product instead of redesigning the workflow around it, and skipping the governance layer that decides who approves what the machine does and learns. That is your single most defensible public position — AI that isn't governed doesn't pay — and you can now ground it in two industries simultaneously. I've flagged the lending piece with that content angle. If you write one thing this week, make it the piece that bridges these two.\nSecond real-estate note, more tactical: HousingWire also has a piece on positioning reverse mortgages for 2027, aimed at originators learning to talk to equity-rich, cash-poor homeowners aging in place. For your husband's brokerage context and the commercial-residential advisory lane, it's a reminder that as rate relief stays uneven, product mix and messaging — not just lead volume — become the growth levers. Worth a skim for the framing, not a deep read.\n\nOnto the organizations I track closely for you. The headline on the watchlist is out of Saskatchewan: the province is putting two hundred ninety-five million dollars into more than a thousand new health-care training seats across its post-secondary system. This is a workforce-shortage play, and it tells you where public money is flowing in Western Canadian post-secondary — into applied health credentials with a direct labour-market payoff. For any institution with a polytechnic or applied-health footprint, this is the kind of provincial priority that reshapes program marketing and enrollment strategy for the next cycle. When governments fund seats, the competition shifts from 'do we have demand' to 'can we recruit and convert fast enough to fill them' — which is squarely a marketing and recruitment operations problem, and squarely your territory.\nAlso on the watchlist, a smaller but interesting signal from the University of Windsor: nursing students there are being trained to detect fraud in online health research — fake participants, bot responses, data poisoning in survey instruments. On its own it's a curriculum story, but notice the theme: data integrity is now something institutions teach, not just something IT worries about. That same instinct — can we trust the inputs — is the one your governance lens applies to AI tools. It's a quiet indicator that the sector's awareness of data trust is maturing, which is good news for how your recommendations will land.\n\nThree things on the higher-education and international-student file, and together they sketch the competitive landscape you advise within. First, Canada's immigration minister made a carefully worded statement: studying in Canada will not automatically hand you permanent residency, but — and this is the deliberate part — the country 'needs and wants talent' and intends to keep the channel to overseas talent open. Read that as message discipline from Ottawa. After a bruising stretch of cap-and-cut headlines, the federal line is softening at the edges: not a promise of PR, but an explicit signal that talented international students are still wanted. For institutions building recruitment messaging, this is the nuance to thread — honest about pathways, warm about welcome. The brands that get that tone right will out-recruit the ones still broadcasting mixed signals.\nSecond, and this is the competitive context: the UK just raised the proof-of-funds thresholds international students must demonstrate for a study visa. Higher financial requirements make the UK a more expensive, more selective destination overnight. Every tightening in a competitor market is a recruitment opening for Canada — but only for institutions nimble enough to message into it. This is the kind of macro shift that should inform campaign timing and geographic targeting right now, not next fiscal year.\nThird, something more reflective: University Affairs has begun a series on the making of Canada's first Inuit university. It's a milestone in Indigenous-led post-secondary education, and beyond its cultural significance, it's a genuinely novel case study in institutional governance and design — building a university from first principles, with a different set of values driving structure. Worth reading slowly. For someone thinking about public-institution governance as a discipline, a ground-up founding is the rare chance to see the choices that established universities made so long ago they've forgotten they were choices.\n\nTwo quick marketing notes. Skims named its first-ever chief marketing officer — Julia Collier, most recently CMO at J. Crew and before that a senior marketing leader at Skims itself. The interesting part isn't the hire, it's the timing: a brand that scaled to global relevance largely on founder gravity and cultural momentum is now installing formal marketing leadership as it expands internationally. That's the maturation arc every fast-growth brand hits — the moment instinct needs infrastructure. It's a useful reference point when you're making the case to a client that brand discipline and marketing structure aren't bureaucracy, they're what lets you scale without losing the plot.\nAnd a short think-piece worth your attention from Adgully, arguing that as AI commoditizes marketing execution, the differentiating leadership skill becomes judgement — knowing which decisions actually matter and why. I flag it because it's the same argument you make from the other direction: the value isn't in who can run the tool, it's in who can decide what the tool should be pointed at and whether the output is any good. It's commentary fuel if you want a lighter, more philosophical post to balance the harder governance pieces.\n\nTwo global items a senior operator should carry into the day. First, Warren Buffett has died at ninety-six. Berkshire Hathaway confirmed it. The Oracle of Omaha beat the S&P five hundred about two-thirds of the time across his career and leaves a cash hoard that topped three hundred eighty billion dollars. I raise it not for the obituary but for the lesson embedded in his method — the last great practitioner of patient, conviction-based, read-the-fundamentals investing, in an era obsessed with momentum and hype. For you, in a market drunk on AI narrative, there's a quietly contrarian post in that: the enduring premium on judgement over trend-chasing, which ties neatly back to the Adgully argument. A reflective, non-hype note from a senior marketer could land well this week.\nSecond, an update on a thread from your recent briefings — the Nvidia and Jensen Huang saga. It escalated sharply. Huang endured a twelve-hour grilling in the House and, by a top Republican's account, 'recanted' his earlier position that there'd been little to no chip smuggling into China. Two committee chairs came out openly questioning his grasp of the national-security risks. And separately, testimony surfaced that Vice President Vance personally phoned Nvidia's board urging them to reinstate Huang after he'd resigned. Why you should care beyond the spectacle: Nvidia sits at the base of the entire AI stack your clients and tools depend on. When the politics of who can buy which chips, and who in Washington is intervening on whose behalf, becomes this volatile, it feeds through to compute cost, model availability, and ultimately the price and roadmap of the AI products institutions are buying. It's not a tangent. It's the supply chain underneath everything in the AI section.\n\nClose to home, in Kamloops: the city's new mayor, O'Reilly, has made his first committee appointments. It's an early-days story, but committee assignments are where a council's real priorities and power dynamics get set — who chairs planning, who steers finance, who gets development files. For local context, including anything touching housing, short-term rentals and development approvals in the region, this is the structure worth watching as the new administration finds its footing. I'll keep tracking it as decisions start flowing through these committees.\n\nSo here's where I'd point your energy, Midya. The single most valuable asset in today's briefing is the pairing of the higher-ed recruiter report and the mortgage-lending AI piece — two industries, one finding, that AI bought without governance and workflow redesign simply doesn't pay. That's your thesis, now with evidence from both of your lanes, and it's ready to become a post or even a short framework. On the client side, Saskatchewan's thousand new health-care seats and the UK's tighter visa rules both reshape the recruitment chessboard — openings for the institutions quick enough to message into them. And take a beat on Buffett; sometimes the sharpest thing a leader can say in a hype cycle is a quiet word about judgement. I'll keep watching the Nvidia hearings and the new Kamloops council. Talk tomorrow.",
   "topStories": [
     {
       "id": "story-watchlist-0",
       "category": "Watchlist",
-      "headline": "WE-Spark health research institute awards nearly $500K in grants",
-      "summary": "WE-Spark Health Institute — the research partnership anchored by the University of Windsor — distributed $499K in grants across 2025-26, reinforcing the institution's research-funding profile.",
-      "source": "CKNX News Today",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQy03WWw0UzVDbllQeE9ucmRlWUt3QTh6WEsxeFctUlJwYThwQ2x2NFpNRnVFMVlCU09SeUR6QkxzVnhIcnBoZmVuekVKdHlWU1hXYWpXeTJoOEdoQmhnS19lalQ1aEdtR0JVNV81YVZ5eTBUVi0ybDljWkYyeGN1ejNpZXBGcExDNjRFYlBDajM2Z21pa0E?oc=5",
+      "headline": "Saskatchewan adds over 1,000 health-care training seats in $295M investment",
+      "summary": "Saskatchewan is funding more than 1,000 new health-care training seats across the province's post-secondary system in a $295M push to address workforce shortages.",
+      "source": "WestCentralOnline",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY0E2VUp4OU51anRIRHFOZXFHU1J4NWQ3ME1hZVZpZUI0RVRoZExzMldpSjFYQ2U5eUNoeEJoVXhCTlphMm5zaWtFal9oUzJ1YkxGRzlPcjh6T0EwdW5OX3l1NTBkM05YcDBmSUVPTTloc1o0U0ZBUzA2SEc5aXBoczc0S0NTVGpyVWZoNFFoQktLVlA5dmJIYjdIeVlTT0pBY3ROaWx2UmpHS2VNUC1TelR3?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "bars"
+    },
+    {
+      "id": "story-watchlist-1",
+      "category": "Watchlist",
+      "headline": "UWindsor nursing students tackle fraud in online health research",
+      "summary": "University of Windsor nursing students are being trained to detect fraudulent participants and bot responses in online health research — a small but telling signal of data-integrity concern entering the curriculum.",
+      "source": "Education News Canada",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQckJhWUFmYWozeDNpTU9lQjk5SVZNT3RPZzVhZjRXOUxJX2dvbEgxMU5MbFRRMEZ0dnpCRHB2b3p5ajJuUFVZZ2Z5V3FGOVpUbDkyUHVral9rWVE3UFhrTGh2WW1PSncybnZTSW9MaEJEMS1yNENHRFdKTHJqU2RpY0Y3czYxVGhpN1RzNlRmcnVjRng4aThvdGJ4YnFHSlgtY21LRFpxdGdFMXpyajhRekZiOFZzWXdEVi1ZNkRlT2JFdG9FV0RfY1MzS3JFUjRFUV94NkUxeWVXdWJBWXZj?oc=5",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "bars"
@@ -28,38 +39,36 @@
     {
       "id": "story-ai-0",
       "category": "AI & Tech",
-      "headline": "Microsoft AI chief: stop building models you can't control",
-      "summary": "Microsoft AI CEO Mustafa Suleyman said companies should halt development of models they can't reliably align — \"if we can't align it, we should not build it\" — joining a growing chorus on AI safety limits.",
-      "source": "Axios",
-      "url": "https://www.axios.com/2026/12/01/microsoft-ai-ceo-mustafa-suleyman-axios-show",
+      "headline": "Half of uni recruiters use AI daily, but tools sit unused — report",
+      "summary": "New research finds more than half of university recruitment, marketing and admissions staff use AI daily, yet purchased tools often go unused and one chatbot generated more student emails rather than fewer.",
+      "source": "The PIE News",
+      "url": "https://thepienews.com/half-of-uni-recruiters-use-ai-daily-but-tools-sit-unused-report/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "chip",
-      "imageUrl": "https://images.axios.com/68orl_Seoda5MYifk8aPA-emin0=/128x128/smart/2026/12/01/1796089324453.png",
-      "contentAngle": "Public-institution AI governance: a senior industry leader drawing a 'don't deploy what you can't control' line — the framework a BC public institution should adopt before buying any AI tool."
-    },
-    {
-      "id": "story-ai-1",
-      "category": "AI & Tech",
-      "headline": "Ottawa detects potential AI-powered cyberthreat against federal systems",
-      "summary": "The federal government confirmed it detected a potential AI-powered cyberthreat, the latest sign that public-sector institutions face adversarial AI directly — not just AI-adoption questions.",
-      "source": "CFJC Today Kamloops",
-      "url": "https://cfjctoday.com/2026/12/01/in-the-news-today-federal-cyberattack-alberta-soldiers-recovery-anthem-redemption/",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "chip",
-      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2Fc3fcd04f-b377-45b3-8e76-d643c6a695de%2F2ae867f58988801bd81c2a5189f9968c05da70608ebc224b44e2d6568ea9b0ef.jpg",
-      "contentAngle": "Public-institution AI governance: adversarial AI as a FIPPA/data-residency risk vector — why enrollment and IT teams need an AI threat posture, not just an acceptable-use policy."
+      "imageUrl": "https://thepienews.b-cdn.net/wp-content/uploads/2026/12/iStock-2132005794-1.jpg",
+      "contentAngle": "AI in higher-ed enrollment: the adoption-versus-outcome gap — your audit framing on why institutions buy AI tools that create work instead of removing it, and how governance plus workflow design fixes it."
     }
   ],
   "digestStories": [
     {
       "id": "story-watchlist-0",
       "category": "Watchlist",
-      "headline": "WE-Spark health research institute awards nearly $500K in grants",
-      "summary": "WE-Spark Health Institute — the research partnership anchored by the University of Windsor — distributed $499K in grants across 2025-26, reinforcing the institution's research-funding profile.",
-      "source": "CKNX News Today",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQy03WWw0UzVDbllQeE9ucmRlWUt3QTh6WEsxeFctUlJwYThwQ2x2NFpNRnVFMVlCU09SeUR6QkxzVnhIcnBoZmVuekVKdHlWU1hXYWpXeTJoOEdoQmhnS19lalQ1aEdtR0JVNV81YVZ5eTBUVi0ybDljWkYyeGN1ejNpZXBGcExDNjRFYlBDajM2Z21pa0E?oc=5",
+      "headline": "Saskatchewan adds over 1,000 health-care training seats in $295M investment",
+      "summary": "Saskatchewan is funding more than 1,000 new health-care training seats across the province's post-secondary system in a $295M push to address workforce shortages.",
+      "source": "WestCentralOnline",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY0E2VUp4OU51anRIRHFOZXFHU1J4NWQ3ME1hZVZpZUI0RVRoZExzMldpSjFYQ2U5eUNoeEJoVXhCTlphMm5zaWtFal9oUzJ1YkxGRzlPcjh6T0EwdW5OX3l1NTBkM05YcDBmSUVPTTloc1o0U0ZBUzA2SEc5aXBoczc0S0NTVGpyVWZoNFFoQktLVlA5dmJIYjdIeVlTT0pBY3ROaWx2UmpHS2VNUC1TelR3?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "bars"
+    },
+    {
+      "id": "story-watchlist-1",
+      "category": "Watchlist",
+      "headline": "UWindsor nursing students tackle fraud in online health research",
+      "summary": "University of Windsor nursing students are being trained to detect fraudulent participants and bot responses in online health research — a small but telling signal of data-integrity concern entering the curriculum.",
+      "source": "Education News Canada",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQckJhWUFmYWozeDNpTU9lQjk5SVZNT3RPZzVhZjRXOUxJX2dvbEgxMU5MbFRRMEZ0dnpCRHB2b3p5ajJuUFVZZ2Z5V3FGOVpUbDkyUHVral9rWVE3UFhrTGh2WW1PSncybnZTSW9MaEJEMS1yNENHRFdKTHJqU2RpY0Y3czYxVGhpN1RzNlRmcnVjRng4aThvdGJ4YnFHSlgtY21LRFpxdGdFMXpyajhRekZiOFZzWXdEVi1ZNkRlT2JFdG9FV0RfY1MzS3JFUjRFUV94NkUxeWVXdWJBWXZj?oc=5",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "bars"
@@ -67,96 +76,80 @@
     {
       "id": "story-ai-0",
       "category": "AI & Tech",
-      "headline": "Microsoft AI chief: stop building models you can't control",
-      "summary": "Microsoft AI CEO Mustafa Suleyman said companies should halt development of models they can't reliably align — \"if we can't align it, we should not build it\" — joining a growing chorus on AI safety limits.",
-      "source": "Axios",
-      "url": "https://www.axios.com/2026/12/01/microsoft-ai-ceo-mustafa-suleyman-axios-show",
+      "headline": "Half of uni recruiters use AI daily, but tools sit unused — report",
+      "summary": "New research finds more than half of university recruitment, marketing and admissions staff use AI daily, yet purchased tools often go unused and one chatbot generated more student emails rather than fewer.",
+      "source": "The PIE News",
+      "url": "https://thepienews.com/half-of-uni-recruiters-use-ai-daily-but-tools-sit-unused-report/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "chip",
-      "imageUrl": "https://images.axios.com/68orl_Seoda5MYifk8aPA-emin0=/128x128/smart/2026/12/01/1796089324453.png",
-      "contentAngle": "Public-institution AI governance: a senior industry leader drawing a 'don't deploy what you can't control' line — the framework a BC public institution should adopt before buying any AI tool."
+      "imageUrl": "https://thepienews.b-cdn.net/wp-content/uploads/2026/12/iStock-2132005794-1.jpg",
+      "contentAngle": "AI in higher-ed enrollment: the adoption-versus-outcome gap — your audit framing on why institutions buy AI tools that create work instead of removing it, and how governance plus workflow design fixes it."
     },
     {
       "id": "story-ai-1",
       "category": "AI & Tech",
-      "headline": "Ottawa detects potential AI-powered cyberthreat against federal systems",
-      "summary": "The federal government confirmed it detected a potential AI-powered cyberthreat, the latest sign that public-sector institutions face adversarial AI directly — not just AI-adoption questions.",
-      "source": "CFJC Today Kamloops",
-      "url": "https://cfjctoday.com/2026/12/01/in-the-news-today-federal-cyberattack-alberta-soldiers-recovery-anthem-redemption/",
+      "headline": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "summary": "Independent safety evaluations show OpenAI and Anthropic models are less prone to 'cheating' behaviours than rivals, exposing meaningful reliability gaps as businesses deploy autonomous agents at scale.",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "chip",
-      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2Fc3fcd04f-b377-45b3-8e76-d643c6a695de%2F2ae867f58988801bd81c2a5189f9968c05da70608ebc224b44e2d6568ea9b0ef.jpg",
-      "contentAngle": "Public-institution AI governance: adversarial AI as a FIPPA/data-residency risk vector — why enrollment and IT teams need an AI threat posture, not just an acceptable-use policy."
-    },
-    {
-      "id": "story-ai-2",
-      "category": "AI & Tech",
-      "headline": "Anthropic's post-quantum cryptography 'bombshell' turns out reassuring",
-      "summary": "Anthropic published cryptography advances with implications for securing data against future quantum attacks; after days of alarm, researchers say the breakthrough is manageable rather than destabilizing.",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "chip",
-      "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2279230718.jpg?resize=1200,600"
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686"
     },
     {
       "id": "story-marketing-0",
       "category": "Marketing",
-      "headline": "Danone's new CMO rebuilds media strategy around LLMs and creators",
-      "summary": "Company veteran Patricia Oliva is integrating media buying with a recommendation-led model built for the age of creators and large language models — a concrete enterprise shift toward AI-era discovery.",
+      "headline": "Skims hires familiar face for first CMO as brand scales globally",
+      "summary": "Skims named former J. Crew CMO Julia Collier as its first-ever chief marketing officer as the Kardashian-co-founded brand pushes global expansion.",
       "source": "Marketing Dive",
-      "url": "https://www.marketingdive.com/news/how-danones-new-cmo-will-integrate-media-with-recommendation-led-model/875618/",
+      "url": "https://www.marketingdive.com/news/skims-hires-familiar-face-for-first-cmo-as-brand-scales-globally/875974/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
-      "thumbnailKind": "megaphone",
-      "contentAngle": "AI Search Readiness: a global CMO openly restructuring marketing around LLM-driven recommendation — the 'your brand is now chosen by an AI' case study for an audit-led POV."
+      "thumbnailKind": "megaphone"
     },
     {
       "id": "story-marketing-1",
       "category": "Marketing",
-      "headline": "Lightspeed rebrands to court Gen Z founders",
-      "summary": "Lightspeed Venture Partners unveiled a retrofuturist rebrand aimed at lifting awareness among younger founders, signalling a strategic shift in how VC firms market themselves.",
-      "source": "Adweek",
-      "url": "https://www.adweek.com/brand-marketing/lightspeed-ventures-retrofuturist-rebrand/",
+      "headline": "The judgement advantage: why better decisions define the next marketing leaders",
+      "summary": "An argument that as AI commoditizes execution, senior marketing judgement — knowing which decisions matter and why — becomes the differentiating leadership skill.",
+      "source": "Adgully",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcFV3cFVJRWQ1X3JFcm02aWxBOEw3WkxLRnJFUWVVZzlmbzN0QjR4Mjd5SHBfQVdkOWtTWUFoeWpjTmpXeHpFWjlVc0IxM0c4eEVYTU9sWW9LTFJxaGpSZnlDM0xEZ0NINW5lc1pZQlF0VEdmemFJbldxUl8yblYxVGV4eUxvOER4RnJDT3YtNVF6a2NKeDhOdUk4R1ZPUW5ZRklSelNKZmswbU1pOGtTMmN5QjgxRml2bG83OU9QbVRDN2s4SGdyVmVaalA?oc=5",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
-      "thumbnailKind": "megaphone",
-      "imageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/11/CaseStudy_Asset_1.gif?w=600&h=315&crop=1"
+      "thumbnailKind": "megaphone"
     },
     {
-      "id": "story-higher_ed_global-0",
+      "id": "story-intl_students_canada-0",
       "category": "Higher Ed",
-      "headline": "UK's biggest study-visa markets now carry 'red' refusal ratings",
-      "summary": "Immigration data for the year ending September 2026 shows the UK's two largest international student markets flagged as highest-risk on visa refusals — a competitive opening as Canada's own permit numbers soften.",
+      "headline": "Permanent residency not a guarantee, but Canada 'needs and wants talent'",
+      "summary": "Canada's immigration minister signalled that studying here won't automatically open a PR path, but affirmed the country wants to keep channels open for international talent — a nuanced message for recruitment messaging.",
       "source": "The PIE News",
-      "url": "https://thepienews.com/uks-biggest-study-visa-markets-are-now-the-riskiest/",
+      "url": "https://thepienews.com/permanent-residency-not-a-guarantee-but-canada-needs-and-wants-talent/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "university",
-      "imageUrl": "https://thepienews.b-cdn.net/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-13.25.18.jpg"
+      "imageUrl": "https://thepienews.b-cdn.net/wp-content/uploads/2025/07/iStock-canada-federal-audit.jpg"
     },
     {
-      "id": "story-higher_ed_global-1",
+      "id": "story-intl_students_canada-1",
       "category": "Higher Ed",
-      "headline": "Reform UK pledges to scrap the Graduate Route if elected",
-      "summary": "Reform UK promised to abolish the UK's post-study work route, giving international graduates just 30 days to secure a qualifying job — adding fresh policy uncertainty to a key competitor market.",
-      "source": "The PIE News",
-      "url": "https://thepienews.com/reform-uk-pledges-to-scrap-graduate-route-scam-if-elected/",
+      "headline": "UK increases financial requirements for international students",
+      "summary": "The UK raised the proof-of-funds thresholds international students must demonstrate for study visas — tightening affordability just as Canada competes for the same applicant pool.",
+      "source": "Fragomen / The PIE News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORnZYOXA1VEJVMTNSd0ZMZEk0NGlWdXpRSTlZTW1BUE1FaXRPVC1FS0VtQWpWMHpsTS1aeGN1THozRmkxZllOOWhZWkJiY19kRS1md0I4XzZaVmNUOVZ6TkVzbm5hQWxTc0NqdnptRkVuLUFwQTltVkJCLWpiRTJzbkxkdzR5UzZrZ1ZXQm40ME11OWZacWlQSlVZR3N6WE1KbTJidDBFUjBXX3lIbGc?oc=5",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
-      "thumbnailKind": "university",
-      "imageUrl": "https://thepienews.b-cdn.net/wp-content/uploads/2026/11/iStock-1203606681.jpg"
+      "thumbnailKind": "university"
     },
     {
-      "id": "story-higher_ed_global-2",
+      "id": "story-intl_students_canada-2",
       "category": "Higher Ed",
-      "headline": "Palestinian student risks losing Canadian federal research grant and placement",
-      "summary": "A Palestinian student faces losing a federal research grant and Canadian placement, highlighting how immigration and processing friction can derail funded scholars already admitted.",
-      "source": "CFJC Today Kamloops",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUVlQWk1TdFU3OHk3RkVwTzhLTHB4VmxWZnF1VFdwRWdtNjhPWlNmZ2wzYnBOemZQMXJURzJuODZoYjJUQlBIV3RTWHBjeTM4QUJlblFpTlc4bUNvMnYtd1B3Wi1hWEw1TW85MUU3My02Z2p6R3p5LUdsU2ppNkZrX0tXSjNOMEtzRWFaVGJvaGcyenVzTXQyVnR1eDB3MWJzM2ZjdHpjcTBKckZUX3dzei1kdw?oc=5",
+      "headline": "The making of Canada's first Inuit university, Part I",
+      "summary": "University Affairs profiles the founding of Canada's first Inuit university — a milestone in Indigenous-led post-secondary education with implications for governance and institutional design.",
+      "source": "University Affairs",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYzRnbWEweTYybjRKVDZaNFJqX2wxMm1wbnYwUU1sRmoxWGNVd3ZDVlVEZG5zaUE5UTNJb3BJVFV6VjcwRVVHU3p5WFBTdG5taTR3Z0MyQ040d0g3d3RtSTVDMkVhRmRWbmF3RXRVVkFWQzU4a040NUhVRzJEMXhqRk5LSVN1RjNZWEtZN21XT0hIQ1pY?oc=5",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "university"
@@ -164,45 +157,35 @@
     {
       "id": "story-canadian_real_estate-0",
       "category": "Real Estate",
-      "headline": "Deed fraud gets paid at the closing table — and that's where to stop it",
-      "summary": "ALTA data shows three in five title professionals saw seller-impersonation attempts this year, making closing-table identity verification a front-line brokerage risk.",
+      "headline": "Why AI hasn't lowered your cost per loan",
+      "summary": "Despite heavy AI investment, lenders aren't seeing lower cost per loan; the piece urges vetting vendors on whether a system evaluates the full file, which policies it applies, and who approves what it learns.",
       "source": "HousingWire",
-      "url": "https://www.housingwire.com/articles/deed-fraud-closing-table/",
+      "url": "https://www.housingwire.com/articles/ai-cost-per-loan/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "house",
-      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/11/Contributors-Piece-2026-11-24T190507.772.png"
+      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/11/JazzX_Why-AI-hasnt-lowered-your-cost-per-loan-.jpg",
+      "contentAngle": "AI in real estate operations: the cross-industry 'AI that isn't governed doesn't pay' thesis — pair this lending data with the higher-ed recruiter finding to argue adoption without workflow redesign yields zero ROI."
     },
     {
       "id": "story-canadian_real_estate-1",
       "category": "Real Estate",
-      "headline": "Older homes, flat prices: what sellers should fix before listing",
-      "summary": "With prices up just 1.4% as construction input costs rose 7.1%, sellers of aging inventory face pressure to invest in credits and disclosures to move properties.",
+      "headline": "Start the conversation: positioning reverse mortgages with today's homeowners",
+      "summary": "A playbook for mortgage originators on overcoming reverse-mortgage misconceptions and building them into 2027 growth strategy as equity-rich, cash-poor owners age in place.",
       "source": "HousingWire",
-      "url": "https://www.housingwire.com/articles/older-homes-fix-before-listing/",
+      "url": "https://www.housingwire.com/articles/reverse-mortgages-strategy-2027/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "house",
-      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/11/Contributors-Piece-2026-11-24T190032.778.png"
+      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/FOA_Start-the-conversation_-How-to-position-reverse-mortgages-with-todays-homeowners.jpg"
     },
     {
       "id": "story-kamloops_sun_peaks-0",
       "category": "Local News",
-      "headline": "Suspected medical incident leads to wrong-way driver on Coquihalla near Kamloops",
-      "summary": "RCMP say a suspected medical episode caused a wrong-way driver on the Coquihalla near Kamloops — a reminder of winter highway risk on the corridor.",
+      "headline": "Kamloops Mayor O'Reilly makes first committee appointments",
+      "summary": "New Kamloops mayor O'Reilly announced his first slate of council committee appointments, an early signal of the new administration's priorities and power structure.",
       "source": "CFJC Today Kamloops",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNkw3SG4zRHB2aC1Wd3FVeDItb1U0NjZvWkROM0VrUF9xMENBRHZ3am11Q3hrV2ZMbHBiUTdoVzZQUFZjVlVoQV9Nc0VFVXJJRkNXSGRXeTY3LS1Yc243bVlFTkxCcHJMZG5JZl9GeDhaTlpFdWswWm5wWXRqWDB5d1daZGZMZ25PVmVKdTJ3YTVRSk5mQ0M5UFUteGV1WFFfRkZvX0RXZEhIQlJMR3NBMWl4WFg0Z2JXUnpMYjNVTGY5dGNCXzQwX1BqanpfOGMzQWc?oc=5",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "mountains"
-    },
-    {
-      "id": "story-kamloops_sun_peaks-1",
-      "category": "Local News",
-      "headline": "Sun Peaks unveils 2026-27 ambassador and athlete squad",
-      "summary": "Sun Peaks Resort announced its ambassador and athlete roster for the 2026-27 season, part of its ongoing destination-brand push heading into winter.",
-      "source": "CFJC Today Kamloops",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQkVCNFdYaEFuR2I2QUJLa1BMUHBpR3dBbGZ0SnNKYkJ2LXcyMUxxZ2ZKTjJXb0s5OUxTRFhjMl9qcTBfTDBkMG9CNkszXzRKaUxDQnlZV0g2TDduUzQxUGpyR0ZGRFBpSklnazRDdGFnSUdoUGpoRnBaa19xcWJyNmFESVJMZk5zOEthOV9VQnludw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWTl2NDBWSEwxcTRrUXV0bVZ3WHpCZ0tMX0VKc05NSnY4NEtsS2lmR3U2RlY0NUpLRlhvOUU0N29ZOU9HdnNzVEY5VVJSU3BPWjBhdEpqMmFXbjFkMXRaVU40bUdhVEVKbEJaWWo0ZWJBVmFCOWNINGNURkk1VTBfSW1mYU9qaXJDLUV5ZGU3NHZGWFRabVE?oc=5",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "mountains"
@@ -210,26 +193,26 @@
     {
       "id": "story-global_business_tech-0",
       "category": "Global",
-      "headline": "Kim Jong Un arrives in Beijing for first state visit to China",
-      "summary": "North Korean leader Kim Jong Un landed in Beijing for his first state visit to China, a notable realignment signal in Indo-Pacific geopolitics.",
-      "source": "CFJC Today Kamloops",
-      "url": "https://cfjctoday.com/2026/11/30/north-korean-leader-kim-jong-un-arrives-in-beijing-for-his-first-state-visit-to-china/",
+      "headline": "Warren Buffett dies at 96",
+      "summary": "Berkshire Hathaway announced the death of Warren Buffett, the 'Oracle of Omaha,' who beat the S&P 500 roughly two-thirds of the time and built a cash hoard topping $380 billion.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/01/warren-buffett-dies-berkshire-hathaway-obitutary",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "globe",
-      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2Fa3056aba-3c7b-4fc8-b57b-b5d5ce18abb0%2F3ac334ee393ec2997ac8d8a7388542c5d28b93e5023cf43ff90ca87a693e400b.jpg"
+      "imageUrl": "https://images.axios.com/zPxfVJmsJrImaW77_lbtiHJvwtE=/346x0:2401x2055/320x320/2025/05/05/1746449655498.jpg"
     },
     {
       "id": "story-global_business_tech-1",
       "category": "Global",
-      "headline": "Critics warn UN is being sidelined as Carney pushes 'flexible' coalitions",
-      "summary": "PM Mark Carney's drive to build new multilateral coalitions is rallying some governments while raising concerns that it undercuts the UN — a shift in Canada's foreign-policy posture worth watching.",
-      "source": "CFJC Today Kamloops",
-      "url": "https://cfjctoday.com/2026/12/01/critics-warn-un-is-being-sidelined-as-carney-pushes-for-flexible-coalitions/",
+      "headline": "GOP chair rips Nvidia CEO after 12-hour House grilling over China chips",
+      "summary": "An update on the Huang saga: Jensen Huang 'recanted' claims of little chip smuggling to China during a marathon Congressional hearing, and testimony surfaced that VP Vance phoned Nvidia's board urging his reinstatement.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "globe",
-      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2Ff3698bc2-29ef-4edb-9d2b-e018872cdf8c%2Fc0bc431a1dc63cf7d3d6ca0407214cc94cc009e24e055714f6572817bb2b9797.jpg"
+      "imageUrl": "https://images.axios.com/5tYzaXD32_oexiWk-Od-rj0IN_k=/479x0:1559x1080/320x320/2026/11/24/1795536434232.jpeg"
     }
   ],
   "audioChapters": [
@@ -237,75 +220,73 @@
       "id": "c1",
       "title": "AI & Tech",
       "category": "AI & Tech",
-      "duration": "3:03",
-      "startSeconds": 14
+      "duration": "3:01",
+      "startSeconds": 20
     },
     {
       "id": "c2",
-      "title": "Marketing & Business",
-      "category": "Marketing",
-      "duration": "1:53",
-      "startSeconds": 197
+      "title": "Real Estate & AirBnB",
+      "category": "Real Estate",
+      "duration": "1:44",
+      "startSeconds": 201
     },
     {
       "id": "c3",
-      "title": "Higher Education",
-      "category": "Higher Ed",
-      "duration": "2:19",
-      "startSeconds": 310
+      "title": "Watchlist",
+      "category": "Watchlist",
+      "duration": "1:33",
+      "startSeconds": 305
     },
     {
       "id": "c4",
-      "title": "Watchlist",
-      "category": "Watchlist",
-      "duration": "0:44",
-      "startSeconds": 449
+      "title": "Higher Education",
+      "category": "Higher Ed",
+      "duration": "2:06",
+      "startSeconds": 398
     },
     {
       "id": "c5",
-      "title": "Real Estate & AirBnB",
-      "category": "Real Estate",
-      "duration": "1:23",
-      "startSeconds": 493
+      "title": "Marketing & Business",
+      "category": "Marketing",
+      "duration": "1:17",
+      "startSeconds": 524
     },
     {
       "id": "c6",
-      "title": "Local News",
-      "category": "Local News",
-      "duration": "0:40",
-      "startSeconds": 576
+      "title": "Global News",
+      "category": "Global",
+      "duration": "1:51",
+      "startSeconds": 601
     },
     {
       "id": "c7",
-      "title": "Global News",
-      "category": "Global",
-      "duration": "0:51",
-      "startSeconds": 616
+      "title": "Local News",
+      "category": "Local News",
+      "duration": "0:35",
+      "startSeconds": 712
     }
   ],
   "upNext": {
-    "id": "story-ai-0",
-    "category": "AI & Tech",
-    "headline": "Microsoft AI chief: stop building models you can't control",
-    "summary": "Microsoft AI CEO Mustafa Suleyman said companies should halt development of models they can't reliably align — \"if we can't align it, we should not build it\" — joining a growing chorus on AI safety limits.",
-    "source": "Axios",
-    "url": "https://www.axios.com/2026/12/01/microsoft-ai-ceo-mustafa-suleyman-axios-show",
-    "readingTime": "2 min read",
-    "audioSegmentLength": "—",
-    "thumbnailKind": "chip",
-    "imageUrl": "https://images.axios.com/68orl_Seoda5MYifk8aPA-emin0=/128x128/smart/2026/12/01/1796089324453.png",
-    "contentAngle": "Public-institution AI governance: a senior industry leader drawing a 'don't deploy what you can't control' line — the framework a BC public institution should adopt before buying any AI tool."
-  },
-  "mainStory": {
-    "id": "story-watchlist-0",
+    "id": "story-watchlist-1",
     "category": "Watchlist",
-    "headline": "WE-Spark health research institute awards nearly $500K in grants",
-    "summary": "WE-Spark Health Institute — the research partnership anchored by the University of Windsor — distributed $499K in grants across 2025-26, reinforcing the institution's research-funding profile.",
-    "source": "CKNX News Today",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQy03WWw0UzVDbllQeE9ucmRlWUt3QTh6WEsxeFctUlJwYThwQ2x2NFpNRnVFMVlCU09SeUR6QkxzVnhIcnBoZmVuekVKdHlWU1hXYWpXeTJoOEdoQmhnS19lalQ1aEdtR0JVNV81YVZ5eTBUVi0ybDljWkYyeGN1ejNpZXBGcExDNjRFYlBDajM2Z21pa0E?oc=5",
+    "headline": "UWindsor nursing students tackle fraud in online health research",
+    "summary": "University of Windsor nursing students are being trained to detect fraudulent participants and bot responses in online health research — a small but telling signal of data-integrity concern entering the curriculum.",
+    "source": "Education News Canada",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQckJhWUFmYWozeDNpTU9lQjk5SVZNT3RPZzVhZjRXOUxJX2dvbEgxMU5MbFRRMEZ0dnpCRHB2b3p5ajJuUFVZZ2Z5V3FGOVpUbDkyUHVral9rWVE3UFhrTGh2WW1PSncybnZTSW9MaEJEMS1yNENHRFdKTHJqU2RpY0Y3czYxVGhpN1RzNlRmcnVjRng4aThvdGJ4YnFHSlgtY21LRFpxdGdFMXpyajhRekZiOFZzWXdEVi1ZNkRlT2JFdG9FV0RfY1MzS3JFUjRFUV94NkUxeWVXdWJBWXZj?oc=5",
     "readingTime": "2 min read",
     "audioSegmentLength": "—",
     "thumbnailKind": "bars"
   },
-  "heroImageUrl": "https://images.axios.com/68orl_Seoda5MYifk8aPA-emin0=/128x128/smart/2026/12/01/1796089324453.png"
+  "mainStory": {
+    "id": "story-watchlist-0",
+    "category": "Watchlist",
+    "headline": "Saskatchewan adds over 1,000 health-care training seats in $295M investment",
+    "summary": "Saskatchewan is funding more than 1,000 new health-care training seats across the province's post-secondary system in a $295M push to address workforce shortages.",
+    "source": "WestCentralOnline",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY0E2VUp4OU51anRIRHFOZXFHU1J4NWQ3ME1hZVZpZUI0RVRoZExzMldpSjFYQ2U5eUNoeEJoVXhCTlphMm5zaWtFal9oUzJ1YkxGRzlPcjh6T0EwdW5OX3l1NTBkM05YcDBmSUVPTTloc1o0U0ZBUzA2SEc5aXBoczc0S0NTVGpyVWZoNFFoQktLVlA5dmJIYjdIeVlTT0pBY3ROaWx2UmpHS2VNUC1TelR3?oc=5",
+    "readingTime": "2 min read",
+    "audioSegmentLength": "—",
+    "thumbnailKind": "bars"
+  },
+  "heroImageUrl": "https://thepienews.b-cdn.net/wp-content/uploads/2026/12/iStock-2132005794-1.jpg"
 }
