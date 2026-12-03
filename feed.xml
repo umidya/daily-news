@@ -12,19 +12,19 @@
       <link>https://umidya.github.io/daily-news</link>
     </image>
     <language>en-CA</language>
-    <lastBuildDate>Wed, 02 Dec 2026 08:07:59 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:36:57 +0000</lastBuildDate>
     <itunes:author>Daily News</itunes:author>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <item>
-      <title>Daily News for Wednesday, December 2, 2026</title>
-      <link>https://umidya.github.io/daily-news/digests/2026-12-02.html</link>
-      <description>Two threads dominate your day, Midya, and both feed directly into your 2026–2027 thought-leadership build. First, a clean piece of data: more than half of university recruitment and admissions staff now use AI daily, yet many of the tools they bought sit idle — and one chatbot ge...</description>
-      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-02.mp3</guid>
-      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-02.mp3" length="12756096" type="audio/mpeg"/>
-      <pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
+      <title>Daily News for Thursday, December 3, 2026</title>
+      <link>https://umidya.github.io/daily-news/digests/2026-12-03.html</link>
+      <description>Today's briefing is dominated by Canada's enrollment architecture for 2027 and the governance questions that sit underneath your entire practice. Ottawa has locked the study-permit cap at 309,670 and published provincial allocations — this is the single number that will shape eve...</description>
+      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-03.mp3</guid>
+      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-03.mp3" length="11643648" type="audio/mpeg"/>
+      <pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
