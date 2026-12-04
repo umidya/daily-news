@@ -12,19 +12,19 @@
       <link>https://umidya.github.io/daily-news</link>
     </image>
     <language>en-CA</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:36:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:35:49 +0000</lastBuildDate>
     <itunes:author>Daily News</itunes:author>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <item>
-      <title>Daily News for Thursday, December 3, 2026</title>
-      <link>https://umidya.github.io/daily-news/digests/2026-12-03.html</link>
-      <description>Today's briefing is dominated by Canada's enrollment architecture for 2027 and the governance questions that sit underneath your entire practice. Ottawa has locked the study-permit cap at 309,670 and published provincial allocations — this is the single number that will shape eve...</description>
-      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-03.mp3</guid>
-      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-03.mp3" length="11643648" type="audio/mpeg"/>
-      <pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
+      <title>Daily News for Friday, December 4, 2026</title>
+      <link>https://umidya.github.io/daily-news/digests/2026-12-04.html</link>
+      <description>Today's thread is visibility and verification — who gets seen, who gets counted, and who gets to vouch for quality. The sharpest signal for your practice is the AI-search story: brand visibility inside AI answers is now being named an explicit marketing priority, which is precise...</description>
+      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-04.mp3</guid>
+      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-04.mp3" length="12665856" type="audio/mpeg"/>
+      <pubDate>Fri, 04 Dec 2026 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
