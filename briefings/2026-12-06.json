@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 2,
+  "date": "Sunday, December 6, 2026",
+  "dateIso": "2026-12-06",
+  "greeting": "Good morning, Midya",
+  "totalDuration": "12:31",
+  "currentTime": "0:00",
+  "remaining": "12 min total",
+  "hookCopy": "Good morning, Midya.",
+  "digestIntro": "Two threads dominate today, and both land squarely inside your practice. First, the federal government has locked in its 2027 immigration math — a 403,000 study-permit ceiling with new intake cut to roughly 150,000 — which is the single biggest variable in every Canadian institution's enrollment forecast and the exact pressure point your higher-ed clients are budgeting against right now. Second, the OpenAI–Anthropic cryptography disclosure is a governance story dressed as a tech story: when frontier AI starts probing the math under internet security, every public institution bound by FIPPA and BC data-residency rules has to rethink what 'secure vendor' means.",
+  "digestReadingTime": "7 min read",
+  "whyItMatters": "Two threads dominate today, and both land squarely inside your practice. First, the federal government has locked in its 2027 immigration math — a 403,000 study-permit ceiling with new intake cut to roughly 150,000 — which is the single biggest variable in every Canadian institution's enrollment forecast and the exact pressure point your higher-ed clients are budgeting against right now. Second, the OpenAI–Anthropic cryptography disclosure is a governance story dressed as a tech story: when frontier AI starts probing the math under internet security, every public institution bound by FIPPA and BC data-residency rules has to rethink what 'secure vendor' means. Locally, a quiet Kamloops council item — restoring public access to the staff directory — is a textbook public-sector transparency-versus-privacy tension you can speak to credibly. Watch the loonie forecasts too; a weaker dollar reshapes both international-student affordability and cross-border real estate sentiment. The day's signal is clear: enrollment constraint and AI governance are converging into one advisory conversation, and you're positioned at the intersection.",
+  "audioUrl": "https://umidya.github.io/daily-news/audio/2026-12-06.mp3",
+  "audioDurationSeconds": 751,
+  "audioScript": "Good morning, Midya. It's Sunday, December sixth, twenty twenty-six. Two threads run through today's briefing — enrollment constraint and AI governance — and they happen to meet right where you work.\n\nLet's start with the number that moves everything in your higher-ed lane, because it firmed up overnight. This is a direct update on the study-permit story we've been tracking all week. Earlier reporting had the 2027 application cap sitting around three hundred and nine thousand. Now the fuller picture is out: Ottawa has set the overall 2027 study-permit target near four hundred and three thousand, but the headline that international wire outlets are leading with is the cut to new student intake — down to roughly one hundred and fifty thousand new arrivals. So the distinction matters. The total permit universe includes renewals and continuing students; the new intake is the fresh funnel. And that fresh funnel is being squeezed hard.\n\nHere's why I want you thinking about this not as a policy headline but as a client-strategy input. When the intake pie shrinks, the game stops being about growing the market and becomes entirely about winning share. Every institution you touch — the colleges, the polytechnics, the teaching universities — is now competing for a smaller pool of genuinely available new students. The institutions that thrive in a capped environment are not the ones with the biggest ad spend; they're the ones with the tightest conversion. That means knowing exactly which prospects are real, responding within minutes instead of days, and nurturing the shortlist relentlessly. This is precisely where your AI-in-enrollment thesis earns its keep. The pitch writes itself: in a capped market, volume marketing is wasted money, and AI-driven targeting plus conversion efficiency is how you protect your number. There's a thought-leadership piece in here — the argument that the permit cap is actually the best thing that ever happened to disciplined enrollment marketing, because it finally forces institutions to measure what works. I'd flag that as a post you could write this week while the number is fresh in everyone's inbox.\n\nAnd keep the affordability angle in your back pocket, because it connects to a currency story I'll get to shortly. A tighter cap plus a weaker Canadian dollar changes the calculus for foreign-currency families in ways that favour Canada on price even as the door narrows on access.\n\nNow to the AI story that should make you sit up, because it's a governance story wearing a technology costume. OpenAI and Anthropic each — independently — identified mathematical weaknesses in the cryptography that underpins internet security. Think about what that sentence means. The encryption that protects banking, government systems, health records, student data — its security rests on certain math problems being hard to solve. These two labs found that frontier AI can chip away at that hardness faster than expected. They disclosed the findings to the US government, which set off genuine alarm at federal security agencies, and then over the weekend the companies and the Trump administration issued coordinated statements essentially saying: don't panic, these aren't an immediate threat, the world is not ending.\n\nI want you to hold two things at once here. First, the reassurance is probably accurate for the near term — this isn't a 'all encryption is broken tomorrow' event. But second, and more important for your work, the direction of travel is now undeniable. The speed at which AI can attack cryptographic math is accelerating, and that forces every institution bound by FIPPA and BC data-residency obligations to rethink what 'secure vendor' even means. When you do a Public-Institution Governance Lens review for a client, the vendor security questions have traditionally been static — where does the data live, who can access it, is it encrypted at rest and in transit. This story tells you 'is it encrypted' is quietly becoming a moving target. The right advisory posture isn't alarm; it's building crypto-agility into procurement — asking vendors whether they can rotate to stronger standards quickly, whether their roadmap includes post-quantum-resilient methods, whether your client would even know if the ground shifted. That's your content angle too: a measured piece for public-sector leaders titled something like 'When AI starts probing encryption, what does FIPPA-grade security actually require?' You'd be one of very few voices connecting the frontier-AI headline to the practical governance checklist a BC institution needs. That's exactly the thought-leadership positioning you're building toward.\n\nTwo smaller AI items worth your awareness. YouTube announced it will stop paying subscription royalties on tracks that are fully AI-generated — while stopping short of removing or demonetizing them entirely. It's a hedge, not a ban, but it's one of the first concrete lines a major platform has drawn on synthetic content monetization, and it previews the kind of 'human-in-the-loop or no payout' logic that will eventually reach every content platform your clients publish on. And in the reputational-risk column, a Brooklyn arts venue, Pioneer Works, was forced to apologize and cancel a festival after artists revolted over it hosting a Palantir holiday party. The lesson there is simple and portable: AI-infrastructure brands now carry political and reputational freight by association. If you're advising a brand on partnerships or sponsorships, who you share a stage with is becoming a brand-safety question in a way it wasn't two years ago.\n\nOn the marketing-culture front, Axios has a sharp little piece on the Advent calendar craze devouring holiday content. Influencers are unboxing dozens of elaborate Advent calendars — spices, perfumes, beauty products — and turning a tradition built entirely around delayed gratification into an all-at-once unboxing spectacle. I mention it not for the novelty but because it's a clean case study in the mechanics you advise on: the 'little treat' psychology, the unboxing dopamine loop, and genuinely good deals combining to pull seasonal commerce. If you ever teach a workshop on why certain formats go viral, this is a tidy, current example of a product category engineering its own content engine. File it under reference material.\n\nTwo real estate and macro signals, both of which touch your currency and rate thinking. First, twenty-nine analysts now forecast the loonie sliding to one point three seven per US dollar within twelve months, as Canada's growth is expected to outpace its peers. This is a double-edged input for you. A weaker loonie makes Canada more affordable for international-student families paying in stronger currencies — which softens, at the margin, the blow of that tighter permit cap. And it shifts cross-border real estate math: US buyers and investors looking north get more for their money, which matters for the commercial investment-sales conversation in your real estate lane. Watch it, because a currency move of that size reshapes sentiment on both sides of your practice.\n\nSecond, a genuinely interesting structural observation from HousingWire: bond yields have recently been moving in tandem with AI stocks. Translation — if the AI sector wobbles, say an Nvidia stumble, it could actually pull bond yields and therefore mortgage rates down. That's a new and slightly unnerving transmission channel. We're not used to the housing market's cost of borrowing being hostage to a handful of AI megacaps, but that's increasingly the correlation. For anyone pricing real estate risk right now, it means the AI narrative and the mortgage-rate narrative are no longer separate conversations. Keep that in mind when your husband's brokerage talks about where rates are headed — the answer increasingly runs through the AI trade.\n\nClose to home now, and there's a nice cluster of Kamloops and Sun Peaks items. First, an update on the snow: Sun Peaks has opened more runs after what's being described as a slow start to the ski season. We'd noted the chairlift openings on fresh snow earlier in the week; this confirms the mountain is building out terrain, but that 'slow start' framing is worth watching. Resort-town visitation drives short-term-rental demand, and a late-opening season affects both the tone of the local economy and the rhythm of your own Sun Peaks property calculus.\n\nSecond, a regional access story with real economic stakes: a proposal to downgrade Kamloops Airport's classification is drawing organized opposition from the city and tourism officials, who worry about connectivity and the knock-on economic fallout. Airport status is one of those quiet infrastructure questions that shapes a region's growth trajectory for decades — fewer connections ripples into tourism, business travel, and ultimately real estate desirability. Worth following as it moves through the civic process.\n\nThird, on the housing supply front, a thirty-four-million-dollar Kamloops community land-trust housing project is on track for spring 2028 occupancy. Non-market housing advancing at that scale is a meaningful data point for the local supply picture, and land-trust models are an increasingly important piece of how BC communities try to hold affordability.\n\nAnd fourth — this is the one I'd mark for your governance notebook — Kamloops city council is urging the province to restore public access to its staff directory after a transparency rollback. On the surface it's a small municipal item. Underneath, it's a perfect local illustration of the exact tension you navigate professionally: the balance between privacy protection and public-sector transparency. When institutions pull back access in the name of privacy, they often erode legitimate public accountability, and the line between the two is precisely what a governance lens exists to clarify. You could use this as a concrete BC example in any public-institution content you write — it's relatable, it's local, and it's a clean teaching case.\n\nThree quick global and national items to round you out. At home, CSIS — Canada's spy agency — is facing an internal reckoning after employees told an ombudsperson about systemic unprofessional conduct, open disrespect, and harassment. A workplace-culture failure inside one of Ottawa's most sensitive institutions is both a governance story and a reminder that even the most secretive organizations aren't immune to the accountability questions every employer now faces.\n\nIn US politics, Senator Chuck Schumer, after surviving a bid to remove him as Senate Democratic leader, plans to announce he won't seek reelection in 2028. It's a marker of generational churn at the top of American politics, the kind of signal worth noting for anyone tracking where US policy winds are blowing over the next few years.\n\nAnd internationally, a long-running human story reached a close: two British men, Ryan Cornelius and Charles Ridley, have been freed after eighteen years in a Dubai prison. Their original ten-year sentences ended back in 2018 before UAE authorities extended their detention. It's a sobering reminder of how differently legal systems can operate across borders — relevant context for anyone whose business or family moves internationally.\n\nSo here's the throughline to carry into your week, Midya. The permit cut and the encryption disclosure aren't separate stories — they're two faces of the same reality you're building a practice around. Institutions are being asked to do more with less, and to trust AI systems whose risks are shifting under their feet. Your value is being the person who connects the strategic squeeze to the governance discipline that makes it survivable. I'd put the enrollment-cap-as-opportunity piece and the FIPPA-grade-encryption piece both on your writing shortlist this week; either one lands you squarely where you want to be seen. Have a thoughtful Sunday, and I'll have the next one ready for you tomorrow.",
+  "topStories": [
+    {
+      "id": "story-ai-0",
+      "category": "AI & Tech",
+      "headline": "OpenAI and Anthropic say they found weaknesses in internet cryptography — then coordinated with Washington to calm fears",
+      "summary": "The two labs independently identified mathematical weaknesses in the cryptography underpinning internet security, disclosed them to the US government, and issued joint statements insisting the flaws 'aren't an immediate threat.'",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://images.axios.com/dvaiLCr3GVpx7LBGu0L9Hcfvkkg=/320x320/smart/2025/01/21/191412-1737486852615.jpg",
+      "contentAngle": "Public-institution AI governance: when frontier AI probes the math under encryption, 'secure vendor' needs redefining — a FIPPA/data-residency readiness take for public-sector clients."
+    },
+    {
+      "id": "story-ai-1",
+      "category": "AI & Tech",
+      "headline": "YouTube cuts 'fully AI' tracks off subscription payouts",
+      "summary": "YouTube will stop paying subscription royalties on entirely AI-generated music tracks, stopping short of removing or fully demonetizing them — an early line in the sand on synthetic content monetization.",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800"
+    },
+    {
+      "id": "story-ai-2",
+      "category": "AI & Tech",
+      "headline": "Brooklyn arts venue faces backlash after hosting Palantir holiday party",
+      "summary": "Pioneer Works apologized and cancelled a festival after artists revolted over its hosting of a Palantir event — a reminder that AI-infrastructure brands now carry reputational freight by association.",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&amp;strip=all&amp;crop=0%2C10.782006784713%2C100%2C78.435986430574&amp;w=1200"
+    }
+  ],
+  "digestStories": [
+    {
+      "id": "story-ai-0",
+      "category": "AI & Tech",
+      "headline": "OpenAI and Anthropic say they found weaknesses in internet cryptography — then coordinated with Washington to calm fears",
+      "summary": "The two labs independently identified mathematical weaknesses in the cryptography underpinning internet security, disclosed them to the US government, and issued joint statements insisting the flaws 'aren't an immediate threat.'",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://images.axios.com/dvaiLCr3GVpx7LBGu0L9Hcfvkkg=/320x320/smart/2025/01/21/191412-1737486852615.jpg",
+      "contentAngle": "Public-institution AI governance: when frontier AI probes the math under encryption, 'secure vendor' needs redefining — a FIPPA/data-residency readiness take for public-sector clients."
+    },
+    {
+      "id": "story-ai-1",
+      "category": "AI & Tech",
+      "headline": "YouTube cuts 'fully AI' tracks off subscription payouts",
+      "summary": "YouTube will stop paying subscription royalties on entirely AI-generated music tracks, stopping short of removing or fully demonetizing them — an early line in the sand on synthetic content monetization.",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800"
+    },
+    {
+      "id": "story-ai-2",
+      "category": "AI & Tech",
+      "headline": "Brooklyn arts venue faces backlash after hosting Palantir holiday party",
+      "summary": "Pioneer Works apologized and cancelled a festival after artists revolted over its hosting of a Palantir event — a reminder that AI-infrastructure brands now carry reputational freight by association.",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&amp;strip=all&amp;crop=0%2C10.782006784713%2C100%2C78.435986430574&amp;w=1200"
+    },
+    {
+      "id": "story-marketing-0",
+      "category": "Marketing",
+      "headline": "The Advent calendar craze is eating holiday marketing",
+      "summary": "Influencers unboxing dozens of over-the-top Advent calendars have turned a delayed-gratification tradition into an all-at-once content format — a case study in how 'little treat' psychology and unboxing culture drive seasonal commerce.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/06/advent-calendar-viral-videos-beauty",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "megaphone",
+      "imageUrl": "https://images.axios.com/GQODMKNa-UVgEhAv8591tNa3-Nc=/370x0:1450x1080/320x320/2026/12/02/1796233464361.jpeg"
+    },
+    {
+      "id": "story-intl_students_canada-0",
+      "category": "Higher Ed",
+      "headline": "Canada confirms 2027 study-permit target at 403,000, cuts new student intake to 150,000",
+      "summary": "An update on the permit-cap story: Ottawa has finalized its 2027 framework, holding the overall target near 403,000 while slashing new arrivals to roughly 150,000 — tightening the funnel every Canadian institution recruits into.",
+      "source": "Nairametrics",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOREVKanoycGk3TDJMaU5jZVRibXdsdlYtb2NGRlFfYnhqWG91ck5zUmFRNDJ1ZjBUWlhRMDJHRUlBaXJuMkFaNEhWTnlyc3BQMXVTZElNaTlxT3BRdl9GMVZ4amxLZXZlRFFSSkkzc3poblNjbG9JX3ZuanZpRFIxR0NaQUxqLTctQkd2Wi1hUEpsR0JFMEhMNFd2ZnZxYy1ZbW42ejl2QUFNWTQ?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university",
+      "contentAngle": "AI in higher-ed enrollment: with intake capped, institutions must win share — the case for AI-driven recruitment targeting and conversion efficiency over spray-and-pray volume."
+    },
+    {
+      "id": "story-canadian_real_estate-0",
+      "category": "Real Estate",
+      "headline": "29 analysts see the loonie sliding to 1.37 per USD within a year as Canada's growth outpaces peers",
+      "summary": "A consensus forecast of a weaker loonie reshapes two of your lanes at once: international-student affordability improves for foreign-currency families, while cross-border real estate math shifts for US buyers and investors.",
+      "source": "Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcktJY1NjbU02bUpkb2pHVFlEVUVQcm5BaXZoclJXZS1TVWRGNlNYWnAxcjNLNHZiQWc4ZDZldHhteHhYR0VrUzdGNWhOcFFUV2pSakw4b3haUTFmM0Q2eVVpU1VCd2FUbWdYa3l0anFfcHJXdDlIRXhlOUtBV0VLakFEUVJZdw?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "house"
+    },
+    {
+      "id": "story-canadian_real_estate-1",
+      "category": "Real Estate",
+      "headline": "Could Nvidia's drama help the housing market?",
+      "summary": "HousingWire notes bond yields are now moving in tandem with AI stocks — meaning an AI-sector wobble could pull mortgage rates down, a new and unfamiliar transmission channel for anyone pricing real estate risk.",
+      "source": "HousingWire",
+      "url": "https://www.housingwire.com/articles/nvidia-drama-housing-market/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "house",
+      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/Landscape__wordless_cin-e1796507710201.png"
+    },
+    {
+      "id": "story-kamloops_sun_peaks-0",
+      "category": "Local News",
+      "headline": "Sun Peaks opens more runs after a slow start to the ski season",
+      "summary": "An update on the resort's snow situation: Sun Peaks has opened additional terrain following the earlier chairlift openings, but the season's slow start matters for resort-town traffic and short-term-rental demand.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSURVaWFWTDJZcUl3cF9vcmdfTnRnZTJEdmkzX0tqYWxUTk9ycVh2em1BMkwwV25MUmxDcnh5MWR4dENOb2NsMGVhcjlCZU4xb2FWR3hUd2NPOUs3anZZdExCU2lmSVFlTDYtaFhmMjkyUHJad2tzQkxxVEt1UTRQcUl1cXg4NWpielVaNndLZk81OWZkOTlZSW1mNFJjOWdUd3Rn?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "mountains"
+    },
+    {
+      "id": "story-kamloops_sun_peaks-1",
+      "category": "Local News",
+      "headline": "Kamloops Airport downgrade proposal draws opposition from city and tourism officials",
+      "summary": "A proposal to downgrade Kamloops Airport's classification is drawing pushback from city and tourism leaders worried about connectivity and economic fallout — a regional access story with tourism and real estate implications.",
+      "source": "Castanet Kamloops",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbnhDSUZDQ1VqZ0V3Rzk4WGQzZWV6cU9OcENleEVEc09ENjZwUnFiNnJjY3A3SWVNZjE0VkZIZjkzNkVvZHBuM1VWNWxwRXhzY290YlFIdlNqdnppdExrMHhUT2VsM2lnVXJvQUM2SUtKSmtPTXd2d3NvS19tMFNFSEoxa01lalpYOUptd29jcWF2a21rczRyZXR4cWJtdF91TGVlYnRiRTJCWFUtRGpRNUVTd0FER1NhQ1dxV0NKbUQ3SW9XSENEcEdVSTNYaFU?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "mountains"
+    },
+    {
+      "id": "story-kamloops_sun_peaks-2",
+      "category": "Local News",
+      "headline": "$34M Kamloops land trust housing project on track for spring 2028 occupancy",
+      "summary": "A $34-million community land-trust housing development is proceeding toward spring 2028 occupancy — a signal of how non-market housing is advancing in the Kamloops supply picture.",
+      "source": "Castanet Kamloops",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZkt2SG0zOTJvcVMxUk5EMXJ6dmFXN3hOV3BncDlRMVhWR3F5YXVjdVkyMWhZRl9GVGJCVW1fc2lMWWNBZDRvRzZCVnFNM2ZZUmZJTFpEbC1qRFNtMm9yZG4wbF9MWXE1MWNHWjJyMDRrZXBtbUltVVRJdFNGaUdVR19KZ05feU5xQlpMemV6SFBIVW5YamIxVXdrYlVzdV9FSGlzdkpMWm1lcHIyVjRoMmtkY3pQRUtiLU5CTE00OWtrS3VvSl9V?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "mountains"
+    },
+    {
+      "id": "story-kamloops_sun_peaks-3",
+      "category": "Local News",
+      "headline": "Kamloops council urges province to restore public access to staff directory",
+      "summary": "City council is pushing the province to reopen public access to its staff directory after a transparency rollback — a crisp local example of the privacy-versus-public-access tension at the heart of public-sector governance.",
+      "source": "Castanet Kamloops",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQY05DcTBpQkNfT1lGMk5VY3RtQjgwZFdodXJkcVRkaHA3Y3pxVVVmUU5PaWt5UDljaXotT0F0V0I5aWhRQzByc3dWM21QcTgwWEtIUndQR0phNFIxd09oRGJmSlZjcTg2bm4yVkt0dnY3cmNjNGZfdWtLT2VwTktyQUR0cVJzM2lCaEw0VWxOVDRGLWFaVGdacVdxTE8zcjRjZnpOdmhaQnE1NXNRYm04LVU3Nmh2amZmZHFIbDVhTnY0VGZZNFpyVlQtcEN3dlU?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "mountains"
+    },
+    {
+      "id": "story-global_business_tech-0",
+      "category": "Global",
+      "headline": "CSIS employees told ombudsperson of 'systemic' disrespect and harassment",
+      "summary": "Canada's spy agency faces an internal reckoning after employees reported systemic unprofessional conduct, open disrespect and harassment — a workplace-culture failure inside one of Ottawa's most sensitive institutions.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://cfjctoday.com/2026/12/06/spy-agency-employees-complained-to-ombudsperson-about-open-disrespect-harassment/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "globe",
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F09f1e323-17a5-45d4-86ca-798713907639%2Fe90c7fe60e3ad51f19657345c836fbfd7fe38fd2ea87833e69cedb123f550543.jpg"
+    },
+    {
+      "id": "story-global_business_tech-1",
+      "category": "Global",
+      "headline": "Chuck Schumer won't seek reelection in 2028 after surviving leadership challenge",
+      "summary": "The New York senator, after fending off a bid to oust him as Senate Democratic leader, plans to announce he will not run again in 2028 — a marker of generational churn in US politics.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://cfjctoday.com/2026/12/06/chuck-schumer-will-not-seek-reelection-in-2028-after-bid-to-oust-him-as-senate-democratic-leader/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "globe",
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F9fef5e65-5c5a-458c-89b3-71864bbfbb6a%2Fb1f6e806eef1fbffa38e59d6a1f7680ddbb9831d40bf2d5d54eb0debbf5b2148.jpg"
+    },
+    {
+      "id": "story-global_business_tech-2",
+      "category": "Global",
+      "headline": "Two British men freed after 18 years in Dubai prison",
+      "summary": "Ryan Cornelius and Charles Ridley, whose 10-year sentences ended in 2018 before UAE authorities extended their detention, have finally been released — a long-running cross-border detention case drawing to a close.",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "globe",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfd2/live/38632200-f14e-11f1-9170-c12af563799c.jpg"
+    }
+  ],
+  "audioChapters": [
+    {
+      "id": "c1",
+      "title": "Higher Education",
+      "category": "Higher Ed",
+      "duration": "2:21",
+      "startSeconds": 12
+    },
+    {
+      "id": "c2",
+      "title": "AI & Tech",
+      "category": "AI & Tech",
+      "duration": "3:18",
+      "startSeconds": 153
+    },
+    {
+      "id": "c3",
+      "title": "Marketing & Business",
+      "category": "Marketing",
+      "duration": "0:46",
+      "startSeconds": 351
+    },
+    {
+      "id": "c4",
+      "title": "Real Estate & AirBnB",
+      "category": "Real Estate",
+      "duration": "1:35",
+      "startSeconds": 397
+    },
+    {
+      "id": "c5",
+      "title": "Local News",
+      "category": "Local News",
+      "duration": "2:17",
+      "startSeconds": 492
+    },
+    {
+      "id": "c6",
+      "title": "Global News",
+      "category": "Global",
+      "duration": "1:19",
+      "startSeconds": 628
+    }
+  ],
+  "upNext": {
+    "id": "story-ai-1",
+    "category": "AI & Tech",
+    "headline": "YouTube cuts 'fully AI' tracks off subscription payouts",
+    "summary": "YouTube will stop paying subscription royalties on entirely AI-generated music tracks, stopping short of removing or fully demonetizing them — an early line in the sand on synthetic content monetization.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "readingTime": "2 min read",
+    "audioSegmentLength": "—",
+    "thumbnailKind": "chip",
+    "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800"
+  },
+  "mainStory": {
+    "id": "story-ai-0",
+    "category": "AI & Tech",
+    "headline": "OpenAI and Anthropic say they found weaknesses in internet cryptography — then coordinated with Washington to calm fears",
+    "summary": "The two labs independently identified mathematical weaknesses in the cryptography underpinning internet security, disclosed them to the US government, and issued joint statements insisting the flaws 'aren't an immediate threat.'",
+    "source": "Axios",
+    "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+    "readingTime": "2 min read",
+    "audioSegmentLength": "—",
+    "thumbnailKind": "chip",
+    "imageUrl": "https://images.axios.com/dvaiLCr3GVpx7LBGu0L9Hcfvkkg=/320x320/smart/2025/01/21/191412-1737486852615.jpg",
+    "contentAngle": "Public-institution AI governance: when frontier AI probes the math under encryption, 'secure vendor' needs redefining — a FIPPA/data-residency readiness take for public-sector clients."
+  },
+  "heroImageUrl": "https://images.axios.com/dvaiLCr3GVpx7LBGu0L9Hcfvkkg=/320x320/smart/2025/01/21/191412-1737486852615.jpg"
+}

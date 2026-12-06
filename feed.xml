@@ -12,19 +12,19 @@
       <link>https://umidya.github.io/daily-news</link>
     </image>
     <language>en-CA</language>
-    <lastBuildDate>Sat, 05 Dec 2026 11:36:29 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:35:32 +0000</lastBuildDate>
     <itunes:author>Daily News</itunes:author>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <item>
-      <title>Daily News for Saturday, December 5, 2026</title>
-      <link>https://umidya.github.io/daily-news/digests/2026-12-05.html</link>
-      <description>Today's thread is about defensible positioning under pressure — in enrollment, in markets, and in the boardroom. The Canadian higher-ed file keeps tightening: a parliamentary push to strip identity-based criteria from research funding, Ottawa quietly declining a $40M French-resea...</description>
-      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-05.mp3</guid>
-      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-05.mp3" length="13890432" type="audio/mpeg"/>
-      <pubDate>Sat, 05 Dec 2026 14:00:00 +0000</pubDate>
+      <title>Daily News for Sunday, December 6, 2026</title>
+      <link>https://umidya.github.io/daily-news/digests/2026-12-06.html</link>
+      <description>Two threads dominate today, and both land squarely inside your practice. First, the federal government has locked in its 2027 immigration math — a 403,000 study-permit ceiling with new intake cut to roughly 150,000 — which is the single biggest variable in every Canadian institut...</description>
+      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-06.mp3</guid>
+      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-06.mp3" length="12022272" type="audio/mpeg"/>
+      <pubDate>Sun, 06 Dec 2026 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
