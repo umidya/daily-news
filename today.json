@@ -1,291 +1,336 @@
 {
   "schemaVersion": 2,
-  "date": "Sunday, December 6, 2026",
-  "dateIso": "2026-12-06",
+  "date": "Monday, December 7, 2026",
+  "dateIso": "2026-12-07",
   "greeting": "Good morning, Midya",
-  "totalDuration": "12:31",
+  "totalDuration": "13:26",
   "currentTime": "0:00",
-  "remaining": "12 min total",
+  "remaining": "13 min total",
   "hookCopy": "Good morning, Midya.",
-  "digestIntro": "Two threads dominate today, and both land squarely inside your practice. First, the federal government has locked in its 2027 immigration math — a 403,000 study-permit ceiling with new intake cut to roughly 150,000 — which is the single biggest variable in every Canadian institution's enrollment forecast and the exact pressure point your higher-ed clients are budgeting against right now. Second, the OpenAI–Anthropic cryptography disclosure is a governance story dressed as a tech story: when frontier AI starts probing the math under internet security, every public institution bound by FIPPA and BC data-residency rules has to rethink what 'secure vendor' means.",
-  "digestReadingTime": "7 min read",
-  "whyItMatters": "Two threads dominate today, and both land squarely inside your practice. First, the federal government has locked in its 2027 immigration math — a 403,000 study-permit ceiling with new intake cut to roughly 150,000 — which is the single biggest variable in every Canadian institution's enrollment forecast and the exact pressure point your higher-ed clients are budgeting against right now. Second, the OpenAI–Anthropic cryptography disclosure is a governance story dressed as a tech story: when frontier AI starts probing the math under internet security, every public institution bound by FIPPA and BC data-residency rules has to rethink what 'secure vendor' means. Locally, a quiet Kamloops council item — restoring public access to the staff directory — is a textbook public-sector transparency-versus-privacy tension you can speak to credibly. Watch the loonie forecasts too; a weaker dollar reshapes both international-student affordability and cross-border real estate sentiment. The day's signal is clear: enrollment constraint and AI governance are converging into one advisory conversation, and you're positioned at the intersection.",
-  "audioUrl": "https://umidya.github.io/daily-news/audio/2026-12-06.mp3",
-  "audioDurationSeconds": 751,
-  "audioScript": "Good morning, Midya. It's Sunday, December sixth, twenty twenty-six. Two threads run through today's briefing — enrollment constraint and AI governance — and they happen to meet right where you work.\n\nLet's start with the number that moves everything in your higher-ed lane, because it firmed up overnight. This is a direct update on the study-permit story we've been tracking all week. Earlier reporting had the 2027 application cap sitting around three hundred and nine thousand. Now the fuller picture is out: Ottawa has set the overall 2027 study-permit target near four hundred and three thousand, but the headline that international wire outlets are leading with is the cut to new student intake — down to roughly one hundred and fifty thousand new arrivals. So the distinction matters. The total permit universe includes renewals and continuing students; the new intake is the fresh funnel. And that fresh funnel is being squeezed hard.\n\nHere's why I want you thinking about this not as a policy headline but as a client-strategy input. When the intake pie shrinks, the game stops being about growing the market and becomes entirely about winning share. Every institution you touch — the colleges, the polytechnics, the teaching universities — is now competing for a smaller pool of genuinely available new students. The institutions that thrive in a capped environment are not the ones with the biggest ad spend; they're the ones with the tightest conversion. That means knowing exactly which prospects are real, responding within minutes instead of days, and nurturing the shortlist relentlessly. This is precisely where your AI-in-enrollment thesis earns its keep. The pitch writes itself: in a capped market, volume marketing is wasted money, and AI-driven targeting plus conversion efficiency is how you protect your number. There's a thought-leadership piece in here — the argument that the permit cap is actually the best thing that ever happened to disciplined enrollment marketing, because it finally forces institutions to measure what works. I'd flag that as a post you could write this week while the number is fresh in everyone's inbox.\n\nAnd keep the affordability angle in your back pocket, because it connects to a currency story I'll get to shortly. A tighter cap plus a weaker Canadian dollar changes the calculus for foreign-currency families in ways that favour Canada on price even as the door narrows on access.\n\nNow to the AI story that should make you sit up, because it's a governance story wearing a technology costume. OpenAI and Anthropic each — independently — identified mathematical weaknesses in the cryptography that underpins internet security. Think about what that sentence means. The encryption that protects banking, government systems, health records, student data — its security rests on certain math problems being hard to solve. These two labs found that frontier AI can chip away at that hardness faster than expected. They disclosed the findings to the US government, which set off genuine alarm at federal security agencies, and then over the weekend the companies and the Trump administration issued coordinated statements essentially saying: don't panic, these aren't an immediate threat, the world is not ending.\n\nI want you to hold two things at once here. First, the reassurance is probably accurate for the near term — this isn't a 'all encryption is broken tomorrow' event. But second, and more important for your work, the direction of travel is now undeniable. The speed at which AI can attack cryptographic math is accelerating, and that forces every institution bound by FIPPA and BC data-residency obligations to rethink what 'secure vendor' even means. When you do a Public-Institution Governance Lens review for a client, the vendor security questions have traditionally been static — where does the data live, who can access it, is it encrypted at rest and in transit. This story tells you 'is it encrypted' is quietly becoming a moving target. The right advisory posture isn't alarm; it's building crypto-agility into procurement — asking vendors whether they can rotate to stronger standards quickly, whether their roadmap includes post-quantum-resilient methods, whether your client would even know if the ground shifted. That's your content angle too: a measured piece for public-sector leaders titled something like 'When AI starts probing encryption, what does FIPPA-grade security actually require?' You'd be one of very few voices connecting the frontier-AI headline to the practical governance checklist a BC institution needs. That's exactly the thought-leadership positioning you're building toward.\n\nTwo smaller AI items worth your awareness. YouTube announced it will stop paying subscription royalties on tracks that are fully AI-generated — while stopping short of removing or demonetizing them entirely. It's a hedge, not a ban, but it's one of the first concrete lines a major platform has drawn on synthetic content monetization, and it previews the kind of 'human-in-the-loop or no payout' logic that will eventually reach every content platform your clients publish on. And in the reputational-risk column, a Brooklyn arts venue, Pioneer Works, was forced to apologize and cancel a festival after artists revolted over it hosting a Palantir holiday party. The lesson there is simple and portable: AI-infrastructure brands now carry political and reputational freight by association. If you're advising a brand on partnerships or sponsorships, who you share a stage with is becoming a brand-safety question in a way it wasn't two years ago.\n\nOn the marketing-culture front, Axios has a sharp little piece on the Advent calendar craze devouring holiday content. Influencers are unboxing dozens of elaborate Advent calendars — spices, perfumes, beauty products — and turning a tradition built entirely around delayed gratification into an all-at-once unboxing spectacle. I mention it not for the novelty but because it's a clean case study in the mechanics you advise on: the 'little treat' psychology, the unboxing dopamine loop, and genuinely good deals combining to pull seasonal commerce. If you ever teach a workshop on why certain formats go viral, this is a tidy, current example of a product category engineering its own content engine. File it under reference material.\n\nTwo real estate and macro signals, both of which touch your currency and rate thinking. First, twenty-nine analysts now forecast the loonie sliding to one point three seven per US dollar within twelve months, as Canada's growth is expected to outpace its peers. This is a double-edged input for you. A weaker loonie makes Canada more affordable for international-student families paying in stronger currencies — which softens, at the margin, the blow of that tighter permit cap. And it shifts cross-border real estate math: US buyers and investors looking north get more for their money, which matters for the commercial investment-sales conversation in your real estate lane. Watch it, because a currency move of that size reshapes sentiment on both sides of your practice.\n\nSecond, a genuinely interesting structural observation from HousingWire: bond yields have recently been moving in tandem with AI stocks. Translation — if the AI sector wobbles, say an Nvidia stumble, it could actually pull bond yields and therefore mortgage rates down. That's a new and slightly unnerving transmission channel. We're not used to the housing market's cost of borrowing being hostage to a handful of AI megacaps, but that's increasingly the correlation. For anyone pricing real estate risk right now, it means the AI narrative and the mortgage-rate narrative are no longer separate conversations. Keep that in mind when your husband's brokerage talks about where rates are headed — the answer increasingly runs through the AI trade.\n\nClose to home now, and there's a nice cluster of Kamloops and Sun Peaks items. First, an update on the snow: Sun Peaks has opened more runs after what's being described as a slow start to the ski season. We'd noted the chairlift openings on fresh snow earlier in the week; this confirms the mountain is building out terrain, but that 'slow start' framing is worth watching. Resort-town visitation drives short-term-rental demand, and a late-opening season affects both the tone of the local economy and the rhythm of your own Sun Peaks property calculus.\n\nSecond, a regional access story with real economic stakes: a proposal to downgrade Kamloops Airport's classification is drawing organized opposition from the city and tourism officials, who worry about connectivity and the knock-on economic fallout. Airport status is one of those quiet infrastructure questions that shapes a region's growth trajectory for decades — fewer connections ripples into tourism, business travel, and ultimately real estate desirability. Worth following as it moves through the civic process.\n\nThird, on the housing supply front, a thirty-four-million-dollar Kamloops community land-trust housing project is on track for spring 2028 occupancy. Non-market housing advancing at that scale is a meaningful data point for the local supply picture, and land-trust models are an increasingly important piece of how BC communities try to hold affordability.\n\nAnd fourth — this is the one I'd mark for your governance notebook — Kamloops city council is urging the province to restore public access to its staff directory after a transparency rollback. On the surface it's a small municipal item. Underneath, it's a perfect local illustration of the exact tension you navigate professionally: the balance between privacy protection and public-sector transparency. When institutions pull back access in the name of privacy, they often erode legitimate public accountability, and the line between the two is precisely what a governance lens exists to clarify. You could use this as a concrete BC example in any public-institution content you write — it's relatable, it's local, and it's a clean teaching case.\n\nThree quick global and national items to round you out. At home, CSIS — Canada's spy agency — is facing an internal reckoning after employees told an ombudsperson about systemic unprofessional conduct, open disrespect, and harassment. A workplace-culture failure inside one of Ottawa's most sensitive institutions is both a governance story and a reminder that even the most secretive organizations aren't immune to the accountability questions every employer now faces.\n\nIn US politics, Senator Chuck Schumer, after surviving a bid to remove him as Senate Democratic leader, plans to announce he won't seek reelection in 2028. It's a marker of generational churn at the top of American politics, the kind of signal worth noting for anyone tracking where US policy winds are blowing over the next few years.\n\nAnd internationally, a long-running human story reached a close: two British men, Ryan Cornelius and Charles Ridley, have been freed after eighteen years in a Dubai prison. Their original ten-year sentences ended back in 2018 before UAE authorities extended their detention. It's a sobering reminder of how differently legal systems can operate across borders — relevant context for anyone whose business or family moves internationally.\n\nSo here's the throughline to carry into your week, Midya. The permit cut and the encryption disclosure aren't separate stories — they're two faces of the same reality you're building a practice around. Institutions are being asked to do more with less, and to trust AI systems whose risks are shifting under their feet. Your value is being the person who connects the strategic squeeze to the governance discipline that makes it survivable. I'd put the enrollment-cap-as-opportunity piece and the FIPPA-grade-encryption piece both on your writing shortlist this week; either one lands you squarely where you want to be seen. Have a thoughtful Sunday, and I'll have the next one ready for you tomorrow.",
+  "digestIntro": "Today's through-line is governance of complexity — in AI, in higher-ed quality assurance, and in household finance. Axios's \"Post-Comprehensible AI\" framing is exactly the terrain where your public-institution governance lens earns its keep: when frontier systems move faster than anyone can audit, the differentiator for clients isn't adopting the tool, it's being able to defend how they adopted it. On the higher-ed front, a Canadian Press investigation into a B.C.",
+  "digestReadingTime": "8 min read",
+  "whyItMatters": "Today's through-line is governance of complexity — in AI, in higher-ed quality assurance, and in household finance. Axios's \"Post-Comprehensible AI\" framing is exactly the terrain where your public-institution governance lens earns its keep: when frontier systems move faster than anyone can audit, the differentiator for clients isn't adopting the tool, it's being able to defend how they adopted it. On the higher-ed front, a Canadian Press investigation into a B.C. career college echoing Ontario's diploma-mill concerns is a quality-and-integrity story with direct relevance to how reputable institutions position themselves on trust. Ottawa's student-permit curbs continue to reverberate — a University of Toronto official's \"capacity unchanged\" messaging is a masterclass in enrollment-brand reassurance worth watching. And in real estate, the quiet shift from collateral to borrower-liquidity underwriting in a prolonged high-rate world is a signal for brokerage conversations heading into 2027.",
+  "audioUrl": "https://umidya.github.io/daily-news/audio/2026-12-07.mp3",
+  "audioDurationSeconds": 806,
+  "audioScript": "Good morning, Midya. It's Monday, December seventh, twenty twenty-six. The thread running through today is governance of complexity — how institutions keep their footing when the technology, the policy, and the money all move faster than anyone can fully audit. Let's get into it.\n\nI want to start with the AI story, because it's the one most likely to make you want to pick up a pen. Axios ran a piece this morning under a phrase worth stealing: Post-Comprehensible AI. The argument is simple and a little unsettling. Frontier AI is now advancing in fields so specialized — encryption, quantum, pure mathematics — that almost nobody can actually follow what's happening or what it implies. Axios puts the number of people genuinely building at the true frontier at fewer than a thousand worldwide. And the point isn't just that it's fast. It's that we can neither keep pace with it nor understand it. They tie it directly to last week's encryption confusion, which we talked about — the moment where OpenAI and Anthropic said their models had found flaws in live security systems and the whole industry had to scramble to reassure everyone the world wasn't ending.\n\nHere's why this matters to your work specifically. Your entire public-institution governance lens is built on a premise that's about to get much more valuable: that you cannot defend a decision you don't understand. When a university or a public agency adopts an AI tool, the old audit question was \"does it work?\" The new question — the Post-Comprehensible question — is \"can you defend how you adopted it, even if you can't fully explain what it does?\" That's a governance posture, not a technical one. And it's exactly the deliverable a FIPPA-bound, data-residency-conscious institution needs. The take I'd put my name to is this: in a Post-Comprehensible world, the job of a governance framework is not comprehension, it's defensibility — documented controls, human accountability, and residency guarantees that hold up regardless of whether anyone in the room can read the model's math. That's a thought-leadership piece that writes itself, and it reframes the AI-governance conversation away from fear and toward something sellable.\n\nRelated, and reinforcing the same point: the head of OpenAI said over the weekend that the U.S. government now wants much closer ties with the AI labs over security risks — a direct consequence of those models poking holes in security systems. The direction of travel is clear. Frontier capability and national security are fusing, and that means the regulatory and procurement environment your public-sector clients operate in is going to get tighter, not looser. Watch that space, because the compliance expectations landing on American institutions have a way of migrating north within a year or two.\n\nNow to the organizations I track closely for you. Douglas College and Providence Health Care have opened a new education pathway channelling students directly into mental-health nursing. This is a smart, demand-driven program design — it addresses a genuine B.C. workforce shortage, and it's the kind of partnership story that does real work for an institution's brand. Health-authority tie-ins give a program instant credibility with applicants and parents, and they're a reminder that in the current recruitment climate, the strongest enrollment narratives aren't about the campus, they're about the guaranteed path into a career. For anyone marketing a college right now, that's the template: concrete outcome, named partner, visible destination.\n\nAlso on the radar, lighter in weight but worth noting: the University of New Brunswick's student newspaper, The Brunswickan, released its first documentary film, built around the intersection of student journalism and campus activism. It's a small item, but student-voice content like this is increasingly part of how institutions signal authenticity to prospective students. The brands that let students tell the story — rather than scripting it — tend to land better with a skeptical Gen Z audience. File it as a texture signal, not a headline.\n\nHigher education has three stories worth your time today, and they cluster nicely around trust and messaging. The first: a University of Toronto official, speaking to the Indian press, flatly stated that despite Ottawa's tightened study-permit caps, the university's capacity to admit international students is unchanged. I want you to notice the craft here. This is enrollment-brand reassurance in its purest form. The policy environment is genuinely uncertain — we covered the 2027 study-permit target of four hundred and three thousand and the cut to new intake last week — and anxiety in source markets like India is real and it's rising. U of T's move is to meet that anxiety head-on with a single, confident, repeatable line: your odds with us have not changed. That's exactly the kind of message discipline smaller Canadian institutions struggle with and desperately need right now. When prospects are nervous, clarity is a competitive advantage.\n\nThe second story is more pointed. A Canadian Press investigation found that allegations against one B.C. career college closely mirror the diploma-mill concerns that have dogged Ontario schools. The details are damning: students who couldn't name their own program, single IP addresses accessing multiple student accounts, quizzes and assignments completed in a handful of minutes. This is a quality-assurance and integrity failure, and the AI dimension is impossible to miss — the signatures of automated and contracted completion are all over it. Here's the content angle I'd flag: this is a governance checklist waiting to be written. The same AI-completion and account-sharing signals that expose a diploma mill are the ones reputable institutions can proactively monitor and publicly commit to policing. In a market where a few bad actors are poisoning trust in the whole sector, a credible institution's best positioning move is to be loud about integrity — to make academic-integrity governance a visible part of the brand, not a buried policy page. That's a differentiator you could help a client build.\n\nThird, and briefer: there's a Canadian op-ed laying out concrete steps schools can take to make campus safer for Jewish students. I'm flagging it less for the politics and more because campus safety and duty-of-care are now live reputational issues for every Canadian administrator. It's the kind of topic that moves from the student-affairs office to the president's desk the moment it's mishandled. Awareness item for you.\n\nOn the marketing side, two items. Dove is returning to the Super Bowl for the fourth year running, and the ad will once again feature dozens of real women under its long-standing \"real beauty\" platform. What's instructive here isn't the spot, it's the consistency. Dove has run the same strategic idea for two decades and keeps buying the most expensive real estate in advertising to reinforce it. That's the lesson for every client tempted to reinvent their brand every eighteen months: durable positioning compounds. The brands that win the long game pick a true thing and say it relentlessly. Authenticity isn't a campaign, it's a posture you hold for twenty years.\n\nThe second is a framework piece from Marketing Dive on what they're calling the \"glocal\" approach — a global brand foundation paired with genuine local flexibility, pitched as the model for twenty twenty-seven. I'm raising it because it maps almost perfectly onto the multi-campus and multi-market institutions you work with. A university system or a brokerage with offices across provinces faces exactly this tension: one coherent brand versus local relevance that actually converts. The glocal frame — strong centre, flexible edges — is a useful vocabulary for those conversations. It gives you language to tell a client where to standardize and where to let the local team run.\n\nTwo real-estate signals, both from the lending side, both pointing the same direction. The first: HousingWire ran a piece whose headline is the whole thesis — \"home equity won't make the next mortgage payment.\" The argument is that in a prolonged high-rate environment, lenders and servicers need to start assessing borrower liquidity, not just collateral. In other words, it's no longer enough that a house is worth a lot on paper; what matters is whether the owner has cash to keep servicing the debt. That's a meaningful shift in underwriting logic, and while it's a U.S. framing, the dynamic is identical in the Western Canadian market your husband's brokerage operates in. Equity-rich, cash-poor households are a real and growing segment, and they behave very differently in a downturn.\n\nThe companion story: rising credit costs are quietly squeezing home sales. Lenders now cite more than three hundred dollars in added cost per closed loan, partly because investors still demand the older Classic FICO scoring over newer models. It's friction, and friction raises the cost of every transaction — which eventually shows up as fewer deals closing. For a brokerage, the takeaway heading into twenty twenty-seven is that the constraint isn't just the rate on the sticker, it's the accumulating cost and complexity of actually getting a deal to the finish line. That's worth factoring into any market-outlook conversation you're helping shape.\n\nOn the national and global front, a few things you should have in view. Prime Minister Carney is meeting the premiers and Inuit leaders today, with interprovincial trade barriers and Ottawa's major-projects legislation at the top of the agenda. This is the one with the most direct bearing on your world — anything that eases the movement of goods, services and workers across provincial lines, and anything that accelerates major project approvals, flows straight into Western Canadian investment and development activity. We flagged the internal-trade committee making headway last week; today is the political capstone. Watch what actually gets committed versus merely discussed.\n\nSecond, it's byelection day — six federal byelections across Saskatchewan, Ontario and Quebec, with the sharpest focus on a closely-watched southwestern seat. These are a low-stakes-but-telling read on the national mood, an early temperature check for every party. And third, a genuinely remarkable one: Malaysia has resumed the search for Flight MH370, more than a decade after the airliner vanished with two hundred and thirty-nine people aboard. No new findings yet, but the search is back on — a story that has never quite let go of the public imagination.\n\nTwo health items that clear the evidence bar today. First, from Nature Medicine, a genuinely hopeful result: a single-arm trial of gene therapy for congenital deafness. Researchers used an AAV gene therapy targeting the inner-ear hair cells in eight participants with a specific inherited form of deafness, and reported real hearing improvements at twenty-six weeks with no dose-limiting toxicities. It's early and it's small, but a functional gene therapy for inherited deafness is a milestone — the kind of result that reshapes what's considered treatable.\n\nSecond, from STAT News, a sharper and more cautionary piece. An investigation into Ro and Weight Watchers — two of the best-known GLP-1 telehealth companies — found that, according to current and former clinicians, cost-cutting and the race for profits are loosening the clinical standards around weight-loss prescribing. Given how mainstream GLP-1s have become, this is worth filing. The lesson is a familiar one: when a wildly popular drug meets a venture-backed delivery model optimized for scale, the clinical guardrails are the first thing under pressure. If you or anyone in your circle is navigating this space, the quality of the prescriber matters as much as the molecule.\n\nAnd one closing note of good news. Nigeria declared itself Ebola-free this morning, having reached the forty-two-day threshold — two full incubation cycles — with no new infections. A contained outbreak, properly closed out. In a news environment that rarely rewards competence, it's worth pausing on a public-health system that did its job.\n\nSo here's where I'd point your attention, Midya. The Post-Comprehensible AI framing is the sharpest thought-leadership opening you've had in a while — it takes your governance lens and makes it urgent rather than cautious, and I'd move on it this week while the phrase is fresh. On the client front, the B.C. career-college story is a reminder that in a market where trust is being eroded by bad actors, visible integrity is itself a marketing asset. And keep half an eye on Carney and the premiers today, because interprovincial trade and major-projects momentum is the quiet backdrop to every Western Canadian real-estate conversation you'll have in the new year. I'll be back tomorrow. Have a focused start to the week.",
   "topStories": [
+    {
+      "id": "story-watchlist-0",
+      "category": "Watchlist",
+      "headline": "Douglas College and Providence Health Care open mental-health nursing pathway",
+      "summary": "Douglas College and Providence Health Care launched a new education pathway channelling students directly into mental-health nursing, addressing an acute B.C. workforce gap.",
+      "source": "Education News Canada",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNb0tQNWhTczY5RC1RNV9GckRZX3hXRVpaWGltNkZCMWttRkh4NkZJMmxYVTJFaWV2ZWI3TFFaNFFvcmVOTlJ5bWd5YkFkVmdlZklSQll2NUttc3BCSWlSQk14TzkxWV9DTlhobTVfQkVzVUZOREZCU29GR2V4UFdjLUYxWTg1QTFpYldFRi1XaHdtSHNVOWVibHAweDJVNl9XQVZvSUpGbFBmS0N0RzR2U3hVcUlEQUNFaTNhVE04OFNCNmpkNWY4Wkx4Q01QTWUxOGh0NzN6QXo3ODRJMm1FcWhWWjlFMlN5aVYtMlpZanhjdjRxalRNTmM1Ul9zMlgybWlvZkFLYw?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "bars"
+    },
+    {
+      "id": "story-watchlist-1",
+      "category": "Watchlist",
+      "headline": "University of New Brunswick student paper releases its first film on campus activism",
+      "summary": "The Brunswickan, UNB's student newspaper, debuted a documentary tracing the intersection of student journalism and campus activism — a small but telling marker of student-voice branding on a prospect campus.",
+      "source": "NB Media Co-op",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVEhZSVkxZE1LTEVEdjhCcHJGSjN4ZnllMTU1SWliSmZqNlo5WTBnQ3NEQXFNQXZzbE9fVmdYTFJFOXozbDc3akNEOHhxVFkyNnM0NDgtS0xLbGc4MlA1MHBoWU5LLXpBRmc0SnNySS1lSHFoa1Z1TjAwa2w0SEw2YWRkZG1HSkF6N2E2OWJESi1fd2dFNmxNM1lRWkFkckZnRXZtZzlYaENZWEJPX1ZPTWFQVVRzTXRYbkJmSEVaSHB3UQ?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "bars"
+    },
     {
       "id": "story-ai-0",
       "category": "AI & Tech",
-      "headline": "OpenAI and Anthropic say they found weaknesses in internet cryptography — then coordinated with Washington to calm fears",
-      "summary": "The two labs independently identified mathematical weaknesses in the cryptography underpinning internet security, disclosed them to the US government, and issued joint statements insisting the flaws 'aren't an immediate threat.'",
+      "headline": "Axios: We've entered the era of \"Post-Comprehensible AI\"",
+      "summary": "Axios argues frontier AI now advances in domains so specialized that fewer than a thousand people worldwide can understand it — moving faster than institutions can absorb or govern.",
       "source": "Axios",
-      "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+      "url": "https://www.axios.com/2026/12/07/post-comprehensible-ai-quantum-encryption",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "chip",
-      "imageUrl": "https://images.axios.com/dvaiLCr3GVpx7LBGu0L9Hcfvkkg=/320x320/smart/2025/01/21/191412-1737486852615.jpg",
-      "contentAngle": "Public-institution AI governance: when frontier AI probes the math under encryption, 'secure vendor' needs redefining — a FIPPA/data-residency readiness take for public-sector clients."
-    },
-    {
-      "id": "story-ai-1",
-      "category": "AI & Tech",
-      "headline": "YouTube cuts 'fully AI' tracks off subscription payouts",
-      "summary": "YouTube will stop paying subscription royalties on entirely AI-generated music tracks, stopping short of removing or fully demonetizing them — an early line in the sand on synthetic content monetization.",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "chip",
-      "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800"
-    },
-    {
-      "id": "story-ai-2",
-      "category": "AI & Tech",
-      "headline": "Brooklyn arts venue faces backlash after hosting Palantir holiday party",
-      "summary": "Pioneer Works apologized and cancelled a festival after artists revolted over its hosting of a Palantir event — a reminder that AI-infrastructure brands now carry reputational freight by association.",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "chip",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&amp;strip=all&amp;crop=0%2C10.782006784713%2C100%2C78.435986430574&amp;w=1200"
+      "imageUrl": "https://images.axios.com/tfBIlKI_pFMEfAdUHmyLPY3EJdU=/506x72:934x500/2026/11/24/1795538138946.gif",
+      "contentAngle": "Public-institution AI governance: when tools outpace comprehension, the sellable deliverable is an auditability framework — advise clients to govern for defensibility, not understanding."
     }
   ],
   "digestStories": [
     {
+      "id": "story-watchlist-0",
+      "category": "Watchlist",
+      "headline": "Douglas College and Providence Health Care open mental-health nursing pathway",
+      "summary": "Douglas College and Providence Health Care launched a new education pathway channelling students directly into mental-health nursing, addressing an acute B.C. workforce gap.",
+      "source": "Education News Canada",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNb0tQNWhTczY5RC1RNV9GckRZX3hXRVpaWGltNkZCMWttRkh4NkZJMmxYVTJFaWV2ZWI3TFFaNFFvcmVOTlJ5bWd5YkFkVmdlZklSQll2NUttc3BCSWlSQk14TzkxWV9DTlhobTVfQkVzVUZOREZCU29GR2V4UFdjLUYxWTg1QTFpYldFRi1XaHdtSHNVOWVibHAweDJVNl9XQVZvSUpGbFBmS0N0RzR2U3hVcUlEQUNFaTNhVE04OFNCNmpkNWY4Wkx4Q01QTWUxOGh0NzN6QXo3ODRJMm1FcWhWWjlFMlN5aVYtMlpZanhjdjRxalRNTmM1Ul9zMlgybWlvZkFLYw?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "bars"
+    },
+    {
+      "id": "story-watchlist-1",
+      "category": "Watchlist",
+      "headline": "University of New Brunswick student paper releases its first film on campus activism",
+      "summary": "The Brunswickan, UNB's student newspaper, debuted a documentary tracing the intersection of student journalism and campus activism — a small but telling marker of student-voice branding on a prospect campus.",
+      "source": "NB Media Co-op",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVEhZSVkxZE1LTEVEdjhCcHJGSjN4ZnllMTU1SWliSmZqNlo5WTBnQ3NEQXFNQXZzbE9fVmdYTFJFOXozbDc3akNEOHhxVFkyNnM0NDgtS0xLbGc4MlA1MHBoWU5LLXpBRmc0SnNySS1lSHFoa1Z1TjAwa2w0SEw2YWRkZG1HSkF6N2E2OWJESi1fd2dFNmxNM1lRWkFkckZnRXZtZzlYaENZWEJPX1ZPTWFQVVRzTXRYbkJmSEVaSHB3UQ?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "bars"
+    },
+    {
       "id": "story-ai-0",
       "category": "AI & Tech",
-      "headline": "OpenAI and Anthropic say they found weaknesses in internet cryptography — then coordinated with Washington to calm fears",
-      "summary": "The two labs independently identified mathematical weaknesses in the cryptography underpinning internet security, disclosed them to the US government, and issued joint statements insisting the flaws 'aren't an immediate threat.'",
+      "headline": "Axios: We've entered the era of \"Post-Comprehensible AI\"",
+      "summary": "Axios argues frontier AI now advances in domains so specialized that fewer than a thousand people worldwide can understand it — moving faster than institutions can absorb or govern.",
       "source": "Axios",
-      "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+      "url": "https://www.axios.com/2026/12/07/post-comprehensible-ai-quantum-encryption",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "chip",
-      "imageUrl": "https://images.axios.com/dvaiLCr3GVpx7LBGu0L9Hcfvkkg=/320x320/smart/2025/01/21/191412-1737486852615.jpg",
-      "contentAngle": "Public-institution AI governance: when frontier AI probes the math under encryption, 'secure vendor' needs redefining — a FIPPA/data-residency readiness take for public-sector clients."
+      "imageUrl": "https://images.axios.com/tfBIlKI_pFMEfAdUHmyLPY3EJdU=/506x72:934x500/2026/11/24/1795538138946.gif",
+      "contentAngle": "Public-institution AI governance: when tools outpace comprehension, the sellable deliverable is an auditability framework — advise clients to govern for defensibility, not understanding."
     },
     {
       "id": "story-ai-1",
       "category": "AI & Tech",
-      "headline": "YouTube cuts 'fully AI' tracks off subscription payouts",
-      "summary": "YouTube will stop paying subscription royalties on entirely AI-generated music tracks, stopping short of removing or fully demonetizing them — an early line in the sand on synthetic content monetization.",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "headline": "OpenAI chief says U.S. government wants closer ties with AI labs on security",
+      "summary": "Following OpenAI and Anthropic disclosing their models found flaws in security systems, Sam Altman says Washington is pushing for tighter coordination with frontier labs over emerging risks.",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "chip",
-      "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800"
-    },
-    {
-      "id": "story-ai-2",
-      "category": "AI & Tech",
-      "headline": "Brooklyn arts venue faces backlash after hosting Palantir holiday party",
-      "summary": "Pioneer Works apologized and cancelled a festival after artists revolted over its hosting of a Palantir event — a reminder that AI-infrastructure brands now carry reputational freight by association.",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "chip",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&amp;strip=all&amp;crop=0%2C10.782006784713%2C100%2C78.435986430574&amp;w=1200"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f7a/live/3e0916c0-f229-11f1-9783-c7064e7ae82a.jpg"
     },
     {
       "id": "story-marketing-0",
       "category": "Marketing",
-      "headline": "The Advent calendar craze is eating holiday marketing",
-      "summary": "Influencers unboxing dozens of over-the-top Advent calendars have turned a delayed-gratification tradition into an all-at-once content format — a case study in how 'little treat' psychology and unboxing culture drive seasonal commerce.",
-      "source": "Axios",
-      "url": "https://www.axios.com/2026/12/06/advent-calendar-viral-videos-beauty",
+      "headline": "Dove returns to the Super Bowl with a \"real beauty\" message",
+      "summary": "Dove's fourth consecutive Big Game ad will feature dozens of real women, doubling down on its long-running authenticity platform at advertising's most expensive moment.",
+      "source": "Adweek",
+      "url": "https://www.adweek.com/brand-marketing/dove-returns-to-super-bowl-61-with-a-message-about-real-beauty/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "megaphone",
-      "imageUrl": "https://images.axios.com/GQODMKNa-UVgEhAv8591tNa3-Nc=/370x0:1450x1080/320x320/2026/12/02/1796233464361.jpeg"
+      "imageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/12/dove-in-super-bowl.png?w=600&h=315&crop=1"
     },
     {
-      "id": "story-intl_students_canada-0",
+      "id": "story-marketing-1",
+      "category": "Marketing",
+      "headline": "The \"glocal\" playbook: balancing scale and local relevance in 2027",
+      "summary": "Marketing Dive outlines how brands are combining a global foundation with local flexibility — a framework directly applicable to multi-campus and multi-market institutional marketing.",
+      "source": "Marketing Dive",
+      "url": "https://www.marketingdive.com/spons/how-global-brands-can-balance-scale-and-local-relevance-in-2027/875580/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "megaphone"
+    },
+    {
+      "id": "story-higher_ed_canada-0",
       "category": "Higher Ed",
-      "headline": "Canada confirms 2027 study-permit target at 403,000, cuts new student intake to 150,000",
-      "summary": "An update on the permit-cap story: Ottawa has finalized its 2027 framework, holding the overall target near 403,000 while slashing new arrivals to roughly 150,000 — tightening the funnel every Canadian institution recruits into.",
-      "source": "Nairametrics",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOREVKanoycGk3TDJMaU5jZVRibXdsdlYtb2NGRlFfYnhqWG91ck5zUmFRNDJ1ZjBUWlhRMDJHRUlBaXJuMkFaNEhWTnlyc3BQMXVTZElNaTlxT3BRdl9GMVZ4amxLZXZlRFFSSkkzc3poblNjbG9JX3ZuanZpRFIxR0NaQUxqLTctQkd2Wi1hUEpsR0JFMEhMNFd2ZnZxYy1ZbW42ejl2QUFNWTQ?oc=5",
+      "headline": "U of T on visa curbs: \"Our capacity to admit international students unchanged\"",
+      "summary": "A University of Toronto official reassured prospective applicants that Ottawa's tightened study-permit caps don't reduce its admission capacity — a sharp enrollment-brand messaging move amid policy uncertainty.",
+      "source": "The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOblRBbzR6QjQ1ZEFDMzFfU0xWRFJMeHhlTFZQeEhIdVlnT1REUDNNQk9uc0JYel9ldGhVS2d4eGdNXzRna25fWVNGaEUweGl5cGZxNDNlLUhRWXN4TTBjS0Y2aDViSTBJRE1POTl2Y3ZMUlhrV3phc0Fvb3psNDUtMjZJazlNXzJIXzNCb1hkMWJLYzBtLTlxT0VEQm50Nzk2TGtrQk0wVm40NkY0RlFjY252UjZPWDN0NlNOZG5DZjJqZzJiV0Z6T1Y5dml4eUhVY3VWN05qSjA3WkV5RkZPQXFGaUVzSlk0enRhZVNGdEVSWUozd2FhR2NQS1F2VU5FZlNIdtIBiwJBVV95cUxPaGIxYlBpOS1FQm4wVlhDRGV3WFZZZXAwM05SRGpZMmxnNW1oUm9IeXZicm1xUEs1aGRHYk9UMXlzZlRyZXdGM0g1Ym1TMVFFV1NfdU9kMkhkand6V25wTnU4S0IyWkFvUF9aN2NOU2N1TzdVazk5VDJ3UVZsMTZudEY5bUdraHhyWDJfVkJTM1Z5N1hFZUFrQnlNLUYyQktFVVJrMzI1RmNKb1VFR2ROaTBqU3dBS0FudnktQ2ltMHBnNHdtQlYtVlNHX1kxOUhsUk9hbDAtNTZHQ0JOTGZDanhZSUVqaGZTdEFwbk5QWWtiQTByUURhRFhGbnp4cC10dnd5WGo0enptM1k?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university"
+    },
+    {
+      "id": "story-higher_ed_canada-1",
+      "category": "Higher Ed",
+      "headline": "B.C. career college allegations mirror Ontario diploma-mill concerns",
+      "summary": "A Canadian Press investigation found students who couldn't name their program, single IP addresses accessing multiple accounts, and assignments completed in minutes at a B.C. career college — echoing quality-assurance failures flagged in Ontario.",
+      "source": "CFJC Today / Canadian Press",
+      "url": "https://cfjctoday.com/2026/12/07/allegations-against-one-b-c-career-college-mirror-concerns-about-ontario-schools/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "university",
-      "contentAngle": "AI in higher-ed enrollment: with intake capped, institutions must win share — the case for AI-driven recruitment targeting and conversion efficiency over spray-and-pray volume."
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2Fa25feb73-61ab-499b-a634-59f75d213c49%2F74f980f28cb8ce59245940762d7fbcfd45f5bbce9412e1aba5f3f91359b73f11.jpg",
+      "contentAngle": "AI in higher-ed integrity: the contract-cheating and AI-completion signals in this exposé are a governance checklist public institutions can use to differentiate on trust."
+    },
+    {
+      "id": "story-higher_ed_canada-2",
+      "category": "Higher Ed",
+      "headline": "How schools can make campus safer for Jewish students now",
+      "summary": "A Canadian op-ed sets out concrete steps universities can take to improve Jewish student safety — a live reputational and duty-of-care issue for Canadian administrators.",
+      "source": "Winnipeg Sun",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVXZta3NpYzhMWUJjV19FQTZZU0MxcXRLZHE3T2xUdV94WHhzOXZUclJlWmxVUWN4bkN3Z1VsQzJxNlFpaW5XN2RTXzNreUJxQWRKRGRIbWREVjZsNFJLNy1OeEpEd1RPWU16Yy1mOV9aNlEycDhYYUdERkI0SE5FQURXVjhkT2Q1Q1h0eDFFS20xb25rY3pSVlZFNUVDMV9uVWJFa01wRDJZUjIxVDMyajVfaDhLWWFySXBzanJvaGw1RTJMU0V4TjN3ZTNNaUFRRDkzTVV6WEJYVVBNM1FaeWd5NEU?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university"
     },
     {
       "id": "story-canadian_real_estate-0",
       "category": "Real Estate",
-      "headline": "29 analysts see the loonie sliding to 1.37 per USD within a year as Canada's growth outpaces peers",
-      "summary": "A consensus forecast of a weaker loonie reshapes two of your lanes at once: international-student affordability improves for foreign-currency families, while cross-border real estate math shifts for US buyers and investors.",
-      "source": "Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcktJY1NjbU02bUpkb2pHVFlEVUVQcm5BaXZoclJXZS1TVWRGNlNYWnAxcjNLNHZiQWc4ZDZldHhteHhYR0VrUzdGNWhOcFFUV2pSakw4b3haUTFmM0Q2eVVpU1VCd2FUbWdYa3l0anFfcHJXdDlIRXhlOUtBV0VLakFEUVJZdw?oc=5",
+      "headline": "\"Home equity won't make the next mortgage payment\"",
+      "summary": "In a prolonged high-rate environment, lenders and servicers are being urged to assess borrower liquidity alongside collateral — a shift in underwriting logic with echoes for Canadian brokerages.",
+      "source": "HousingWire",
+      "url": "https://www.housingwire.com/articles/home-equity-borrower-liquidity/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
-      "thumbnailKind": "house"
+      "thumbnailKind": "house",
+      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/Contributors-Piece-2026-12-02T185507.797.png"
     },
     {
       "id": "story-canadian_real_estate-1",
       "category": "Real Estate",
-      "headline": "Could Nvidia's drama help the housing market?",
-      "summary": "HousingWire notes bond yields are now moving in tandem with AI stocks — meaning an AI-sector wobble could pull mortgage rates down, a new and unfamiliar transmission channel for anyone pricing real estate risk.",
+      "headline": "Rising credit costs are squeezing home sales",
+      "summary": "Lenders cite $300-plus in added cost per closed loan as investors still demand Classic FICO over newer scoring models — friction pushing up the cost of transacting.",
       "source": "HousingWire",
-      "url": "https://www.housingwire.com/articles/nvidia-drama-housing-market/",
+      "url": "https://www.housingwire.com/articles/mortgage-credit-costs-2027/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "house",
-      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/Landscape__wordless_cin-e1796507710201.png"
-    },
-    {
-      "id": "story-kamloops_sun_peaks-0",
-      "category": "Local News",
-      "headline": "Sun Peaks opens more runs after a slow start to the ski season",
-      "summary": "An update on the resort's snow situation: Sun Peaks has opened additional terrain following the earlier chairlift openings, but the season's slow start matters for resort-town traffic and short-term-rental demand.",
-      "source": "CFJC Today Kamloops",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSURVaWFWTDJZcUl3cF9vcmdfTnRnZTJEdmkzX0tqYWxUTk9ycVh2em1BMkwwV25MUmxDcnh5MWR4dENOb2NsMGVhcjlCZU4xb2FWR3hUd2NPOUs3anZZdExCU2lmSVFlTDYtaFhmMjkyUHJad2tzQkxxVEt1UTRQcUl1cXg4NWpielVaNndLZk81OWZkOTlZSW1mNFJjOWdUd3Rn?oc=5",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "mountains"
-    },
-    {
-      "id": "story-kamloops_sun_peaks-1",
-      "category": "Local News",
-      "headline": "Kamloops Airport downgrade proposal draws opposition from city and tourism officials",
-      "summary": "A proposal to downgrade Kamloops Airport's classification is drawing pushback from city and tourism leaders worried about connectivity and economic fallout — a regional access story with tourism and real estate implications.",
-      "source": "Castanet Kamloops",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbnhDSUZDQ1VqZ0V3Rzk4WGQzZWV6cU9OcENleEVEc09ENjZwUnFiNnJjY3A3SWVNZjE0VkZIZjkzNkVvZHBuM1VWNWxwRXhzY290YlFIdlNqdnppdExrMHhUT2VsM2lnVXJvQUM2SUtKSmtPTXd2d3NvS19tMFNFSEoxa01lalpYOUptd29jcWF2a21rczRyZXR4cWJtdF91TGVlYnRiRTJCWFUtRGpRNUVTd0FER1NhQ1dxV0NKbUQ3SW9XSENEcEdVSTNYaFU?oc=5",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "mountains"
-    },
-    {
-      "id": "story-kamloops_sun_peaks-2",
-      "category": "Local News",
-      "headline": "$34M Kamloops land trust housing project on track for spring 2028 occupancy",
-      "summary": "A $34-million community land-trust housing development is proceeding toward spring 2028 occupancy — a signal of how non-market housing is advancing in the Kamloops supply picture.",
-      "source": "Castanet Kamloops",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZkt2SG0zOTJvcVMxUk5EMXJ6dmFXN3hOV3BncDlRMVhWR3F5YXVjdVkyMWhZRl9GVGJCVW1fc2lMWWNBZDRvRzZCVnFNM2ZZUmZJTFpEbC1qRFNtMm9yZG4wbF9MWXE1MWNHWjJyMDRrZXBtbUltVVRJdFNGaUdVR19KZ05feU5xQlpMemV6SFBIVW5YamIxVXdrYlVzdV9FSGlzdkpMWm1lcHIyVjRoMmtkY3pQRUtiLU5CTE00OWtrS3VvSl9V?oc=5",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "mountains"
-    },
-    {
-      "id": "story-kamloops_sun_peaks-3",
-      "category": "Local News",
-      "headline": "Kamloops council urges province to restore public access to staff directory",
-      "summary": "City council is pushing the province to reopen public access to its staff directory after a transparency rollback — a crisp local example of the privacy-versus-public-access tension at the heart of public-sector governance.",
-      "source": "Castanet Kamloops",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQY05DcTBpQkNfT1lGMk5VY3RtQjgwZFdodXJkcVRkaHA3Y3pxVVVmUU5PaWt5UDljaXotT0F0V0I5aWhRQzByc3dWM21QcTgwWEtIUndQR0phNFIxd09oRGJmSlZjcTg2bm4yVkt0dnY3cmNjNGZfdWtLT2VwTktyQUR0cVJzM2lCaEw0VWxOVDRGLWFaVGdacVdxTE8zcjRjZnpOdmhaQnE1NXNRYm04LVU3Nmh2amZmZHFIbDVhTnY0VGZZNFpyVlQtcEN3dlU?oc=5",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "mountains"
+      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/Featured-image-mortgage-credit-costs-2027.png"
     },
     {
       "id": "story-global_business_tech-0",
       "category": "Global",
-      "headline": "CSIS employees told ombudsperson of 'systemic' disrespect and harassment",
-      "summary": "Canada's spy agency faces an internal reckoning after employees reported systemic unprofessional conduct, open disrespect and harassment — a workplace-culture failure inside one of Ottawa's most sensitive institutions.",
-      "source": "CFJC Today Kamloops",
-      "url": "https://cfjctoday.com/2026/12/06/spy-agency-employees-complained-to-ombudsperson-about-open-disrespect-harassment/",
+      "headline": "Carney meets premiers and Inuit leaders on trade and major projects",
+      "summary": "Prime Minister Carney convenes first ministers with interprovincial trade barriers and Ottawa's major-projects legislation topping the agenda — a push with direct implications for Western Canadian investment and development.",
+      "source": "CFJC Today / Canadian Press",
+      "url": "https://cfjctoday.com/2026/12/07/trade-push-major-projects-in-focus-as-carney-meets-with-premiers-inuit-leaders/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "globe",
-      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F09f1e323-17a5-45d4-86ca-798713907639%2Fe90c7fe60e3ad51f19657345c836fbfd7fe38fd2ea87833e69cedb123f550543.jpg"
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F46d0316e-32b3-4fa8-8498-5c87fcfd3766%2Fd55c1db1b8b07075dfa54b9719b2c704f21f30fa3286e8acc530336b8fe7f9cf.jpg"
     },
     {
       "id": "story-global_business_tech-1",
       "category": "Global",
-      "headline": "Chuck Schumer won't seek reelection in 2028 after surviving leadership challenge",
-      "summary": "The New York senator, after fending off a bid to oust him as Senate Democratic leader, plans to announce he will not run again in 2028 — a marker of generational churn in US politics.",
-      "source": "CFJC Today Kamloops",
-      "url": "https://cfjctoday.com/2026/12/06/chuck-schumer-will-not-seek-reelection-in-2028-after-bid-to-oust-him-as-senate-democratic-leader/",
+      "headline": "Six federal byelections today test all parties",
+      "summary": "Voters head to the polls in six byelections across Saskatchewan, Ontario and Quebec, with the strongest attention on a closely-watched southwestern seat — an early read on the political mood.",
+      "source": "CFJC Today / Canadian Press",
+      "url": "https://cfjctoday.com/2026/12/07/br-byelections/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "globe",
-      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F9fef5e65-5c5a-458c-89b3-71864bbfbb6a%2Fb1f6e806eef1fbffa38e59d6a1f7680ddbb9831d40bf2d5d54eb0debbf5b2148.jpg"
+      "imageUrl": "https://media-cdn.socastsrm.com/uploads/station/1985/fbShare.png?r=55959"
     },
     {
       "id": "story-global_business_tech-2",
       "category": "Global",
-      "headline": "Two British men freed after 18 years in Dubai prison",
-      "summary": "Ryan Cornelius and Charles Ridley, whose 10-year sentences ended in 2018 before UAE authorities extended their detention, have finally been released — a long-running cross-border detention case drawing to a close.",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+      "headline": "Malaysia resumes the search for MH370",
+      "summary": "Malaysia's transport ministry confirmed it is restarting the search for Flight MH370, more than a decade after the airliner vanished with 239 aboard.",
+      "source": "CFJC Today / Canadian Press",
+      "url": "https://cfjctoday.com/2026/12/07/malaysia-resumes-search-for-missing-mh370-airliner/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "globe",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfd2/live/38632200-f14e-11f1-9170-c12af563799c.jpg"
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2Fa9720488-ea5b-45d6-a3fb-fa49126bc809%2F69fe98a78a176bc0217db22c0a54164c8292547606b9775a9efa580880ad97cb.jpg"
+    },
+    {
+      "id": "story-longevity-0",
+      "category": "Longevity",
+      "headline": "Nature Medicine: gene therapy improves hearing in congenital deafness",
+      "summary": "Nature Medicine single-arm trial: AAV gene therapy targeting inner-ear hair cells produced hearing improvements in eight DFNB9 participants with no dose-limiting toxicities at 26 weeks.",
+      "source": "Nature Medicine",
+      "url": "https://www.nature.com/articles/s41591-026-04763-2",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "leaf"
+    },
+    {
+      "id": "story-longevity-1",
+      "category": "Longevity",
+      "headline": "STAT: GLP-1 telehealth firms accused of loosening clinical standards",
+      "summary": "STAT investigation: clinicians at Ro and Weight Watchers say cost-cutting and a race for profits are eroding the clinical safeguards around GLP-1 weight-loss prescribing, putting patients at risk.",
+      "source": "STAT News",
+      "url": "https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/?utm_campaign=rss",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "leaf",
+      "imageUrl": "https://www.statnews.com/wp-content/uploads/2026/11/STAT_GLP1_push_F1_3000_flat-645x645.jpg"
+    },
+    {
+      "id": "story-misc-0",
+      "category": "Misc",
+      "headline": "Nigeria declared Ebola-free after 42 days with no new cases",
+      "summary": "Nigeria's health ministry declared the country Ebola-free on Monday after reaching the 42-day no-infection threshold, closing out a contained outbreak.",
+      "source": "CFJC Today / Associated Press",
+      "url": "https://cfjctoday.com/2026/12/07/nigerian-government-declares-the-country-ebola-free-after-42-days-with-no-new-infections/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "bars",
+      "imageUrl": "https://media-cdn.socastsrm.com/uploads/station/1985/fbShare.png?r=55959"
     }
   ],
   "audioChapters": [
     {
       "id": "c1",
-      "title": "Higher Education",
-      "category": "Higher Ed",
-      "duration": "2:21",
-      "startSeconds": 12
+      "title": "AI & Tech",
+      "category": "AI & Tech",
+      "duration": "2:37",
+      "startSeconds": 17
     },
     {
       "id": "c2",
-      "title": "AI & Tech",
-      "category": "AI & Tech",
-      "duration": "3:18",
-      "startSeconds": 153
+      "title": "Watchlist",
+      "category": "Watchlist",
+      "duration": "1:20",
+      "startSeconds": 174
     },
     {
       "id": "c3",
-      "title": "Marketing & Business",
-      "category": "Marketing",
-      "duration": "0:46",
-      "startSeconds": 351
+      "title": "Higher Education",
+      "category": "Higher Ed",
+      "duration": "2:37",
+      "startSeconds": 254
     },
     {
       "id": "c4",
-      "title": "Real Estate & AirBnB",
-      "category": "Real Estate",
-      "duration": "1:35",
-      "startSeconds": 397
+      "title": "Marketing & Business",
+      "category": "Marketing",
+      "duration": "1:24",
+      "startSeconds": 411
     },
     {
       "id": "c5",
-      "title": "Local News",
-      "category": "Local News",
-      "duration": "2:17",
-      "startSeconds": 492
+      "title": "Real Estate & AirBnB",
+      "category": "Real Estate",
+      "duration": "1:30",
+      "startSeconds": 495
     },
     {
       "id": "c6",
       "title": "Global News",
       "category": "Global",
-      "duration": "1:19",
-      "startSeconds": 628
+      "duration": "1:18",
+      "startSeconds": 584
+    },
+    {
+      "id": "c7",
+      "title": "Longevity",
+      "category": "Longevity",
+      "duration": "1:18",
+      "startSeconds": 662
+    },
+    {
+      "id": "c8",
+      "title": "Misc",
+      "category": "Misc",
+      "duration": "0:21",
+      "startSeconds": 740
     }
   ],
   "upNext": {
-    "id": "story-ai-1",
-    "category": "AI & Tech",
-    "headline": "YouTube cuts 'fully AI' tracks off subscription payouts",
-    "summary": "YouTube will stop paying subscription royalties on entirely AI-generated music tracks, stopping short of removing or fully demonetizing them — an early line in the sand on synthetic content monetization.",
-    "source": "TechCrunch AI",
-    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "id": "story-watchlist-1",
+    "category": "Watchlist",
+    "headline": "University of New Brunswick student paper releases its first film on campus activism",
+    "summary": "The Brunswickan, UNB's student newspaper, debuted a documentary tracing the intersection of student journalism and campus activism — a small but telling marker of student-voice branding on a prospect campus.",
+    "source": "NB Media Co-op",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVEhZSVkxZE1LTEVEdjhCcHJGSjN4ZnllMTU1SWliSmZqNlo5WTBnQ3NEQXFNQXZzbE9fVmdYTFJFOXozbDc3akNEOHhxVFkyNnM0NDgtS0xLbGc4MlA1MHBoWU5LLXpBRmc0SnNySS1lSHFoa1Z1TjAwa2w0SEw2YWRkZG1HSkF6N2E2OWJESi1fd2dFNmxNM1lRWkFkckZnRXZtZzlYaENZWEJPX1ZPTWFQVVRzTXRYbkJmSEVaSHB3UQ?oc=5",
     "readingTime": "2 min read",
     "audioSegmentLength": "—",
-    "thumbnailKind": "chip",
-    "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800"
+    "thumbnailKind": "bars"
   },
   "mainStory": {
-    "id": "story-ai-0",
-    "category": "AI & Tech",
-    "headline": "OpenAI and Anthropic say they found weaknesses in internet cryptography — then coordinated with Washington to calm fears",
-    "summary": "The two labs independently identified mathematical weaknesses in the cryptography underpinning internet security, disclosed them to the US government, and issued joint statements insisting the flaws 'aren't an immediate threat.'",
-    "source": "Axios",
-    "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+    "id": "story-watchlist-0",
+    "category": "Watchlist",
+    "headline": "Douglas College and Providence Health Care open mental-health nursing pathway",
+    "summary": "Douglas College and Providence Health Care launched a new education pathway channelling students directly into mental-health nursing, addressing an acute B.C. workforce gap.",
+    "source": "Education News Canada",
+    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNb0tQNWhTczY5RC1RNV9GckRZX3hXRVpaWGltNkZCMWttRkh4NkZJMmxYVTJFaWV2ZWI3TFFaNFFvcmVOTlJ5bWd5YkFkVmdlZklSQll2NUttc3BCSWlSQk14TzkxWV9DTlhobTVfQkVzVUZOREZCU29GR2V4UFdjLUYxWTg1QTFpYldFRi1XaHdtSHNVOWVibHAweDJVNl9XQVZvSUpGbFBmS0N0RzR2U3hVcUlEQUNFaTNhVE04OFNCNmpkNWY4Wkx4Q01QTWUxOGh0NzN6QXo3ODRJMm1FcWhWWjlFMlN5aVYtMlpZanhjdjRxalRNTmM1Ul9zMlgybWlvZkFLYw?oc=5",
     "readingTime": "2 min read",
     "audioSegmentLength": "—",
-    "thumbnailKind": "chip",
-    "imageUrl": "https://images.axios.com/dvaiLCr3GVpx7LBGu0L9Hcfvkkg=/320x320/smart/2025/01/21/191412-1737486852615.jpg",
-    "contentAngle": "Public-institution AI governance: when frontier AI probes the math under encryption, 'secure vendor' needs redefining — a FIPPA/data-residency readiness take for public-sector clients."
+    "thumbnailKind": "bars"
   },
-  "heroImageUrl": "https://images.axios.com/dvaiLCr3GVpx7LBGu0L9Hcfvkkg=/320x320/smart/2025/01/21/191412-1737486852615.jpg"
+  "heroImageUrl": "https://images.axios.com/tfBIlKI_pFMEfAdUHmyLPY3EJdU=/506x72:934x500/2026/11/24/1795538138946.gif"
 }
