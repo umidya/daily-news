@@ -12,19 +12,19 @@
       <link>https://umidya.github.io/daily-news</link>
     </image>
     <language>en-CA</language>
-    <lastBuildDate>Mon, 07 Dec 2026 11:36:44 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 11:35:51 +0000</lastBuildDate>
     <itunes:author>Daily News</itunes:author>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <item>
-      <title>Daily News for Monday, December 7, 2026</title>
-      <link>https://umidya.github.io/daily-news/digests/2026-12-07.html</link>
-      <description>Today's through-line is governance of complexity — in AI, in higher-ed quality assurance, and in household finance. Axios's "Post-Comprehensible AI" framing is exactly the terrain where your public-institution governance lens earns its keep: when frontier systems move faster than...</description>
-      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-07.mp3</guid>
-      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-07.mp3" length="12899712" type="audio/mpeg"/>
-      <pubDate>Mon, 07 Dec 2026 14:00:00 +0000</pubDate>
+      <title>Daily News for Tuesday, December 8, 2026</title>
+      <link>https://umidya.github.io/daily-news/digests/2026-12-08.html</link>
+      <description>Today's thread is money pressure and governance colliding across your two core lanes. Thompson Rivers University weighing a domestic tuition hike to cover a fresh $6.2 million in cuts is the local, concrete face of a sector-wide squeeze — the post-visa-cap revenue hole that every...</description>
+      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-08.mp3</guid>
+      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-08.mp3" length="12994944" type="audio/mpeg"/>
+      <pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

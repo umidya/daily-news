@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 2,
+  "date": "Tuesday, December 8, 2026",
+  "dateIso": "2026-12-08",
+  "greeting": "Good morning, Midya",
+  "totalDuration": "13:32",
+  "currentTime": "0:00",
+  "remaining": "13 min total",
+  "hookCopy": "Good morning, Midya.",
+  "digestIntro": "Today's thread is money pressure and governance colliding across your two core lanes. Thompson Rivers University weighing a domestic tuition hike to cover a fresh $6.2 million in cuts is the local, concrete face of a sector-wide squeeze — the post-visa-cap revenue hole that every Canadian institution you sell into is now managing, and it changes the budget conversations you'll walk into. On the AI side, a Globe op-ed pushing legal liability for 'rogue' autonomous agents is exactly the governance debate your Public-Institution Governance Lens is built for — commentary fuel you can turn into a published POV this week.",
+  "digestReadingTime": "7 min read",
+  "whyItMatters": "Today's thread is money pressure and governance colliding across your two core lanes. Thompson Rivers University weighing a domestic tuition hike to cover a fresh $6.2 million in cuts is the local, concrete face of a sector-wide squeeze — the post-visa-cap revenue hole that every Canadian institution you sell into is now managing, and it changes the budget conversations you'll walk into. On the AI side, a Globe op-ed pushing legal liability for 'rogue' autonomous agents is exactly the governance debate your Public-Institution Governance Lens is built for — commentary fuel you can turn into a published POV this week. Real estate is quietly where AI is landing operationally, from property-condition review to pricing discipline, which is the proof-point layer your brokerage lane needs. Watch the UK's Buckinghamshire sponsor-licence revocation as a cautionary tale on compliance risk in international recruitment, and keep the Woolworths/Australia Post breach in view — data governance is becoming a marketing and enrollment problem, not just an IT one.",
+  "audioUrl": "https://umidya.github.io/daily-news/audio/2026-12-08.mp3",
+  "audioDurationSeconds": 812,
+  "audioScript": "Good morning, Midya. It's Tuesday, December eighth, twenty twenty-six. Today is about financial pressure and governance landing at the same time — on campuses, in boardrooms, and inside the AI tools your clients are starting to buy. Let's get into it.\n\nWe start close to home, because the most consequential story on your radar this morning is unfolding just down the hill in Kamloops. Thompson Rivers University is considering raising domestic tuition as it hunts for another six point two million dollars in budget cuts. Read that carefully, because it's a bellwether. The six point two million isn't a one-off number — it's the latest tranche in an ongoing exercise, and the fact that TRU is now openly weighing a domestic tuition increase tells you the easier levers have already been pulled. International enrolment, the revenue engine that used to quietly cross-subsidize everything from program delivery to facilities, is constrained by federal study-permit caps, and institutions across British Columbia are staring at the same hole. What makes this relevant to your work is the conversation it sets up. When you walk into a recruitment or brand mandate with any Canadian post-secondary right now, the person across the table is not thinking about growth — they're thinking about defending yield, protecting the programs that pay the bills, and justifying every marketing dollar against a shrinking budget. That reframes your pitch. It's no longer 'help us recruit more students,' it's 'help us recruit the right students more efficiently, and prove the return.' Efficiency, measurement, and smarter use of the funnel you already have — that's the language of this moment. TRU is the local instance, but treat it as the template for the whole sector heading into the twenty twenty-seven cycle.\n\nAlso on the institutional watch this morning, a lighter note: Capilano University's theatre series is staging Julius Caesar. It's public programming, not strategy, but it's the kind of community-facing activity that keeps an institution's brand warm — worth noting as part of the fuller picture of what these schools are putting into the public eye.\n\nStaying in higher education but widening the lens, there are two international stories that matter for the market you sell into. In the United States, Inside Higher Ed reports that even after a string of court wins against the Trump administration's campaign on international students, college leaders are warning that recovery won't come easily. The legal victories stopped the bleeding, but they didn't rebuild confidence — and confidence is the real currency in international recruitment. Families and agents in source markets make multi-year decisions, and once a destination gets a reputation for instability, that reputation lings long after the policy reverses. The strategic takeaway for Canada is double-edged. On one hand, American volatility has historically pushed students toward Canada as the 'stable' alternative. On the other, Canada spent the last two years introducing its own caps and permit uncertainty, so we've partly surrendered that stability advantage. The institutions that win the next cycle will be the ones that can credibly tell a story of predictability and support — and that's a brand and communications problem as much as a policy one.\n\nThe second story is a cautionary tale from the UK, and it's one you should file under compliance risk. Final-year international students at Buckinghamshire New University have been told they can no longer apply for the Graduate Route visa, because the UK revoked the university's sponsor licence. Think about what that means from the student's perspective — they did everything right, enrolled in good faith, and an institutional failure upstream stripped away the post-study work pathway that was likely central to their entire decision. There are protests on campus. The lesson for anyone advising institutions is that in a tightening regulatory environment, your compliance posture is now a brand asset. A school that loses its licence, or even gets flagged, isn't just facing an administrative headache — it's facing a reputational collapse in its source markets that can take a decade to repair. When you build governance frameworks for clients, this is the worst-case scenario you're insuring against.\n\nAnd one market-intelligence item: The PIE reports on Vietnam's push to make English a second language, which in practice means teaching other subjects through English. Vietnam is a growing source market, and this shift changes the readiness profile of students coming out of it. For recruiters, it's a signal worth tracking — the pipeline is maturing.\n\nNow to AI, and today the lead isn't a product launch — it's a governance argument that sits right in the centre of your Public-Institution Governance Lens. The Globe and Mail ran an opinion piece arguing that it's time for Canada to hold AI developers legally liable for rogue agents. The framing matters. We've spent two years talking about AI governance in the abstract — policies, principles, responsible-use statements. This piece moves the conversation to the sharp question of liability: when an autonomous agent takes an action that causes harm, who is accountable? The developer who built it, the organization that deployed it, or no one? For your clients, this is not academic. Enrollment offices are starting to deploy AI chatbots and agents that answer prospective-student questions, triage applications, and increasingly take actions on behalf of the institution. Brokerages are experimenting with agents that draft, schedule, and respond. The minute an agent does something wrong — gives a student false information about a visa requirement, mishandles personal data under FIPPA, makes a representation a brokerage is then on the hook for — the liability question stops being theoretical. This is a genuine thought-leadership opening for you. The angle I'd write is the buyer's side of it: most institutions are acquiring agentic AI without a clear accountability framework, and the governance checklist they need isn't about the model, it's about who answers when the agent acts. That's a piece that positions you exactly where you want to be — at the intersection of AI, public-sector governance, and real operational risk.\n\nOn the marketing side of AI, there's a clean adoption case worth noting. The influencer agency Billion Dollar Boy rolled out AI tooling to demystify influencer-brand matchmaking, grew gross profit fourteen percent year-over-year, and made its first acquisition. I flag this one because it's the opposite of hype — it's AI applied to a specific, unglamorous operational problem, matching the right creator to the right brand, and the result shows up in the financials. That's the kind of proof point that cuts through skepticism. When a marketing leader tells you AI is overblown, this is the counter-example: not a magic creative machine, but a workflow accelerator that measurably improves margin. File it alongside the property-inspection story I'll get to in a moment — together they make the case that the real AI wins right now are boring, specific, and profitable.\n\nTwo marketing stories worth your time, both from Marketing Dive, both about turning insight into voice. First, the telehealth company Ro gave Mindy Kaling creative control over a GLP-1 ad campaign. This continues Ro's aggressive bet on celebrity-led marketing after its Serena Williams Super Bowl debut, and the interesting wrinkle is the handing-over of creative control. In a category as sensitive and regulated as weight-loss medication, ceding control to a celebrity voice is a calculated trade — you lose message precision but gain authenticity and reach. Whether that's wise in a category where the FDA and clinicians are watching closely is a real strategic question, and it's the kind of tension worth watching as more health brands chase cultural relevance. Second, Hinge's chief marketing officer breaks down how Gen Z dating insights drove its 'More Than A Profile' campaign. The lesson there is methodological: Hinge mines behavioural data from its own platform and translates it into humour that feels native to its audience. That's the whole game in modern brand marketing — proprietary insight, converted into a voice the audience recognizes as their own. For any client wrestling with how to sound authentic to a younger cohort, Hinge is a case study in doing it with data rather than guesswork.\n\nOn to real estate, where AI is quietly doing some of its most useful work. HousingWire has a piece on what AI can catch in property inspections before damage spreads. The mechanics: servicers are using AI to review property-preservation photos, catching more issues on the first visit, speeding up FHA conveyance reviews, and freeing human specialists to focus on higher-risk cases. This is the real-estate version of the Billion Dollar Boy story — AI applied to a specific, repetitive, high-volume task where it quietly removes friction and cost. For your brokerage lane, this is the template I'd point your husband's business and your real-estate prospects toward. The flashy pitch is 'AI will transform your business.' The credible pitch is 'AI will take the tedious review work off your team's plate so your people spend time where judgment actually matters.' Start with the boring workflow, prove the value, then expand. That's a thought-leadership angle in itself — the case against AI theatre in real estate, and for operational AI that earns its keep.\n\nThe second real-estate item is a pricing-discipline signal. The National Association of Home Builders reports that forty-six percent of builders cut prices in November and sixty-eight percent offered incentives, which is squeezing finished-lot budgets and forcing land sellers to reset their expectations. The chain reaction matters: when builders discount to move inventory, the pressure flows upstream to land, and sellers who anchor to last year's pricing find themselves stuck. For anyone in commercial land or development advisory, that's the conversation to be having now — the market has moved, and the pricing has to move with it.\n\nThree things from the wider world you should have in view as a senior operator. First, and most relevant to the governance thread running through today's briefing, retail giant Woolworths and Australia Post have both been hit by suspected cyber-attacks, with the postal service saying data of more than five million people was compromised in a separate breach. I keep flagging these not because of the specific companies but because of the pattern — data breaches are now a near-weekly feature of the corporate landscape, and they are steadily becoming a marketing and enrollment problem, not just an IT one. The brands that get breached pay in trust, and trust is what your clients spend money to build. When you advise on data residency and governance, this is the tangible stakes side of the argument: FIPPA and BC data-residency rules aren't bureaucratic box-ticking, they're the discipline that keeps your client's name out of a headline like this one.\n\nSecond, in the United States, Congress is racing to avert a government shutdown by Friday, snarled by disputes over a sprawling year-end funding package and whether to rein in the President's war in Iran. Neither party actually wants a shutdown weeks before Democrats take control of Congress, but the House and Senate are on a collision course over how to avoid one. For you, this is background macro — a shutdown would ripple into markets and cross-border business sentiment, so it's worth knowing the deadline is Friday.\n\nAnd third, a fascinating one that connects to the longevity thread you follow: UBS now counts four hundred and forty 'moonshot billionaires' — a new category for the ultra-wealthy pouring fortunes into far-out bets like doubling human lifespans and space travel. The billionaire ranks have nearly doubled since twenty fifteen while their wealth more than tripled. Set aside the eye-watering numbers and notice where the money is flowing: longevity science is now a destination for serious long-term capital. That's the funding tailwind behind a lot of the research you track, and it tells you this field is moving from fringe to institutional.\n\nSo here's where I'd point your attention today, Midya. The through-line is that budget pressure and governance risk are now the two forces reshaping both of your lanes at once. TRU's tuition dilemma is the local face of a sector-wide squeeze that changes how you pitch — lead with efficiency and proof, not growth. The Globe's liability argument is your opening to publish something sharp on who answers when an AI agent goes wrong, and I'd move on that this week while the debate is live. And the quiet AI wins in real estate and influencer marketing are your evidence base for the 'start boring, prove value' thesis that separates you from the hype merchants. Pick one of these, write five hundred words, and ship it. That's the briefing — talk tomorrow.",
+  "topStories": [
+    {
+      "id": "story-watchlist-0",
+      "category": "Watchlist",
+      "headline": "TRU considers higher domestic tuition as it seeks another $6.2M in budget cuts",
+      "summary": "Thompson Rivers University is weighing a domestic tuition increase as it searches for a further $6.2 million in cuts, a direct read-through on the revenue hole hitting B.C. institutions after international-enrolment caps.",
+      "source": "Castanet Kamloops",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLXhRWk9ySm5KclVqeDhFZW5ZcG5sMGNqNWh5aGI1RDFWNERTbWlveTI5SmlfOHpndXNXME1YWGVMdWpXenVkSjItZ21PX3NLaXVBcFNwZ1FvdmJvSW9lWTItRWlwWVl0SXdlVkpVQUNSXzBWeDJrT0RZR2psZ2FOOWlVSGF2blBIczBsWFJVU0VRRmpiMTl5ODV6R3RkeXhncUo1eUVIaFNBbzQxaFoySXV1bElFRmZlaS15c2tsVHJIRHd5bEFHUkVrQQ?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "bars"
+    },
+    {
+      "id": "story-watchlist-1",
+      "category": "Watchlist",
+      "headline": "Capilano University theatre series stages Julius Caesar",
+      "summary": "Capilano University's theatre series is mounting a production of Julius Caesar, a small but visible piece of the institution's public programming.",
+      "source": "maScena",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS0xFYU9CMGNsd1FtLXBPMDlLLXozNHFQM1ctMHZPNnlIQ3dmNk9EN3g0ZkJaLU54WDlIVWFJd3VmajRDdEQ5RXQxN2tLVTJ0VkRCN1hxYndBZzVCdWZsbHg0Y1pzNEhZZHkzUVFCYU9rdGVpTGQ3TDRWWXRGZGFMU1RjYU9SQ2kwYTJF?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "bars"
+    },
+    {
+      "id": "story-ai-0",
+      "category": "AI & Tech",
+      "headline": "Opinion: It's time for Canada to hold AI developers liable for rogue agents",
+      "summary": "A Globe and Mail op-ed argues Canada should make AI developers legally liable when autonomous agents cause harm, sharpening the accountability debate now reaching procurement desks at public institutions.",
+      "source": "The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONEpnbW50Q1Q4WUZiSHluZzBTc1RWM1NtdGZBd1lJQ0VuMkUzNVo1RHh3UVRLTXVWVzBKakFLNFlMdVZiRFlDSjc1Rk1ick9BY2RsTURfRHlUNVAyUGFoSkVVMjNFNFE5X1NGZEVaZ3dhRmVNVWRGQ0pXRDZEWHZHN0V2dTViX3ozbWZ2MkNVdmJNV1VqV0JpRnhyR01famM?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "contentAngle": "Public-institution AI governance: as campuses and brokerages deploy autonomous agents, who carries liability — the agent-buyer POV with a procurement/FIPPA accountability checklist."
+    }
+  ],
+  "digestStories": [
+    {
+      "id": "story-watchlist-0",
+      "category": "Watchlist",
+      "headline": "TRU considers higher domestic tuition as it seeks another $6.2M in budget cuts",
+      "summary": "Thompson Rivers University is weighing a domestic tuition increase as it searches for a further $6.2 million in cuts, a direct read-through on the revenue hole hitting B.C. institutions after international-enrolment caps.",
+      "source": "Castanet Kamloops",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLXhRWk9ySm5KclVqeDhFZW5ZcG5sMGNqNWh5aGI1RDFWNERTbWlveTI5SmlfOHpndXNXME1YWGVMdWpXenVkSjItZ21PX3NLaXVBcFNwZ1FvdmJvSW9lWTItRWlwWVl0SXdlVkpVQUNSXzBWeDJrT0RZR2psZ2FOOWlVSGF2blBIczBsWFJVU0VRRmpiMTl5ODV6R3RkeXhncUo1eUVIaFNBbzQxaFoySXV1bElFRmZlaS15c2tsVHJIRHd5bEFHUkVrQQ?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "bars"
+    },
+    {
+      "id": "story-watchlist-1",
+      "category": "Watchlist",
+      "headline": "Capilano University theatre series stages Julius Caesar",
+      "summary": "Capilano University's theatre series is mounting a production of Julius Caesar, a small but visible piece of the institution's public programming.",
+      "source": "maScena",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS0xFYU9CMGNsd1FtLXBPMDlLLXozNHFQM1ctMHZPNnlIQ3dmNk9EN3g0ZkJaLU54WDlIVWFJd3VmajRDdEQ5RXQxN2tLVTJ0VkRCN1hxYndBZzVCdWZsbHg0Y1pzNEhZZHkzUVFCYU9rdGVpTGQ3TDRWWXRGZGFMU1RjYU9SQ2kwYTJF?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "bars"
+    },
+    {
+      "id": "story-ai-0",
+      "category": "AI & Tech",
+      "headline": "Opinion: It's time for Canada to hold AI developers liable for rogue agents",
+      "summary": "A Globe and Mail op-ed argues Canada should make AI developers legally liable when autonomous agents cause harm, sharpening the accountability debate now reaching procurement desks at public institutions.",
+      "source": "The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONEpnbW50Q1Q4WUZiSHluZzBTc1RWM1NtdGZBd1lJQ0VuMkUzNVo1RHh3UVRLTXVWVzBKakFLNFlMdVZiRFlDSjc1Rk1ick9BY2RsTURfRHlUNVAyUGFoSkVVMjNFNFE5X1NGZEVaZ3dhRmVNVWRGQ0pXRDZEWHZHN0V2dTViX3ozbWZ2MkNVdmJNV1VqV0JpRnhyR01famM?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "contentAngle": "Public-institution AI governance: as campuses and brokerages deploy autonomous agents, who carries liability — the agent-buyer POV with a procurement/FIPPA accountability checklist."
+    },
+    {
+      "id": "story-ai-1",
+      "category": "AI & Tech",
+      "headline": "Billion Dollar Boy's AI innovation demystifies influencer-brand matchmaking",
+      "summary": "Influencer agency Billion Dollar Boy rolled out AI tooling to match creators with brands, grew gross profit 14% year-over-year and made its first acquisition — a concrete AI-in-marketing adoption case rather than hype.",
+      "source": "Adweek",
+      "url": "https://www.adweek.com/agencies/billion-dollar-boys-ai-innovation-demystifies-influencer-brand-matchmaking/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/12/AOY-Billion-Dollar-Boy.jpg?w=600&h=315&crop=1"
+    },
+    {
+      "id": "story-marketing-0",
+      "category": "Marketing",
+      "headline": "Why Ro gave Mindy Kaling creative control on a GLP-1 ad campaign",
+      "summary": "Telehealth company Ro handed Mindy Kaling creative control of a GLP-1 ad campaign, doubling down on celebrity-led marketing after its Serena Williams Super Bowl debut.",
+      "source": "Marketing Dive",
+      "url": "https://www.marketingdive.com/news/why-ro-gave-mindy-kaling-creative-control-on-a-glp-1-ad-campaign/876299/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "megaphone"
+    },
+    {
+      "id": "story-marketing-1",
+      "category": "Marketing",
+      "headline": "How Hinge turns Gen Z dating insights into relatable campaigns",
+      "summary": "Hinge's chief marketing officer breaks down how Gen Z behavioural insights fuelled its humorous 'More Than A Profile' campaign — a clinic in turning audience data into brand voice.",
+      "source": "Marketing Dive",
+      "url": "https://www.marketingdive.com/news/how-hinge-turns-gen-z-dating-insights-into-relatable-campaigns/876391/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "megaphone"
+    },
+    {
+      "id": "story-higher_ed_global-0",
+      "category": "Higher Ed",
+      "headline": "Despite wins in court, international-ed experts say battle not over",
+      "summary": "Two U.S. college leaders warn that recovery from the Trump-era crackdown on international students won't come easily heading into 2027, even after favourable court rulings.",
+      "source": "Inside Higher Ed",
+      "url": "https://www.insidehighered.com/news/global/international-students-us/2026/12/08/where-international-education-stands-going-2027",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university",
+      "imageUrl": "https://www.insidehighered.com/sites/default/files/styles/large/public/2026-03/Testing_international_students_busy_campus.jpg?itok=T-FkWCbX"
+    },
+    {
+      "id": "story-higher_ed_global-1",
+      "category": "Higher Ed",
+      "headline": "Students at Buckinghamshire New University lose Graduate Route visa eligibility",
+      "summary": "Final-year international students at Buckinghamshire New University have been told they can't apply for the UK Graduate Route after the university's sponsor licence was revoked — a stark lesson in compliance risk for recruiters.",
+      "source": "The PIE News",
+      "url": "https://thepienews.com/students-at-buckinghamshire-new-university-will-no-longer-be-eligible-for-graduate-route-visa/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university",
+      "imageUrl": "https://thepienews.com/wp-content/uploads/2024/05/Screenshot-2024-05-14-at-13.34.40.jpeg"
+    },
+    {
+      "id": "story-higher_ed_global-2",
+      "category": "Higher Ed",
+      "headline": "Vietnam's push for English-medium instruction",
+      "summary": "Vietnam's plan to make English a second language is in practice a push to teach subjects through English, reshaping a growing source market for Canadian recruiters.",
+      "source": "The PIE News",
+      "url": "https://thepienews.com/vietnams-push-for-english-medium-instruction/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university",
+      "imageUrl": "https://thepienews.b-cdn.net/wp-content/uploads/2022/03/mountains-gdbae33e26_1920.jpg"
+    },
+    {
+      "id": "story-canadian_real_estate-0",
+      "category": "Real Estate",
+      "headline": "What AI can catch in property inspections before damage spreads",
+      "summary": "AI review of property-preservation photos is helping servicers catch more issues on the first visit and speed FHA conveyance reviews, freeing specialists for higher-risk work.",
+      "source": "HousingWire",
+      "url": "https://www.housingwire.com/articles/ai-review-property-preservation/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "house",
+      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/SafeGuard_What-AI-can-catch-in-property-inspections-before-damage-spreads.jpg",
+      "contentAngle": "AI in real estate operations: automated condition review as the near-term, defensible AI win for brokerages — the 'start with the boring workflow' thought-leadership angle."
+    },
+    {
+      "id": "story-canadian_real_estate-1",
+      "category": "Real Estate",
+      "headline": "Homebuilders are adjusting prices — land sellers need to do the same",
+      "summary": "NAHB reports 46% of builders cut prices in November and 68% offered incentives, squeezing finished-lot budgets and pressuring land sellers to reset expectations.",
+      "source": "HousingWire",
+      "url": "https://www.housingwire.com/articles/land-pricing-builder-discounts/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "house",
+      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/Contributors-Piece-2026-12-02T190222.811.png"
+    },
+    {
+      "id": "story-global_business_tech-0",
+      "category": "Global",
+      "headline": "Woolworths and Australia Post hit by suspected cyber-attacks",
+      "summary": "Suspected cyber-attacks struck retail giant Woolworths and Australia Post, with the postal service saying data of more than five million people was compromised in a separate breach.",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "globe",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7679/live/184bad30-f2d3-11f1-ab99-9f04c3706548.jpg"
+    },
+    {
+      "id": "story-global_business_tech-1",
+      "category": "Global",
+      "headline": "Why the shutdown no one wants could still happen",
+      "summary": "Congress is racing to avert a Friday U.S. government shutdown amid disputes over the scope of a year-end funding package and whether to constrain Trump's war in Iran.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/08/government-shutdown-congress-iran-republicans-democrats",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "globe",
+      "imageUrl": "https://images.axios.com/_T-aOBUxmpFRFDnYCOsRVxPr-AU=/417x0:1497x1080/320x320/2026/12/03/1796332165394.jpeg"
+    },
+    {
+      "id": "story-global_business_tech-2",
+      "category": "Global",
+      "headline": "Meet the 'moonshot billionaires'",
+      "summary": "UBS now counts 440 'moonshot billionaires' funding far-out bets like doubling human lifespans and space travel; the billionaire ranks have nearly doubled since 2015 as wealth more than tripled.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/08/billionaires-moonshot-wealth-ubs",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "globe",
+      "imageUrl": "https://images.axios.com/2C0nlwq6mon9cihupU1tvcT1WuU=/128x128/smart/2026/12/07/1796671159975.png"
+    }
+  ],
+  "audioChapters": [
+    {
+      "id": "c1",
+      "title": "Watchlist",
+      "category": "Watchlist",
+      "duration": "1:58",
+      "startSeconds": 15
+    },
+    {
+      "id": "c2",
+      "title": "Higher Education",
+      "category": "Higher Ed",
+      "duration": "2:37",
+      "startSeconds": 133
+    },
+    {
+      "id": "c3",
+      "title": "AI & Tech",
+      "category": "AI & Tech",
+      "duration": "2:36",
+      "startSeconds": 290
+    },
+    {
+      "id": "c4",
+      "title": "Marketing & Business",
+      "category": "Marketing",
+      "duration": "1:22",
+      "startSeconds": 446
+    },
+    {
+      "id": "c5",
+      "title": "Real Estate & AirBnB",
+      "category": "Real Estate",
+      "duration": "1:46",
+      "startSeconds": 528
+    },
+    {
+      "id": "c6",
+      "title": "Global News",
+      "category": "Global",
+      "duration": "2:12",
+      "startSeconds": 635
+    }
+  ],
+  "upNext": {
+    "id": "story-watchlist-1",
+    "category": "Watchlist",
+    "headline": "Capilano University theatre series stages Julius Caesar",
+    "summary": "Capilano University's theatre series is mounting a production of Julius Caesar, a small but visible piece of the institution's public programming.",
+    "source": "maScena",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS0xFYU9CMGNsd1FtLXBPMDlLLXozNHFQM1ctMHZPNnlIQ3dmNk9EN3g0ZkJaLU54WDlIVWFJd3VmajRDdEQ5RXQxN2tLVTJ0VkRCN1hxYndBZzVCdWZsbHg0Y1pzNEhZZHkzUVFCYU9rdGVpTGQ3TDRWWXRGZGFMU1RjYU9SQ2kwYTJF?oc=5",
+    "readingTime": "2 min read",
+    "audioSegmentLength": "—",
+    "thumbnailKind": "bars"
+  },
+  "mainStory": {
+    "id": "story-watchlist-0",
+    "category": "Watchlist",
+    "headline": "TRU considers higher domestic tuition as it seeks another $6.2M in budget cuts",
+    "summary": "Thompson Rivers University is weighing a domestic tuition increase as it searches for a further $6.2 million in cuts, a direct read-through on the revenue hole hitting B.C. institutions after international-enrolment caps.",
+    "source": "Castanet Kamloops",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLXhRWk9ySm5KclVqeDhFZW5ZcG5sMGNqNWh5aGI1RDFWNERTbWlveTI5SmlfOHpndXNXME1YWGVMdWpXenVkSjItZ21PX3NLaXVBcFNwZ1FvdmJvSW9lWTItRWlwWVl0SXdlVkpVQUNSXzBWeDJrT0RZR2psZ2FOOWlVSGF2blBIczBsWFJVU0VRRmpiMTl5ODV6R3RkeXhncUo1eUVIaFNBbzQxaFoySXV1bElFRmZlaS15c2tsVHJIRHd5bEFHUkVrQQ?oc=5",
+    "readingTime": "2 min read",
+    "audioSegmentLength": "—",
+    "thumbnailKind": "bars"
+  },
+  "heroImageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/12/AOY-Billion-Dollar-Boy.jpg?w=600&h=315&crop=1"
+}
