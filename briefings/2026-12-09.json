@@ -1,0 +1,340 @@
+{
+  "schemaVersion": 2,
+  "date": "Wednesday, December 9, 2026",
+  "dateIso": "2026-12-09",
+  "greeting": "Good morning, Midya",
+  "totalDuration": "14:03",
+  "currentTime": "0:00",
+  "remaining": "14 min total",
+  "hookCopy": "Good morning, Midya.",
+  "digestIntro": "Today is a Canadian macro day — the Bank of Canada delivers its final rate decision of 2026, and the Carney government unveils an economy-first foreign policy blueprint, both of which shape the mortgage and investment-sales environment your real-estate lane depends on. The louder signal, though, is in international education: as Canada tightens intake toward the 403,000 cap, recruitment pressure is visibly rotating toward Asia and alternate pathways, while fresh retention data shows four in ten graduates staying in their study country — intelligence any enrolment leader you advise should be metabolizing now. A sharp HESA piece on why university data rarely changes decisions is squarely in your governance wheelhouse and is cleaner thought-leadership fuel than most AI headlines today.",
+  "digestReadingTime": "8 min read",
+  "whyItMatters": "Today is a Canadian macro day — the Bank of Canada delivers its final rate decision of 2026, and the Carney government unveils an economy-first foreign policy blueprint, both of which shape the mortgage and investment-sales environment your real-estate lane depends on. The louder signal, though, is in international education: as Canada tightens intake toward the 403,000 cap, recruitment pressure is visibly rotating toward Asia and alternate pathways, while fresh retention data shows four in ten graduates staying in their study country — intelligence any enrolment leader you advise should be metabolizing now. A sharp HESA piece on why university data rarely changes decisions is squarely in your governance wheelhouse and is cleaner thought-leadership fuel than most AI headlines today. On the AI front, Washington is hiring AI engineers to defend federal systems and San Francisco is openly ambivalent about the technology — both useful texture for your public-institution governance POV. Keep the family lens on the Tumbler Ridge filings and a troubling BC appointment story.",
+  "audioUrl": "https://umidya.github.io/daily-news/audio/2026-12-09.mp3",
+  "audioDurationSeconds": 843,
+  "audioScript": "Good morning, Midya. It's Wednesday, December ninth, twenty twenty-six. It's a Canadian macro day — the Bank of Canada's last rate call of the year and a new foreign-policy blueprint both land today — but the richest material for you is in higher education and governance. Let's get into it.\n\nLet's start with international education, because that's your core lane and the signals are moving quickly. The headline out of the Asian Pacific Post this morning frames it bluntly: international students are eyeing Asia as Canada cuts intake. Remember, Canada set its twenty twenty-seven study-permit target at four hundred three thousand and cut new student intake — we covered that over the weekend. What's new here is the demand-side consequence. When you cap the number of seats Canada will issue, you don't eliminate the students — you redirect them. Destinations across Asia are now actively courting the students Canadian institutions simply can no longer admit. For the enrolment leaders you'd advise, this is the part that gets missed in the domestic conversation. The cap isn't just a Canadian supply story; it's a global market-share story, and right now market share is flowing away from us. If you're helping a college or university think about source-market diversification, the strategic question has flipped. It's no longer only \"how do we recruit in India or Nigeria,\" it's \"how do we compete against Asian destination countries that are suddenly cheaper, faster, and friendlier on work rights.\" That's a sharper framing than most Canadian recruitment decks are using.\n\nAlongside that, there's a quieter policy change worth logging. Reporting out of Nigeria says Canada will now allow certain foreign workers to study without a separate study permit, with a stated deadline. The detail is thin and I'd read it carefully at the source before acting, but directionally it matters: it opens a narrow pathway for people already in Canada on work authorization to enrol without the full study-permit process. For continuing education, micro-credential, and part-time programs, that's a potential enrolment channel that doesn't count against the intake cap the same way. If you advise institutions with strong professional and continuing-studies arms, that's a pocket of growth hiding inside a contraction story.\n\nAnd then the piece I most want you to actually read today, because it's cleaner thought-leadership fuel than almost anything else in the briefing. Higher Education Strategy Associates published an essay — they call it \"Jane Jacobs-ing your way to better decisions\" — on why all the enrolment dashboards universities have built over the last two years aren't actually changing any decisions. Their argument is that data gets designed by experts and dropped on people from a great height, like manna from heaven, and then nobody can trace it back or question the assumptions baked into it. The example they use is exactly the kind of problem your governance lens exists for. A provost facing declining enrolment wants to know what it would save to suspend admissions to a struggling program. But the program teaches a required course for two other degrees, so most sections run anyway. Some costs are central services that get paid regardless. And a student who misses that course might wait a full year to graduate. By the time the report reaches Senate, someone has already quietly decided what counts as a program, how to allocate shared costs, and how far back to look when judging demand — and those decisions are no longer up for debate even though nobody in the room made them on purpose. Their fix isn't \"bring the analyst into the room\" after the fact. It's convene recruitment, finance, academic advising, and institutional research before anyone commissions the report. That is data governance in the form decision-makers should actually care about. For you, this is a near-perfect bridge from your public-institution governance work into AI. The exact same failure mode — expertise dropped from a height, assumptions nobody can trace, outputs that never change a decision — is how AI tools get bought and deployed in enrolment offices right now. The post almost writes itself: what makes enrolment data, or an AI model's output, actually drive a decision is the governance discipline of co-producing the question before you produce the number. Worth carving out thirty minutes for.\n\nNow to real estate, and it's a consequential day on the macro side. The Bank of Canada delivers its final interest-rate decision of the year today. We flagged last week that twenty-nine analysts see the loonie drifting toward one thirty-seven, with Canada's growth outpacing peers — that macro backdrop is the context for whatever the Bank does this morning. Watch the decision and, more importantly, the forward guidance, because that's what sets the tone for the spring buying season your husband's brokerage is already planning around.\n\nOn the US side, the demand picture is cooling in a way that should inform expectations here. Optimal Blue reports mortgage rate locks fell fifteen percent in November, with total lock volume down thirty-three percent over three months, and the thirty-year conforming rate ending the month at seven point one six percent. Rate locks are the leading edge of origination — they tell you what's actually in the pipeline before closings show up in the data. A thirty-three percent three-month drop is a real cooling signal, and while Canadian rates march to the Bank of Canada's drum, the demand psychology crosses the border freely.\n\nThe operational piece I'd put in front of a brokerage leader, though, is HousingWire's on why most brokerage plans stall after the meeting. The thesis is simple and true: annual plans die on follow-through, not on strategy. The fix is fewer priorities, clear ownership of each one, and weekly check-ins. That's unglamorous and exactly why it works. It's also a natural wedge for the real-estate operations side of your practice — because the same discipline is what separates brokerages that actually adopt an AI workflow from the ones that announce it at an offsite and never touch it again. Strategy isn't the bottleneck; follow-through and ownership are.\n\nOn the AI front, two stories give you governance and workforce texture rather than another model benchmark. First, Axios reports the US federal government is recruiting AI engineers specifically to defend federal systems — the Office of Personnel Management is hiring cybersecurity engineers to build AI-enabled protections for critical infrastructure as AI-fuelled attacks ramp up. The through-line for your work: the public sector is now hiring to deploy AI defensively, which means the governance conversation isn't theoretical anymore — it's a staffing and procurement reality. When you talk to BC public institutions about FIPPA, data residency, and who's accountable for an AI system's behaviour, this is the live example of governments building that muscle in real time.\n\nSecond, Axios has a mood piece from San Francisco — the city describing itself as living a few years in the future, feeling awe and dread about AI simultaneously, often in the very same people. Agent swarms and generational wealth on one side, fear of what the technology takes away on the other. I flag it not for the city-color but for the emotional honesty of it. Your clients and their staff feel exactly this ambivalence, even if they don't say it in a procurement meeting. A consultant who names that tension — who acknowledges the dread instead of selling pure optimism — earns more trust than one who pretends it's all upside. That's a positioning note more than a story to post.\n\nOn marketing, the year-end lists are out and two are worth your time. Marketing Dive's best campaigns of twenty twenty-six — Burger King, Coach, Coke among them — make the case that the standout work was built for the long term, on genuinely listening to consumers, rather than chasing quick attention spikes. That's a useful counter-narrative in a year where everyone's been told performance marketing is the only thing that matters. And Adweek's ten biggest brand controversies of the year — Neutrogena, Novig, Target and others — is the shadow version: a catalogue of how brands damaged trust through missteps and recalls. Read them as a pair. The best-of list shows what durable brand-building looks like; the controversy list shows how fast equity evaporates when a brand stops listening.\n\nThe one with a content angle for you is Adweek's roundtable with seven creative and marketing leaders on building communities and lifelong loyalty. The substance underneath it is how data, AI, and audience segmentation are reshaping engagement and repeat-purchase strategy. There's a clear thought-leadership lane here: the gap between the AI-driven segmentation hype and the governance it actually requires — first-party data handling, consent, and who's accountable when the model gets a customer wrong. That's your AI-in-marketing-operations POV applied to a very mainstream conversation, and it lets you enter the loyalty discussion from the governance door nobody else is using.\n\nTwo things on the wider stage. First, the Carney government unveils a new foreign-policy blueprint today, and the framing is economy-first — centred on strengthening Canada's economic resilience. This connects to the trade-and-major-projects push we covered when Carney met the premiers and Inuit leaders. For your purposes, foreign policy framed as economic strategy is the backdrop for everything downstream — trade terms, major-project investment, and the capital that eventually finds its way into Western Canadian real estate and institutional budgets. Keep half an eye on it.\n\nSecond, the Nvidia saga. Sixteen days after President Trump brokered Jensen Huang's reinstatement, Axios reports a steady drumbeat of new revelations has only deepened the crisis around the company — the one chipmaker the entire AI industry runs on. Washington and Wall Street treated the reinstatement as the end of the threat; the evidence suggests the scandal is still early. You don't need to track every twist, but the single most important company in the AI supply chain being under a cloud is a systemic risk worth knowing about, if only because it's the kind of thing a client will ask you about.\n\nClose to home, Kamloops city council is beginning to chart a new course after what's been described as a tumultuous term. This is the governance reset that follows the recent friction we've tracked — the fight over restoring public access to the staff directory, and the pushback on the airport downgrade proposal. For anyone with property or business interests in the region, the tone a council sets at the start of a new direction tells you a lot about how it'll handle development, infrastructure, and transparency over the next stretch. Worth keeping on your radar as the local backdrop to everything else.\n\nTwo items from STAT News on the health side, both passing the source bar. First, Oura — the smart-ring maker — has joined ARPA-H's heart-failure moonshot, a federal project building AI tools to monitor and treat heart-failure patients. The interesting part for you sits at the intersection of two things you track: consumer wearables feeding real signals into clinical cardiometabolic care, and AI being deployed inside a regulated health setting. It's an early example of the wearable-to-clinical pipeline that will reshape preventive cardiology. Second, a STAT opinion piece from three serious authors — Paulovich, Woodcock, and Drescher — argues cancer patients can't afford treatments that don't work, and that predictive diagnostic tests could spare people months on therapies destined to fail by matching the test to the treatment up front. The practical takeaway for family health is to know that predictive, test-first oncology is where the field is pushing — ask the test question before the treatment question.\n\nFinally, two BC items to keep the family lens on. The lawsuit over the Tumbler Ridge mass killing in northern BC has a new filing, which says the shooter displayed numerous warning signs the FBI classifies as \"threat enhancers.\" It's a sobering public-safety thread, and the kind of story that tends to feed into how the province thinks about threat assessment going forward. And a hiring controversy worth noting: BC's newly appointed director of writing and content strategy — a communications role inside government — previously compared the provincial health officer's pandemic actions to the Nazi physician Josef Mengele. Set aside the politics; as a communications professional, note the governance failure in the vetting. When a public institution puts someone with that record into a content-strategy seat, it's a reputational and public-trust problem, and it's a reminder of how much the content function now matters to institutional credibility.\n\nThat's your Wednesday, Midya. If you do one thing today, read the HESA piece on data governance — it's the cleanest bridge I've seen in a while from your public-institution work straight into your AI thesis, and it's genuinely publishable commentary. Keep half an eye on the Bank of Canada decision for the spring real-estate read, and watch whether the intake-cap story keeps rotating demand toward Asia, because that reframes every recruitment conversation you're about to have. I'll keep tracking the Kamloops council reset and the international-education numbers as they land. Talk tomorrow.",
+  "topStories": [
+    {
+      "id": "story-ai-0",
+      "category": "AI & Tech",
+      "headline": "Trump administration recruiting AI engineers to defend federal systems",
+      "summary": "The US Office of Personnel Management is hiring cybersecurity engineers to build AI-enabled defences for critical federal infrastructure, as AI-fuelled attacks on government systems escalate. A preview of how public institutions will staff and govern AI under threat.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/09/us-tech-force-ai-cybersecurity-engineers",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://images.axios.com/SwR30RP3avxZNPjf5Ll47NGVy50=/320x320/smart/2025/05/12/180246-1747072966257.jpg"
+    },
+    {
+      "id": "story-ai-1",
+      "category": "AI & Tech",
+      "headline": "Inside San Francisco's twin feelings of AI awe and dread",
+      "summary": "The epicentre of the AI boom is experiencing wonderment and dread in the same people — agent swarms and generational wealth alongside fear of what AI takes away — a preview of the workforce upheaval coming elsewhere.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/09/san-francisco-ai-boom-awe-dread",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://images.axios.com/c97x2w5eSOEXt9sq6rLXsgKPKPs=/0x0:1080x1080/320x320/2026/12/07/1796672360374.jpeg"
+    },
+    {
+      "id": "story-marketing-0",
+      "category": "Marketing",
+      "headline": "The best campaigns of 2026 show brands building for the long term",
+      "summary": "Marketing Dive's year-end picks — Burger King, Coach, Coke — reward work built on listening and durable brand equity rather than quick attention hits, a useful counter-narrative to performance-only thinking.",
+      "source": "Marketing Dive",
+      "url": "https://www.marketingdive.com/news/the-best-campaigns-of-2026-show-how-brands-are-listening-to-consumers/876346/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "megaphone"
+    }
+  ],
+  "digestStories": [
+    {
+      "id": "story-ai-0",
+      "category": "AI & Tech",
+      "headline": "Trump administration recruiting AI engineers to defend federal systems",
+      "summary": "The US Office of Personnel Management is hiring cybersecurity engineers to build AI-enabled defences for critical federal infrastructure, as AI-fuelled attacks on government systems escalate. A preview of how public institutions will staff and govern AI under threat.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/09/us-tech-force-ai-cybersecurity-engineers",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://images.axios.com/SwR30RP3avxZNPjf5Ll47NGVy50=/320x320/smart/2025/05/12/180246-1747072966257.jpg"
+    },
+    {
+      "id": "story-ai-1",
+      "category": "AI & Tech",
+      "headline": "Inside San Francisco's twin feelings of AI awe and dread",
+      "summary": "The epicentre of the AI boom is experiencing wonderment and dread in the same people — agent swarms and generational wealth alongside fear of what AI takes away — a preview of the workforce upheaval coming elsewhere.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/09/san-francisco-ai-boom-awe-dread",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://images.axios.com/c97x2w5eSOEXt9sq6rLXsgKPKPs=/0x0:1080x1080/320x320/2026/12/07/1796672360374.jpeg"
+    },
+    {
+      "id": "story-marketing-0",
+      "category": "Marketing",
+      "headline": "The best campaigns of 2026 show brands building for the long term",
+      "summary": "Marketing Dive's year-end picks — Burger King, Coach, Coke — reward work built on listening and durable brand equity rather than quick attention hits, a useful counter-narrative to performance-only thinking.",
+      "source": "Marketing Dive",
+      "url": "https://www.marketingdive.com/news/the-best-campaigns-of-2026-show-how-brands-are-listening-to-consumers/876346/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "megaphone"
+    },
+    {
+      "id": "story-marketing-1",
+      "category": "Marketing",
+      "headline": "The 10 biggest brand controversies of 2026",
+      "summary": "Adweek's rundown of the year's marketing missteps and product recalls — Neutrogena, Novig, Target — a quick catalogue of how brands damaged trust and what crisis exposure looks like now.",
+      "source": "Adweek",
+      "url": "https://www.adweek.com/brand-marketing/the-10-biggest-brand-controversies-of-2026-neutrogena-novig-target-more/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "megaphone",
+      "imageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/12/2026-brand-controversies.png?w=600&h=315&crop=1"
+    },
+    {
+      "id": "story-marketing-2",
+      "category": "Marketing",
+      "headline": "Seven creative and marketing leaders on building communities and loyalty",
+      "summary": "Leaders detail how data, AI, and audience segmentation are reshaping customer engagement and repeat-purchase strategies — moving from first purchase to lifelong loyalty.",
+      "source": "Adweek",
+      "url": "https://www.adweek.com/brand-marketing/from-first-purchase-to-lifelong-brand-loyalty-7-creative-and-marketing-leaders-on-building-communities/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "megaphone",
+      "imageUrl": "https://static-www.adweek.com/wp-content/uploads/2025/10/adspeak-article-image-1.webp?w=600&h=315&crop=1",
+      "contentAngle": "AI in marketing operations: the gap between AI-driven segmentation hype and the governance needed to use first-party data responsibly — a checklist post for marketing leaders."
+    },
+    {
+      "id": "story-intl_students_canada-0",
+      "category": "Higher Ed",
+      "headline": "International students eye Asia as Canada cuts intake",
+      "summary": "With Canada tightening its 2027 study-permit target toward 403,000, recruitment demand is visibly rotating toward Asian destinations — a signal that competitor markets are capturing students Canadian institutions can no longer admit.",
+      "source": "Asian Pacific Post",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRFVMQjRoektFZzFEYUFVMGYxcmNwaWtjeVQ4cVJzTXRmcmNqbm5sUmNDYmtVVTcydGNtS1lpUHp3VU1tU1dRUkdRVUcxZER5NGlYWlRFZHJkdVZoTTF6MlZsNXhPV0g3QUxQS1BJSVFLdzdOOVQycjAzc1FtTmxDdGQ0NlVEbzJKdXF2Q2E4ODJxT3VTZkpOc1dHQm1Rakk?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university"
+    },
+    {
+      "id": "story-intl_students_canada-1",
+      "category": "Higher Ed",
+      "headline": "Canada to allow some foreign workers to study without a study permit",
+      "summary": "A policy change lets certain foreign workers enrol without a separate study permit before a stated deadline — a narrow pathway shift worth tracking for its effect on part-time and continuing-education recruitment.",
+      "source": "Legit.ng",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSmpGM2lYQ3hRLTJreF9WV1BrbUVNMUN5WFV6VzJEd2F5SzMzU250UDB5ei1NR3IxeEYtYmJRbnBSNVdWejNXcm5VRGZUVThwcHFmZjhpMDVzMHo2b3huUy1QbmNLbERsQjc1U3ZNcDVmZVk2eWtUbkdWNHl1SV9RZnd1bXRLdERSNTZWQ2hJaUlIZFhuQkc0aHc0bDB1UzFo?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university"
+    },
+    {
+      "id": "story-intl_students_canada-2",
+      "category": "Higher Ed",
+      "headline": "HESA: why your enrolment data isn't changing decisions",
+      "summary": "Higher Education Strategy Associates argues institutions keep building dashboards that never alter a decision because data is dropped on people rather than co-produced — and lays out how to convene recruitment, finance, and institutional research before commissioning a program-viability report, not after.",
+      "source": "Higher Education Strategy Associates",
+      "url": "https://higheredstrategy.com/jane-jacobs-ing-your-way-to-better-decisions/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university",
+      "imageUrl": "https://higheredstrategy.com/wp-content/uploads/2024/01/OTTSYD-Blog-Post_General-Image-1024x538.png",
+      "contentAngle": "Public-institution AI governance: the governance discipline that makes enrolment data (and AI outputs) actually drive decisions — convening the people who shaped the assumptions before the report lands."
+    },
+    {
+      "id": "story-canadian_real_estate-0",
+      "category": "Real Estate",
+      "headline": "Why most brokerage plans stall after the meeting",
+      "summary": "Annual brokerage plans routinely fail on follow-through; leaders fix it with fewer priorities and weekly check-ins that assign clear ownership — a practical operations lens for brokerage leadership.",
+      "source": "HousingWire",
+      "url": "https://www.housingwire.com/articles/brokerage-plans-clear-ownership/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "house",
+      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/Featured-image-brokerage-plans-clear-ownership.png"
+    },
+    {
+      "id": "story-canadian_real_estate-1",
+      "category": "Real Estate",
+      "headline": "Mortgage rate locks dropped 15% in November",
+      "summary": "Optimal Blue reports total lock volume down 33% over three months as the 30-year conforming rate ended November at 7.16% — a clear signal of cooling origination demand heading into year-end.",
+      "source": "HousingWire",
+      "url": "https://www.housingwire.com/articles/optimal-blue-mortgage-lock-november/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "house",
+      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/Close_up_editorial_phot-e1796765611894.png"
+    },
+    {
+      "id": "story-kamloops_sun_peaks-0",
+      "category": "Local News",
+      "headline": "Kamloops council to chart new course after tumultuous term",
+      "summary": "Kamloops city council begins setting direction following a turbulent term — the governance reset that follows recent clashes over the staff directory and the airport downgrade proposal.",
+      "source": "Castanet Kamloops",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQ2EyN2EzZExkS0tpMmQ1ZDZlWlRqNzJ0dXkwQXVKUUtYbmRVTlNDUFh0MkRCZ3N3RDRPdHVIWjR5VzFja0F1aFVrbVpfTWpuekw4b1dnSmFRUWVSdmdfaXhJbjRNWTVhczhIbk8wNktGQ3hFNmNxVnhYZGhSd1o5UkFTU0JWTEpWU2NKVGtTTU1vdDN0ZWNkX1hvajJURERUbjRJblZSeDJ0X05wR3VBR3lqQloxeHIyZ3lkejFJUjNwQTQtSW00SHlB?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "mountains"
+    },
+    {
+      "id": "story-global_business_tech-0",
+      "category": "Global",
+      "headline": "Carney government to release economy-first foreign policy",
+      "summary": "Ottawa unveils a foreign-policy blueprint centred on economic resilience — the framing that will shape trade, investment, and the major-projects agenda relevant to Western Canadian real estate and institutions.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://cfjctoday.com/2026/12/09/carney-government-set-to-release-new-foreign-policy-focused-on-economy/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "globe",
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F43fe2691-aaa7-4848-9ce0-9c0c96bd708e%2F0239ba4c05fb5d3a6f3fa30aa0e15841bd8a7706387e2684280a33f8e2f32ba5.jpg"
+    },
+    {
+      "id": "story-global_business_tech-1",
+      "category": "Global",
+      "headline": "Nvidia's premature victory lap: new revelations deepen the crisis",
+      "summary": "Sixteen days after Trump brokered Jensen Huang's reinstatement, a steady drumbeat of disclosures suggests the scandal around America's most vital AI chipmaker is still unfolding, not resolved.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/09/nvidia-huang-crisis-stock",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "globe",
+      "imageUrl": "https://images.axios.com/ibRmxnJyz5XLgzTFLfsRFRDftTk=/128x128/smart/2026/12/08/1796764416583.jpg"
+    },
+    {
+      "id": "story-longevity-0",
+      "category": "Longevity",
+      "headline": "Oura joins ARPA-H's heart-failure AI moonshot",
+      "summary": "STAT News: smart-ring maker Oura joins a federal ARPA-H project developing AI tools to monitor and treat heart-failure patients — early evidence of consumer wearables feeding into clinical cardiometabolic care.",
+      "source": "STAT News",
+      "url": "https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/?utm_campaign=rss",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "leaf",
+      "imageUrl": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_1173756576-645x645.jpeg"
+    },
+    {
+      "id": "story-longevity-1",
+      "category": "Longevity",
+      "headline": "Cancer patients can't afford treatments that don't work",
+      "summary": "STAT News opinion from Paulovich, Woodcock, and Drescher: predictive diagnostic tests could spare patients months on therapies destined to fail, making upfront test-to-treatment matching a priority for oncology.",
+      "source": "STAT News",
+      "url": "https://www.statnews.com/2026/12/09/predictive-diagnostic-tests-cancer-treatment-which-will-work/?utm_campaign=rss",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "leaf",
+      "imageUrl": "https://www.statnews.com/wp-content/uploads/2016/02/BloodDonation_GettyImages-147944073-645x645.jpg"
+    },
+    {
+      "id": "story-misc-0",
+      "category": "Misc",
+      "headline": "Tumbler Ridge shooter displayed FBI 'threat enhancers,' filing says",
+      "summary": "The latest filing in the lawsuit over the Tumbler Ridge, BC mass killing says the shooter displayed numerous warning signs the FBI classifies as 'threat enhancers' — a sobering BC public-safety thread to keep watching.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://cfjctoday.com/2026/12/09/b-c-mass-shooter-displayed-threat-enhancers-used-by-fbi-court-filing/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "bars",
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F4981cd8f-10fa-4119-808b-097484c478bc%2F075a558fe6155b07906e5be4c6019d9c27a85cc7b51f09a6377281f1b47e874b.jpg"
+    },
+    {
+      "id": "story-misc-1",
+      "category": "Misc",
+      "headline": "BC appointee once likened top doctor's actions to Nazi Josef Mengele",
+      "summary": "British Columbia's newly appointed director of writing and content strategy previously compared the provincial health officer's pandemic actions to Nazi physician Josef Mengele — a public-sector hiring controversy with communications and governance implications.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://cfjctoday.com/2026/12/09/b-c-appointee-likened-top-doctors-evil-actions-to-nazi-josef-mengele/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "bars",
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F478e2be3-d507-43b4-8932-4686cd8037eb%2F4625ccfabaf9b24a0c4d29d1ad2546681ec76fdac17454ea9df0aa5cf7de6cd7.jpg"
+    }
+  ],
+  "audioChapters": [
+    {
+      "id": "c1",
+      "title": "Higher Education",
+      "category": "Higher Ed",
+      "duration": "4:16",
+      "startSeconds": 18
+    },
+    {
+      "id": "c2",
+      "title": "Real Estate & AirBnB",
+      "category": "Real Estate",
+      "duration": "1:54",
+      "startSeconds": 274
+    },
+    {
+      "id": "c3",
+      "title": "AI & Tech",
+      "category": "AI & Tech",
+      "duration": "1:32",
+      "startSeconds": 388
+    },
+    {
+      "id": "c4",
+      "title": "Marketing & Business",
+      "category": "Marketing",
+      "duration": "1:31",
+      "startSeconds": 480
+    },
+    {
+      "id": "c5",
+      "title": "Global News",
+      "category": "Global",
+      "duration": "1:14",
+      "startSeconds": 571
+    },
+    {
+      "id": "c6",
+      "title": "Local News",
+      "category": "Local News",
+      "duration": "0:38",
+      "startSeconds": 645
+    },
+    {
+      "id": "c7",
+      "title": "Longevity",
+      "category": "Longevity",
+      "duration": "1:03",
+      "startSeconds": 683
+    },
+    {
+      "id": "c8",
+      "title": "Misc",
+      "category": "Misc",
+      "duration": "1:00",
+      "startSeconds": 746
+    }
+  ],
+  "upNext": {
+    "id": "story-ai-1",
+    "category": "AI & Tech",
+    "headline": "Inside San Francisco's twin feelings of AI awe and dread",
+    "summary": "The epicentre of the AI boom is experiencing wonderment and dread in the same people — agent swarms and generational wealth alongside fear of what AI takes away — a preview of the workforce upheaval coming elsewhere.",
+    "source": "Axios",
+    "url": "https://www.axios.com/2026/12/09/san-francisco-ai-boom-awe-dread",
+    "readingTime": "2 min read",
+    "audioSegmentLength": "—",
+    "thumbnailKind": "chip",
+    "imageUrl": "https://images.axios.com/c97x2w5eSOEXt9sq6rLXsgKPKPs=/0x0:1080x1080/320x320/2026/12/07/1796672360374.jpeg"
+  },
+  "mainStory": {
+    "id": "story-ai-0",
+    "category": "AI & Tech",
+    "headline": "Trump administration recruiting AI engineers to defend federal systems",
+    "summary": "The US Office of Personnel Management is hiring cybersecurity engineers to build AI-enabled defences for critical federal infrastructure, as AI-fuelled attacks on government systems escalate. A preview of how public institutions will staff and govern AI under threat.",
+    "source": "Axios",
+    "url": "https://www.axios.com/2026/12/09/us-tech-force-ai-cybersecurity-engineers",
+    "readingTime": "2 min read",
+    "audioSegmentLength": "—",
+    "thumbnailKind": "chip",
+    "imageUrl": "https://images.axios.com/SwR30RP3avxZNPjf5Ll47NGVy50=/320x320/smart/2025/05/12/180246-1747072966257.jpg"
+  },
+  "heroImageUrl": "https://images.axios.com/SwR30RP3avxZNPjf5Ll47NGVy50=/320x320/smart/2025/05/12/180246-1747072966257.jpg"
+}
