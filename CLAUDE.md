@@ -43,6 +43,16 @@ Two intelligence features (July 2026):
 - **Cross-day memory** — the summarizer receives the last 3 days' chosen stories (`recent_digest_stories` in `db.py`) and is instructed to frame follow-ups as updates and drop no-news re-covers.
 - **Content angles** — every story carries a required `content_angle` field (null for most; a one-line thought-leadership hook on ≤2 stories/day). Exported as `contentAngle` in `today.json` so Sloane's content pipeline can read it from the public URL.
 
+## Enrolment Data Watch (December 2026)
+
+On a morning when new enrolment data has landed, the briefing carries it and is allowed to run longer (script up to ~4,000 words). On every other morning nothing changes. Code: `src/daily_news/data_watch.py`; rules for the writer: the ENROLMENT DATA WATCH block in `summarize.py`.
+
+- **Two signals.** (1) Five sector feeds (IRCC news, StatCan The Daily, ICEF Monitor, HESA, CBIE), keyword-gated, last 72 hours, with the article body fetched so the writer has real figures. The writer decides what counts as new data. (2) IRCC's monthly study-permit table: when a new month appears, year-to-date and single-month comparisons are computed **in code** and handed over as finished numbers with their caveats. The writer never does arithmetic on that table, and year to date always leads, because a single month of this data has pointed the wrong way before.
+- **No new section or topic key.** Data Watch stories sit first in Higher Education with a headline starting "Enrolment Data Watch: ", at most two a day. A new topic key would need an app rebuild (`app/src/types/news.ts` must match). The app shows two lines of a summary, so the prompt puts the headline figure in the headline and the first sentence; the full numbers are in the audio and the web digest.
+- **State** is two tables in the articles DB (`data_watch_seen`, `data_watch_state`), written only after the briefing is recorded, so a failed run offers the data again next morning. If the `state` branch push fails, the same item can repeat the next day.
+- **It is optional by design.** Every step is wrapped; a dead feed, a changed file layout or a database error costs the data passage, never the briefing. The IRCC step refuses a month that looks wrong (future-dated, partly posted, no prior year).
+- A separate local job (`~/AI-Agents/local-routines/enrolment-data-watch.sh`, weekdays 7:40 AM PT) still emails the alert with a post hook and reel opener. The two are independent and share no state.
+
 ## Where decisions live
 
 | Decision | File |

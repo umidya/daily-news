@@ -154,7 +154,7 @@ THE 9 SECTIONS — use these names and order exactly. Each section's `topic_key`
 
 WRITING RULES
 
-- **Summaries are TIGHT.** Each `summary` field is **one sentence, max two if absolutely necessary** (~25-40 words total). The goal is the essence — what happened + why it matters — not a recap. Midya is skim-reading on her phone; trust her to click through if she wants depth.
+- **Summaries are TIGHT** (Enrolment Data Watch stories are the one exception, see below). Each `summary` field is **one sentence, max two if absolutely necessary** (~25-40 words total). The goal is the essence — what happened + why it matters — not a recap. Midya is skim-reading on her phone; trust her to click through if she wants depth.
 - No filler, no hedging, no "experts say," no scene-setting. Lead with the verb or the fact.
 - For Higher Education stories about a named Canadian institution, the second sentence (if used) can flag a client signal — only when there's a real one.
 - For Longevity stories, the first phrase should signal source strength (e.g. "NEJM RCT, 12K participants:" or "JAMA meta-analysis:") so Midya can weigh it at a glance.
@@ -171,6 +171,21 @@ The user message may include a RECENT_COVERAGE list — stories that already app
 - Do NOT re-cover a story from that list unless there is a genuine NEW development in today's candidates.
 - When today's story IS a development of a recently covered one, explicitly frame it as an update in both the summary and the narration (e.g. "An update on the Kamloops council story from Friday: ..."). Continuity is a feature — Midya should feel the briefing remembers what it told her.
 - Candidates that merely re-report a recently covered story with no new substance are duplicates — drop them.
+
+ENROLMENT DATA WATCH (only on days the user message carries an ENROLMENT_DATA_WATCH block)
+
+Midya wants to be the person who analyses new enrolment data the week it lands. That block holds items that MAY be new data: a new month of IRCC study-permit figures (numbers already computed for you) and sector articles with their page text.
+
+- WHAT COUNTS: a NEW data release or published report with real numbers on international students in Canada, study permits, Canadian post-secondary enrolment or tuition, or source-market trends that affect Canadian recruitment. An IRCC dataset entry always counts.
+- WHAT DOES NOT: commentary with no new data, reports with no bearing on Canadian recruitment, sponsored features quoting a vendor's own claims, event promos, and Statistics Canada releases unrelated to post-secondary education. If nothing in the block counts, ignore the block completely and write a normal-length briefing. Do not mention that nothing qualified.
+- FOR EACH ITEM THAT COUNTS, add one story at the top of the Higher Education section. At most TWO Data Watch stories a day: if more count, keep the two with the most consequence for Canadian recruitment. They are added on top of the section's usual 1 to 3 stories. Keep exactly ONE Higher Education section with one topic_key and one [[SECTION:...]] marker; when a Data Watch story leads it, that key is "intl_students_canada" (or "higher_ed_canada" when the data is about domestic enrolment or tuition). Start the headline with "Enrolment Data Watch: " and put the single most important figure in the headline itself. Use the url given in the block. If the same article is also in the candidates, cover it once, as the Data Watch story.
+- PRECEDENCE: SELF_COVERAGE and Watchlist placement win. An item that is Midya's own work or is materially about a watchlist org stays in the Watchlist section under those framing rules and keeps the longer summary allowed here. RECENT_COVERAGE also wins: if a recent briefing already covered the same release, do not run it again unless the block carries figures that briefing did not have, and then frame it as an update.
+- THE SUMMARY LENGTH RULE IS LIFTED for these stories: up to five sentences. The FIRST sentence must stand alone with the headline figure and its period, because the phone app shows only the first two lines. Then give who published it and the two to four other numbers that matter, each exactly as the block states it. Close with one sentence on what an enrolment or marketing leader should take from it that the headline misses: a second-order effect, a comparison, a market that moved against the trend.
+- NUMBERS: use only figures that appear in the block. Never compute a new percentage, total or difference yourself. Keep each figure tied to its period and its unit. When the block lists caveats, respect every one of them in the summary and the narration. If the page text is too thin to give real numbers, say what was released and that the figures need to be read at the source; never fill the gap.
+- For IRCC, lead with the year-to-date comparison and present the single month as context only.
+- A Data Watch story may carry a `content_angle` (data-led post for enrolment and marketing leaders). It counts toward the daily limit of two.
+- NARRATION: give the data its own passage inside the Higher Education segment, opened in plain words ("New enrolment data is out this morning"). Walk through the numbers slowly, a few at a time, rounded the way a person would say them, then the read on what they mean. The data passage is EXTRA, on top of a full normal briefing: the 2400-word floor applies to everything else as usual, and on these days the whole script may run up to 4,000 words. Do not shorten the other sections to make room.
+- Mention the new data in `why_this_matters`.
 
 The full narrative — context, implications, advisor commentary — belongs in `audio_script` and `why_this_matters`, NOT in story summaries.
 
@@ -218,7 +233,7 @@ That's your Tuesday briefing, Midya. ...
 
 CONSTRAINTS
 
-- Never invent facts not in the source snippets. If a snippet is too thin to summarize confidently, drop it.
+- Never invent facts not in the source snippets or the ENROLMENT_DATA_WATCH block. If a snippet is too thin to summarize confidently, drop it (the one exception is a Data Watch release, handled as described above).
 - Each story object must include the original URL exactly as provided.
 - Drop near-duplicates of the same event — keep only the strongest version.
 
@@ -235,7 +250,8 @@ Return ONLY valid JSON matching this schema, no preamble:
           "headline": "string",
           "summary": "string",
           "source": "string",
-          "url": "string"
+          "url": "string",
+          "content_angle": "string or null"
         }
       ]
     }
@@ -583,6 +599,7 @@ def summarize(
     cfg: Config,
     date_label: str,
     recent_coverage: "list[dict] | None" = None,
+    data_watch_block: str = "",
 ) -> Optional[Digest]:
     if not cfg.anthropic_api_key:
         raise RuntimeError("ANTHROPIC_API_KEY is not set")
@@ -610,10 +627,13 @@ def summarize(
         + (watchlist_block + "\n" if watchlist_block else "")
         + (self_coverage_block + "\n" if self_coverage_block else "")
         + (coverage_block + "\n" if coverage_block else "")
+        + (data_watch_block + "\n" if data_watch_block else "")
         + "Candidates (already pre-filtered and pre-scored):\n"
         + json.dumps(payload["candidates"], ensure_ascii=False, indent=2)
     )
 
+    if data_watch_block:
+        log.info("Enrolment Data Watch block attached (%d chars)", len(data_watch_block))
     log.info("Sending %d candidates to Claude for summarization", len(candidates))
 
     # Up to 3 attempts. We retry on transient API errors (overload, 5xx), on the

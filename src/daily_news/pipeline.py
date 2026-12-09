@@ -26,6 +26,7 @@ from .fetch import (
     fetch_feeds,
     fetch_searches,
 )
+from . import data_watch
 from .app_export import write_app_briefing, write_mentions
 from .render import write_digest_assets, write_index, write_podcast_feed
 from .score import detect_self_match, score_and_filter
@@ -220,7 +221,25 @@ def run(cfg: Config | None = None, mode: str | None = None) -> dict:
 
     # 4. Summarize via Claude — recent_coverage gives the model memory of the
     # last 3 briefings so it frames follow-ups as updates and skips re-covers.
-    digest = summarize(candidates, cfg, human_label, recent_coverage=recent_coverage)
+    # 3c. Enrolment Data Watch: new enrolment data out today, if any. Empty on
+    # an ordinary day, and never allowed to cost the briefing itself.
+    watch, watch_block = None, ""
+    try:
+        with connect(db_path) as conn:
+            watch = data_watch.collect(conn, date_label)
+        # Her own coverage belongs to the Watchlist rules, not this leg.
+        own = {a.url_hash for a in candidates if a.self_match}
+        watch.items = [i for i in watch.items if i.uid not in own]
+        watch_block = data_watch.build_block(watch)
+    except Exception as e:  # noqa: BLE001
+        log.warning("Enrolment Data Watch skipped this run: %s", e)
+        watch, watch_block = None, ""
+
+    digest = summarize(
+        candidates, cfg, human_label,
+        recent_coverage=recent_coverage,
+        data_watch_block=watch_block,
+    )
     if digest is None:
         log.warning("No digest produced (no candidates)")
         return {"date": date_label, "stories": 0}
@@ -261,6 +280,14 @@ def run(cfg: Config | None = None, mode: str | None = None) -> dict:
             story_count=sum(len(s.get("stories", [])) for s in digest.sections),
         )
         digest_rows = list_recent_digests(conn, limit=60)
+
+    # Recorded last and on its own connection: a failure here may repeat a data
+    # item tomorrow, but it must never stop today's briefing from publishing.
+    try:
+        with connect(db_path) as conn:
+            data_watch.commit(conn, watch, date_label)
+    except Exception as e:  # noqa: BLE001
+        log.warning("Enrolment Data Watch state not saved: %s", e)
 
     # Build episode list for feed + index
     episodes = []
