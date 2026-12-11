@@ -12,19 +12,19 @@
       <link>https://umidya.github.io/daily-news</link>
     </image>
     <language>en-CA</language>
-    <lastBuildDate>Thu, 10 Dec 2026 11:36:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:36:30 +0000</lastBuildDate>
     <itunes:author>Daily News</itunes:author>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <item>
-      <title>Daily News for Thursday, December 10, 2026</title>
-      <link>https://umidya.github.io/daily-news/digests/2026-12-10.html</link>
-      <description>Today's centre of gravity is enrolment economics: Statistics Canada's new college finance release quantifies exactly what the study-permit caps did to the sector's balance sheets — a 22,323-student international drop and a $400-million tuition hole that provinces, not recruitment...</description>
-      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-10.mp3</guid>
-      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-10.mp3" length="10836480" type="audio/mpeg"/>
-      <pubDate>Thu, 10 Dec 2026 14:00:00 +0000</pubDate>
+      <title>Daily News for Friday, December 11, 2026</title>
+      <link>https://umidya.github.io/daily-news/digests/2026-12-11.html</link>
+      <description>Today's briefing clusters around two threads that sit squarely in your sell-into lanes. First, the international-education file is moving fast: Ottawa's new foreign-policy framework is prompting the sector to argue it should be an explicit instrument of economic strategy, while a...</description>
+      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-11.mp3</guid>
+      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-11.mp3" length="13173504" type="audio/mpeg"/>
+      <pubDate>Fri, 11 Dec 2026 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
