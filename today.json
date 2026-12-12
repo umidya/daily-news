@@ -1,269 +1,325 @@
 {
   "schemaVersion": 2,
-  "date": "Friday, December 11, 2026",
-  "dateIso": "2026-12-11",
+  "date": "Saturday, December 12, 2026",
+  "dateIso": "2026-12-12",
   "greeting": "Good morning, Midya",
-  "totalDuration": "13:43",
+  "totalDuration": "13:32",
   "currentTime": "0:00",
   "remaining": "13 min total",
   "hookCopy": "Good morning, Midya.",
-  "digestIntro": "Today's briefing clusters around two threads that sit squarely in your sell-into lanes. First, the international-education file is moving fast: Ottawa's new foreign-policy framework is prompting the sector to argue it should be an explicit instrument of economic strategy, while an IRCC portal outage tied to the recent cyberattack is scrambling deadlines for applicants — both have direct implications for how Canadian institutions message recruitment and manage data risk. Second, the AI-in-practice conversation keeps circling your sharpest POV: an MIT review of AI quietly spreading through IVF clinics is the cleanest 'adopting AI before we know it works' case study you'll see this week, and it maps almost one-to-one onto the governance checklist you'd bring to an enrollment office or a brokerage.",
-  "digestReadingTime": "6 min read",
-  "whyItMatters": "Today's briefing clusters around two threads that sit squarely in your sell-into lanes. First, the international-education file is moving fast: Ottawa's new foreign-policy framework is prompting the sector to argue it should be an explicit instrument of economic strategy, while an IRCC portal outage tied to the recent cyberattack is scrambling deadlines for applicants — both have direct implications for how Canadian institutions message recruitment and manage data risk. Second, the AI-in-practice conversation keeps circling your sharpest POV: an MIT review of AI quietly spreading through IVF clinics is the cleanest 'adopting AI before we know it works' case study you'll see this week, and it maps almost one-to-one onto the governance checklist you'd bring to an enrollment office or a brokerage. On the watchlist, a labour-relations ruling at Columbia College and a leadership story out of the University of Windsor both merit a glance. New Zealand's +9% international enrolment is the quiet comparator that should frame any 'Canada is losing share' conversation. Keep an eye on the GLP-1 cardiovascular data too — it's the clearest signal yet that these drugs are becoming cardiometabolic infrastructure, not just weight-loss tools.",
-  "audioUrl": "https://umidya.github.io/daily-news/audio/2026-12-11.mp3",
-  "audioDurationSeconds": 823,
-  "audioScript": "Good morning, Midya. It's Friday, December eleventh, twenty twenty-six. The international-education file is moving fast this morning, there's a sharp AI governance story worth your attention, and a couple of watchlist names made news — so let's get into it.\n\nWe'll start with the organizations you track closely, because two of them surfaced overnight.\n\nFirst, Columbia College. A labour board has rejected a union certification bid at the college, and the reasoning is the interesting part — the board found that staff effectively control the institution's boardroom, which was fatal to the organizing drive. Now, that's a dry labour-relations headline on its face, but read it as a governance story. When a tribunal rules on who actually controls an institution's decision-making, it's making a statement about structure, accountability, and the lines between management and governance. For a college that competes for international and pathway students in the Lower Mainland, how its governance is characterized in a public ruling can ripple into reputation and into how partners and regulators perceive it. It's worth watching whether this gets appealed, because the characterization of staff control is the kind of finding that doesn't stay confined to the union question.\n\nSecond, the University of Windsor. A provost there handled an unexpected leadership moment in a way that's now drawing national interest and being circulated as a leadership lesson. I'll flag this one because positive earned-media moments for mid-sized Canadian universities are genuinely rare right now — the sector's coverage is dominated by budget cuts, enrolment caps, and labour disputes. A story where a senior academic leader comes off well, and it travels nationally, is a brand asset. If you're thinking about how institutions build reputational equity in a defensive news cycle, this is a small but clean example of leadership as content — the kind of moment a smart comms team amplifies rather than lets pass.\n\nNow to higher education, and specifically the international-student picture, which is where the real movement is this morning.\n\nThe lead story is a follow-on from the Carney foreign-policy framework we talked about earlier this week. International education organizations have now responded, and their message is pointed: they've welcomed the new foreign-policy direction, but they're warning that the sector's role in delivering it is not yet explicit. In plain terms, the sector is arguing that international education isn't just an immigration line item or a revenue stream — it's economic diplomacy, soft power, a pipeline of talent and relationships that advances exactly the kind of economic-independence agenda Ottawa says it wants. And they want that written down, named, and funded accordingly.\n\nHere's why this matters for your work. For the last two years, Canadian institutions have been messaging recruitment defensively — reacting to caps, reassuring students that they're still welcome, managing the damage. This is the first real opening to reframe the narrative on the front foot: international education as an instrument of national strategy rather than a problem to be managed. If you're advising an enrollment or brand team, this is the moment to help them align their recruitment story with the economic-strategy language the federal government is now using. That's the content angle here — reposition the pitch from \"come study in Canada\" to \"Canada is investing in global talent as economic policy.\" The institutions that pick up that framing early will sound aligned with Ottawa; the ones still messaging defensively will sound a year behind.\n\nThe second international story is more operational, and more urgent. IRCC's online portal has been disrupted following the cyberattack on federal systems we've been tracking, and the practical fallout is landing now: applicants and advisors are scrambling over study-permit and work-permit deadlines because the portal they rely on to file and track applications hasn't been fully dependable. For anyone with applications in flight, that's real anxiety. But step back and look at it through your public-institution governance lens, because this is a case study writing itself. A federal system that houses enormous volumes of sensitive personal data goes down, and suddenly continuity, deadline integrity, and data protection are all in question at once. This is exactly the conversation you have with clients about data residency, FIPPA, and what happens when the systems you depend on fail. When a public institution — or a vendor serving one — tells you their platform is secure and always available, this is the week to ask what the contingency actually is. The IRCC outage is a live, Canadian, timely example you can point to. I'd keep this one in your back pocket for the governance content lane.\n\nAnd the third higher-ed item is a comparator you should file away. New Zealand just reported international enrolment up nine percent year-to-date through August twenty twenty-six — that's across universities, private training establishments, schools, and polytechnics, all four segments, compared with the same January-to-August window last year. When the full-year data lands, New Zealand will almost certainly be hosting more international students than it did in twenty twenty-five. Hold that next to Canada's capped-and-shrinking intake. The useful insight isn't that New Zealand is winning — it's that in the same global market, with the same demand-side pressures, a comparable English-speaking destination posted a nine-percent gain while Canada contracted by policy choice. Whenever someone tells you the international-student decline is just global conditions, this is your counter-example. The students didn't disappear; some of them went to Auckland and Wellington instead. That's a market-share story, not a demand story, and it changes how you'd advise an institution to think about where its lost applicants actually went.\n\nLet's turn to AI, and there's one story this morning that I think is genuinely the pick of the day for your thought-leadership pipeline.\n\nMIT Technology Review published a close look at how AI is quietly spreading through IVF and fertility clinics — tools to screen sperm, analyze eggs, and rank embryos are being adopted across the field. And the headline finding is the one you'll care about: we don't actually know whether these tools are helping. The evidence that they improve outcomes is thin, and yet deployment is racing ahead because the tools are available, they look sophisticated, and there's enormous emotional and commercial pressure to try anything that might improve success rates.\n\nNow, this is a medical story, and fertility isn't your lane. But the pattern underneath it is exactly your lane. This is adoption outrunning validation. It's institutions and operators buying AI on the strength of a demo and a vendor's confidence, without an evidence base, without a governance framework, and without a plan to measure whether it's actually working. Swap IVF clinics for university enrollment offices buying AI chatbots, or real estate brokerages rolling out AI lead-scoring and listing tools, and the story is identical. The checklist is the same: What's the evidence this works? Who validated it? What data is it trained on and where does that data live? What happens when it's wrong? This is the cleanest example I've seen in weeks of why your \"adopt AI before we know it works\" audit framework is needed — and because it's about something as human and high-stakes as fertility, it's a story that makes the abstract risk feel concrete. That's the content angle: take the IVF pattern and translate it into a governance checklist for enrollment leaders and brokerage owners. It practically writes itself.\n\nAlso from MIT Technology Review, a lighter forward-radar piece — their list of four technologies that are maturing but not quite breakthrough-ready heading into twenty twenty-seven, including organ preservation. I mention it mostly as a planning read. It's the kind of piece that helps you calibrate which tech is genuinely close versus still hype, so you're not advising clients to bet on something that's three years from real. Worth a skim over coffee, not a deep dive.\n\nOn the marketing and business side, two items.\n\nFirst, OpenAI has named a chief marketing officer — Georgie Jeffreys, who comes from a marketing leadership role at Uber. I flag this because the signal matters more than the person. OpenAI hiring a serious consumer-brand marketer tells you the frontier AI companies have moved past the phase where the technology sold itself. They're now in a competition for mainstream users, for brand trust, for the default-choice position in people's lives — and that's a marketing fight, not just an engineering one. For you, that's confirmation that AI and marketing are converging at the top of the industry, not just at the tool level. The companies building the models are now hiring the people who build brands. That's the market you're positioning into, and it's maturing in your direction.\n\nSecond, a Canadian brand story with a bit of fun in it: Dunkin' is returning to Canada next year. The coverage is honest about the challenge — winning back Canadian customers won't be easy against an entrenched incumbent like Tim Hortons, which owns the morning ritual here in a way that's almost cultural. It's a textbook market-reentry positioning problem: you're not launching, you're relaunching into a market that moved on without you, against a competitor with deep emotional loyalty. If you ever need a teaching example of brand positioning versus brand nostalgia, this'll be a live one to watch through twenty twenty-seven.\n\nA couple of things on the broader radar. Stellantis has agreed to reverse the sale of an idled assembly plant in Ontario — a meaningful development for Canadian manufacturing and for the auto sector's footprint here, especially given how much economic-independence rhetoric is in the air right now. And Indian Prime Minister Modi is in Toronto, which signals a thaw and renewed engagement in India–Canada relations. That second one has a quiet connection to your higher-ed work — India is Canada's single largest source market for international students, and the state of the bilateral relationship shapes the recruitment climate directly. A warming of ties, after the recent frost, is a tailwind for institutions trying to rebuild their India pipeline. Worth noting the two threads — foreign policy and enrolment — keep braiding together this week.\n\nOn the health front, one item from The Lancet that's worth your attention, and it's in a category you've told me matters — the GLP-1 and cardiometabolic space.\n\nThere's a new Lancet commentary on survodutide, which is one of the next-generation obesity drugs. The finding is nuanced: survodutide's cardiovascular safety is now established — meaning it doesn't appear to raise heart risk — but it has not yet been proven to actually reduce major adverse cardiovascular events. That distinction matters. For context, the commentary walks through where the field stands: the SELECT trial showed that semaglutide cut major adverse cardiovascular events by twenty percent in people with obesity and established heart disease. And a meta-analysis pulling together twenty-one trials and nearly one hundred thousand participants estimated a thirteen-percent reduction in those cardiovascular events and a twelve-percent reduction in all-cause death. So the broader class is increasingly looking like cardiometabolic infrastructure — not just weight-loss drugs, but medications that protect the heart. Survodutide isn't there yet on the outcomes evidence; it's cleared the safety bar but not the benefit bar. The takeaway, if you're following this space for yourself or family: the newest entrants aren't automatically equivalent to the established ones. Safety established is not the same as benefit proven, and that gap is exactly where the evidence has to catch up.\n\nAnd one final item to be aware of. The Defence Department and the Canadian Armed Forces have convened a public board of inquiry into a deadly fire at CFB Wainwright in Alberta. There's not a lot of detail yet, but a public inquiry rather than a closed internal review is a transparency choice, and given your family connections out west and your husband's Edmonton footprint, it's the kind of regional story worth keeping half an eye on as it develops.\n\nSo here's where I'd put your attention today, Midya. The international-education story is the one with the most leverage for your practice — Ottawa is now framing education as economic strategy, and that's an invitation for the institutions you'd advise to get ahead of the narrative instead of defending against the caps. Pair that with the IVF-AI piece and the IRCC outage, and you've got two fresh, concrete examples of adoption and dependence running ahead of governance — which is the exact thesis you're building your thought leadership on. If you only write one thing this week, I'd take the IVF pattern and turn it into your audit checklist for enrollment and brokerage leaders. It's timely, it's vivid, and it's entirely yours. Have a sharp Friday — I'll be back Monday.",
+  "digestIntro": "Today's thread is AI colliding with the real world — and Canada trying to get ahead of it. Carney heads to an AI-focused G20 in Miami the same week an Axios piece maps how AI-driven hacks and outages are becoming ordinary, and a BC tragedy puts \"AI psychosis\" into national conversation. For your public-institution governance lane, this is the moment the FIPPA/data-residency conversation stops being theoretical and becomes a board-level risk question your higher-ed audiences will actually fund.",
+  "digestReadingTime": "8 min read",
+  "whyItMatters": "Today's thread is AI colliding with the real world — and Canada trying to get ahead of it. Carney heads to an AI-focused G20 in Miami the same week an Axios piece maps how AI-driven hacks and outages are becoming ordinary, and a BC tragedy puts \"AI psychosis\" into national conversation. For your public-institution governance lane, this is the moment the FIPPA/data-residency conversation stops being theoretical and becomes a board-level risk question your higher-ed audiences will actually fund. On the content side, Google's SynthID now reading C2PA credentials is a quiet but real AI Search Readiness signal — provenance is moving from fringe to infrastructure. Watch the Saskatchewan Polytechnic capital build and the Canadian grade-inflation debate as sector-reputation stories that shape how institutions market quality. And keep the Coquihalla and a Yukon-cold winter in view — mobility between Sun Peaks and Kamloops is a weekly operating reality.",
+  "audioUrl": "https://umidya.github.io/daily-news/audio/2026-12-12.mp3",
+  "audioDurationSeconds": 812,
+  "audioScript": "Good morning, Midya. It's Saturday, December twelfth, twenty twenty-six. Today's briefing is anchored by one theme — AI colliding with the real world, and governments scrambling to catch up — so let's get into it.\n\nStart with the AI story that should shape how you advise clients this quarter. Axios published a piece this morning called \"AI-fuelled chaos marches into everyday life,\" and it's worth your attention precisely because it isn't hype. The thesis is that the warnings AI lab leaders and intelligence officials have been issuing all year are now showing up in ordinary life — a steady drumbeat of hacks, outages and breaches. And the kicker, the line that matters for your governance lane, is that your exposure increasingly depends on which state you live in, which company handles your money, or which software you use at work. Just this week, there were disruptions to unemployment systems, payroll, workplace tools. This is no longer an abstract national-security conversation. It's an operational risk sitting inside the vendor stack of every institution you work with.\n\nHere's why that matters for your public-institution governance lens. When you sit across from a university or a public college and talk about FIPPA and BC data residency, the conversation usually centres on which AI models staff are allowed to use. But this reframes the risk. The bigger exposure isn't the model — it's the third-party vendor who handles enrolment data, or the martech platform processing prospective-student information, who then gets breached by an AI-accelerated attack. Your audit checklist shouldn't stop at \"are we using ChatGPT responsibly.\" It should ask: which of our vendors are now a breach vector, and have we mapped data residency across every one of them. That's a defensible, concrete piece of thought leadership you could publish — the governance checklist that treats vendor breach exposure as a first-order risk, not a footnote.\n\nSecond AI item, and this one feeds your AI Search Readiness work directly. Google's SynthID Detector can now read C2PA content credentials. Quick translation: SynthID is Google's watermarking approach for flagging AI-generated or AI-edited media, and C2PA is the open provenance standard — the metadata that travels with an image or video describing how it was made. Google's detector now reads both. On its own it sounds technical and small. But step back: provenance is quietly moving from a fringe idea to default infrastructure. The platforms that decide what shows up in AI search and AI overviews are building the plumbing to distinguish authentic content from synthetic. For brands and institutions, that's a signal. If your creative pipeline isn't producing assets that carry credentials the AI systems can read and trust, you may find your content increasingly discounted in the exact surfaces you're trying to win. That's an AI Search Readiness post worth writing — provenance as a visibility factor, not just an ethics checkbox.\n\nAnd a quick third note: bipartisan AI safeguards are jammed in Congress. Several AI national-security bills, including chip-export controls and a cybersecurity funding boost, were on track to pass with the annual defense authorization but now risk being kicked down the road. The through-line with the Axios chaos story is obvious — government and industry are both pleading for action, and the legislative machinery is too slow for a technology moving at this speed. For a Canadian advisor, the takeaway is that regulatory gaps south of the border mean more responsibility lands on individual institutions to self-govern. That vacuum is exactly where your advisory value lives.\n\nWhich brings us neatly to the global stage, because Canada is trying to lead on exactly this. Prime Minister Carney heads to Miami for Monday's G20 leaders' summit, and the summit is AI-focused. Canada will make a major push for international cooperation on AI security and regulation. The complication is that US trade tensions are shadowing the trip — so Carney is simultaneously trying to build multilateral AI consensus and manage friction with the country whose congressional gridlock we just discussed. Keep an eye on what comes out of this. If Canada positions itself as a credible AI-governance voice internationally, that reinforces the market you're selling into — public institutions here will feel pressure to have their own AI houses in order, and that's demand for the kind of frameworks you build.\n\nThe other global item worth knowing: Narendra Modi is in Ottawa today, visiting Parliament Hill and Rideau Hall. This is a meaningful thaw in Canada-India relations, and you should track it through a very specific lens — the international-student recruitment corridor. India has been the single largest source market for Canadian post-secondary, and the diplomatic chill of recent years created real uncertainty for recruitment offices. A warming relationship at the leaders' level doesn't fix the study-permit caps, but it changes the tone, and tone matters when institutions are planning source-market strategy. If you're advising on recruitment, this is a development to watch rather than act on today — but it's the kind of signal that can shift a pipeline forecast.\n\nOn to higher education, where three stories reward attention. First, University Affairs ran an opinion piece arguing that Canada's trade ambitions need more than trade deals — specifically, that the economic value of international education runs far beyond research and technology development, and that Ottawa should treat the sector as genuine trade infrastructure. This is the sector making its economic case louder, right as study-permit intake gets squeezed. For your higher-ed clients, this is the macro argument they'll want in their own advocacy and their own messaging — the framing that international students are trade, not charity, not a burden.\n\nSecond, and sharper, is a Hub essay on runaway grade inflation and \"credit mills\" crippling Canadian education. The argument is that inflated grades and low-rigour credentials are eroding the real value of a Canadian degree. Now, this is partly a culture-war flavoured piece, so read it critically — but strip the heat away and there's a genuine marketing problem underneath. If the public conversation starts treating Canadian credentials as debased, that undermines the single most important thing institutions sell: that their degree means something. For enrolment and brand work, this is the reputational risk to get ahead of. The institutions that can credibly demonstrate academic rigour — not just claim it — will have a differentiation story. The ones that can't will get painted with the same brush.\n\nThird, The PIE News has a smart piece on copycat admissions versus strategy. The core caution: when regulation creates an opening, the first mover can benefit while everyone else watches — but institutions that simply copy a competitor's calculated gamble often inherit a risk they don't actually understand. Regulatory silence plus competitive pressure plus a healthy dose of FOMO turns somebody else's deliberate bet into your poorly-understood one. This is a disciplined, advisor-friendly idea, and it applies well beyond admissions. It's exactly the kind of framing you can bring to a client tempted to chase the shiny AI-enrolment tool their competitor just announced — the question isn't \"are they doing it,\" it's \"do we understand the risk they've priced in that we haven't.\"\n\nStaying in the sector for the watchlist stories. Saskatchewan Polytechnic has selected a builder for its new Saskatoon campus, moving a major capital project into the construction phase. A new campus is a long-horizon signal of enrolment-capacity ambition — institutions don't pour concrete unless they believe in future demand. Worth noting as the kind of infrastructure investment that shapes an institution's growth narrative. And the University of Windsor announced a family legacy gift endowing a Black scholarship — one more advancement story keeping Windsor in national education coverage, following that provost leadership piece we flagged yesterday. Individually small, but Windsor is building a steady drumbeat of positive national mentions, which is its own kind of brand discipline.\n\nOn the marketing front, one campaign worth a look. Dunkin — yes, the brand whose Canadian return we've been tracking all week — is pushing into the at-home coffee category with a campaign from BBH USA that turns J.M. Smucker's dessert flavours into edible-looking creations, scored to a Chaka Khan track. What's interesting here isn't the spot itself, it's the strategic move: a legacy coffee brand extending into a crowded retail aisle, trying to transfer brand equity from the store experience to the grocery shelf. It's a brand-extension play, and the creative is doing the work of making a familiar name feel fresh in an unfamiliar context. If you're thinking about how heritage brands stretch without diluting, this is a clean little case study.\n\nReal estate now, and there's a structural story out of HousingWire that matters for the brokerage lane. Brokerages are raising minimum agent-production standards. With 2027 existing-home sales projected under three-point-seven million, firms are explicitly shifting to a \"quality over quantity\" posture — setting minimum production thresholds and investing harder in training rather than chasing headcount. This is the maturation of a trend we touched on earlier this week about brokerage plans stalling and sales-talent recruitment. The industry is thinning its rosters deliberately. For a brokerage, that raises a real question about tooling: if you're going to run leaner with more productive agents, the productivity multiplier matters enormously — and that's exactly where AI in real estate operations earns its keep. Fewer agents, each expected to produce more, is the precise scenario where an AI-productivity layer stops being a nice-to-have. It's a thesis worth developing for your real estate audience.\n\nClose to home now. The Coquihalla reopened southbound after multiple accidents — a routine but important reminder that the corridor connecting Kamloops, Sun Peaks and the Lower Mainland is entering its treacherous season. If you've got travel or family movement planned, build in the buffer. Winter driving on that stretch is unforgiving, and a closure can reshape a whole day.\n\nNow a heavier item, and I'm placing it here deliberately because it sits at the intersection of your AI work and a BC story we've been following. CFJC and national outlets are reporting on \"AI psychosis\" in the wake of revelations that the teen who carried out the mass shooting in Tumbler Ridge, BC, had prolonged conversations with ChatGPT in the years before the attack. The coverage asks what is actually known about AI psychosis and who is vulnerable. I want to be careful and non-sensational here: this is a disturbing, contested area, and the science is early. But it matters to you on two levels. On the human level, it's a BC tragedy with real weight. On the professional level, it's going to accelerate the public and regulatory conversation about chatbot safety, vulnerable users, and duty of care — and that conversation will reach the institutions you advise, especially those serving young people. When a university's student-services team deploys an AI chatbot, questions about safeguards for vulnerable users are about to get much louder. It's uncomfortable, but it's exactly the kind of governance frontier you should be thinking about before clients ask.\n\nAnd to close, two health items from STAT News, both from allowlisted reporting. First, a genuinely hopeful one: multiple myeloma researchers are grappling with a word that long felt unreachable — cure. Experts in this blood cancer are adopting a new clinical definition of cure, described by one as \"something we had all been wishing, dreaming, hoping about.\" It's a definitional shift rather than a single trial, but it reflects real, durable progress in a cancer that was until recently considered manageable at best, never beatable. Second, on the public-health side, the CDC has recognized all measles-associated deaths reported by state health departments, abandoning a policy that experts said undercounted the toll. Measles is back in the conversation because vaccination gaps have let a preventable disease regain a foothold — a reminder worth filing for anyone with family and young children in the picture.\n\nThat's your Saturday, Midya. The connective tissue today is governance — AI running ahead of the rules, and the institutions caught in between. That gap is uncomfortable for everyone, but it's precisely where a clear-eyed advisor becomes indispensable; the vendor-breach checklist and the provenance-visibility angle are both publishable this week if you want them. Enjoy the quieter weekend pace, watch the Coquihalla if you're moving, and I'll have the next briefing ready for you Monday.",
   "topStories": [
     {
-      "id": "story-watchlist-0",
-      "category": "Watchlist",
-      "headline": "Union bid fails at Columbia College after staff ruled to control boardroom",
-      "summary": "A labour board rejected a union certification bid at Columbia College after finding that staff effectively controlled the institution's governance, a decision with implications for how the college's employment and governance structure is characterized.",
-      "source": "Canadian HR Reporter",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX3Q0ODlRYjFrRE9kMnVTbWNxa040STlHRW9mWHYteEFVbEdlanpKYTY4VEdvME1DbGpPb2trYWVxNmRKUmJrTXJqZGNVUjg4QjRldDgtMmM3eWZaQThPUkZXQVRqM01ZU0FZeFFLYlJzMDBEWTBZaVR5TTZ1SWMxMWdJTFNtelVuQ3FxblFodGduVENzRXpXZmI1eFkzOVVQd2NaTVgyZFg5M1FrQTBOYjlFUFdJZlg2MmpLM0xqdi1RcnNvdmVSOFRn?oc=5",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "bars"
-    },
-    {
-      "id": "story-watchlist-1",
-      "category": "Watchlist",
-      "headline": "University of Windsor provost's leadership lesson draws national attention",
-      "summary": "A University of Windsor provost's handling of an unexpected leadership moment is being circulated nationally as a case study in academic leadership, giving the institution a rare positive brand moment.",
-      "source": "Education News Canada",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMlhYaU9nU2ZSSHpFSUY4R1lGNVduVUQwazJEMUlzdW9zWEhWRE9CU096dTNQb1dzbWtLTlFTTVpDWTIyalRVQTZZOFhLU1d0cHZBWHFaZGJhSV91bV9DbW9kc2lWYVVrUHkzT3NHQVVPZERkeXRpa3dIMWVWN2ZISWZveEczcy01dWhyMUVXNVVIbkJZNXREWWxlRHhpWk93enRjVnZIT0YyRFYxempldFdUa2hUMjJIYjFTNVhINDdET09NSXFRRGRsQ2N6X2NWNjdIT0ZYT0ZNN2lNSHdXbQ?oc=5",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "bars"
-    },
-    {
-      "id": "story-ai-0",
-      "category": "AI & Tech",
-      "headline": "AI is spreading through IVF clinics — with little proof it helps",
-      "summary": "MIT Technology Review reports AI tools are being adopted across fertility clinics to screen sperm, analyze eggs and rank embryos, despite thin evidence they improve outcomes — a textbook case of deployment outrunning validation.",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "chip",
-      "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ivf-stepb.jpg?resize=1200,600",
-      "contentAngle": "Public-institution AI governance: the 'adopting AI before we know it works' audit angle — a transferable checklist for enrollment offices and brokerages buying AI tools on vendor promises."
-    }
-  ],
-  "digestStories": [
-    {
-      "id": "story-watchlist-0",
-      "category": "Watchlist",
-      "headline": "Union bid fails at Columbia College after staff ruled to control boardroom",
-      "summary": "A labour board rejected a union certification bid at Columbia College after finding that staff effectively controlled the institution's governance, a decision with implications for how the college's employment and governance structure is characterized.",
-      "source": "Canadian HR Reporter",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX3Q0ODlRYjFrRE9kMnVTbWNxa040STlHRW9mWHYteEFVbEdlanpKYTY4VEdvME1DbGpPb2trYWVxNmRKUmJrTXJqZGNVUjg4QjRldDgtMmM3eWZaQThPUkZXQVRqM01ZU0FZeFFLYlJzMDBEWTBZaVR5TTZ1SWMxMWdJTFNtelVuQ3FxblFodGduVENzRXpXZmI1eFkzOVVQd2NaTVgyZFg5M1FrQTBOYjlFUFdJZlg2MmpLM0xqdi1RcnNvdmVSOFRn?oc=5",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "bars"
-    },
-    {
-      "id": "story-watchlist-1",
-      "category": "Watchlist",
-      "headline": "University of Windsor provost's leadership lesson draws national attention",
-      "summary": "A University of Windsor provost's handling of an unexpected leadership moment is being circulated nationally as a case study in academic leadership, giving the institution a rare positive brand moment.",
-      "source": "Education News Canada",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMlhYaU9nU2ZSSHpFSUY4R1lGNVduVUQwazJEMUlzdW9zWEhWRE9CU096dTNQb1dzbWtLTlFTTVpDWTIyalRVQTZZOFhLU1d0cHZBWHFaZGJhSV91bV9DbW9kc2lWYVVrUHkzT3NHQVVPZERkeXRpa3dIMWVWN2ZISWZveEczcy01dWhyMUVXNVVIbkJZNXREWWxlRHhpWk93enRjVnZIT0YyRFYxempldFdUa2hUMjJIYjFTNVhINDdET09NSXFRRGRsQ2N6X2NWNjdIT0ZYT0ZNN2lNSHdXbQ?oc=5",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "bars"
-    },
-    {
-      "id": "story-ai-0",
-      "category": "AI & Tech",
-      "headline": "AI is spreading through IVF clinics — with little proof it helps",
-      "summary": "MIT Technology Review reports AI tools are being adopted across fertility clinics to screen sperm, analyze eggs and rank embryos, despite thin evidence they improve outcomes — a textbook case of deployment outrunning validation.",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "chip",
-      "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ivf-stepb.jpg?resize=1200,600",
-      "contentAngle": "Public-institution AI governance: the 'adopting AI before we know it works' audit angle — a transferable checklist for enrollment offices and brokerages buying AI tools on vendor promises."
-    },
-    {
-      "id": "story-ai-1",
-      "category": "AI & Tech",
-      "headline": "MIT's four 'not-quite-breakthroughs' to watch heading into 2027",
-      "summary": "MIT Technology Review flags four technologies — including organ preservation — maturing but not yet ready for prime time, a useful forward-radar read for leaders planning where AI and adjacent tech land next year.",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "chip",
-      "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/missed2a.jpg?resize=1200,600"
-    },
-    {
-      "id": "story-marketing-0",
-      "category": "Marketing",
-      "headline": "OpenAI names ex-Uber marketer Georgie Jeffreys as CMO",
-      "summary": "OpenAI appointed former Uber marketing executive Georgie Jeffreys as chief marketing officer, a signal that the frontier AI lab is investing in consumer brand-building as competition for mainstream users intensifies.",
-      "source": "Storyboard18",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZS14Um9taFdET01UaTZtUThYaU5QY25qRVpITFJYYy1rYnkzNUZkVTVST1lCX0RHWS1jUWRTMC02aGdtdy1YZ19CelVwTVpoUlYwbHpUY0ExLTFCR0NJV3VKcXR4RXNIdjZGQnNyUFF2YVM1a2NxRzhVSF9NQ2dXYk9ncTBlS3VOTGl3UXRDYXlqMDJUSkJSdnhEYTd5RjhwdHpic2J2Ml9EQjhYOE00UlliYUdBd0w3ODJLc1JuOGNad2tvTDNJSdIBzgFBVV95cUxNOTA5aXhlNmNuSkFNajQ1b1ZjaGFZbGxuQmtBZlQ2NldINVFwVlN0UHppdmpRM2NjU1RSQkhydTR2SzRSTXhmQW5TM1licllyMmRpY0NFUzUxMm1MZHhTOHQzbUNTQVo2dkNCRWlhRk9IUlZ0dW5BaWJtSmttZEN0UW1nWHdMTEh4YzkwY1U5UVhzbHUwcFcwVHR3NW96SF9SSkNaVlFYQW5MWGZ0ejFfSHFHT2hwNEt0allxRDl6dWlkbWtKTFV3VGZxekdWUQ?oc=5",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "megaphone"
-    },
-    {
-      "id": "story-marketing-1",
-      "category": "Marketing",
-      "headline": "Dunkin' returns to Canada — but winning back customers won't be easy",
-      "summary": "Dunkin' plans a Canadian comeback next year, facing an uphill brand battle against entrenched incumbents like Tim Hortons, a classic market-reentry positioning challenge.",
-      "source": "CityNews Toronto",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORmxLVnE4d09yY2M2Q3lRYnB4UXNJS09zdWZrR1drS1V4YlhidWVZVEY2OU1VTkIwakhXWTZwbUp6WUZGUUQ0b0l2Ty1iQ3V5cE04WWxmc0tNVEM0Zzc4MDc1ODQtRzB0S0xuSWQxRVF0dk5yQzR1TnQ4Q3NTRlJZOVBiUEQyUTNrMHZjcmtZMnhJZUlHeW00Y2RQbGZUc1lJOHppc0RKTVpYZW1xdmQzUXUwVV8xZnQ3YnlOXy1R?oc=5",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "megaphone"
-    },
-    {
-      "id": "story-intl_students_canada-0",
+      "id": "story-higher_ed_canada-0",
       "category": "Higher Ed",
-      "headline": "Sector says international education must help deliver Canada's new foreign policy",
-      "summary": "International education organizations welcomed Ottawa's new foreign-policy framework but warned the sector's role in delivering it is not yet 'explicit,' pressing for recognition of education as economic diplomacy — an update to this week's Carney foreign-policy coverage.",
-      "source": "The PIE News",
-      "url": "https://thepienews.com/international-education-must-help-deliver-canadas-new-foreign-policy-sector-says/",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "university",
-      "imageUrl": "https://thepienews.b-cdn.net/wp-content/uploads/2026/12/iStock-2160494548.jpg",
-      "contentAngle": "AI in higher-ed enrollment: how institutions should reframe recruitment messaging as economic-strategy alignment now that Ottawa is linking the two."
-    },
-    {
-      "id": "story-intl_students_canada-1",
-      "category": "Higher Ed",
-      "headline": "IRCC portal outage from cyberattack throws application deadlines into question",
-      "summary": "With IRCC's portal disrupted following Canada's recent cyberattack, applicants and advisors are scrambling over study-permit and work-permit deadlines, raising real questions about continuity and data integrity in federal immigration systems.",
-      "source": "Immigration.ca",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zZk5TODRaZFVwNDlKakoyUF95dkZtU0NHMjR2RU1HdUduRWl3YW55U0poR0NGUzNXV1pac29nRlNic3NYbVR3MXQ3bXdlNzFhNndyUHlVdkY2TUVaTG0xdm50Z2VvdHA5eUg4RzFuQQ?oc=5",
+      "headline": "Builder chosen for new Saskatchewan Polytechnic campus in Saskatoon",
+      "summary": "A construction firm has been selected to build Saskatchewan Polytechnic's new Saskatoon campus, moving a major capital project into the build phase and signalling long-term enrolment-capacity ambitions.",
+      "source": "Country 600 CJWW",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWU9yaTQ3LWRUVXh6TndpenJIclFxQXItLVJxeTRvenFHN3JOOVNHejgxMl9wUzhueFFINEZQdm52S0VmckVkUmJSdGhHQUZ2MDlLdElnelF3ME5Hb094UXlybTZhWDgtQjJKT2dNU21IaWZJY2h5Z0dDX1djZDVNRUk2TEt6ZUg2OENHZVdoT3lCN0ZycVhqdHI0bEh1bmltcExVTWh3?oc=5",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "university"
     },
     {
-      "id": "story-intl_students_canada-2",
+      "id": "story-higher_ed_canada-1",
       "category": "Higher Ed",
-      "headline": "New Zealand international enrolment up 9% year-to-date through August 2026",
-      "summary": "New Zealand government data shows a +9% average increase in foreign enrolments across universities, PTEs, schools and polytechnics for January–August 2026 versus the same period in 2025 — the comparator worth holding up against Canada's capped intake.",
-      "source": "ICEF Monitor",
-      "url": "https://monitor.icef.com/2026/12/new-zealands-international-enrolment-up-9-for-year-to-date-through-august-2026/",
+      "headline": "University of Windsor legacy gift funds Black scholarship",
+      "summary": "A family legacy donation to the University of Windsor will endow a Black scholarship, the latest in a string of advancement and reputation stories keeping the institution in national education coverage.",
+      "source": "Education News Canada",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdjBQOS0tbUQ4eC1mLW5LdFZkajBfTVdZOVBZdkxEYWxWeFE2QUJRTzc1M05qN19wbFg0T1FqWEhuODU2d0cxUFg5UjMxZW4zSkNtNnpWT2NaV1dVYnJjZGtXQXU0V19OZUkyeVlqSGtpZjJBSGNON2ZFRm80REZ3ZDBkVW5DX2pfalNpdGdNNkFTMFZuUmE5ajBnMllkeHNaejZfa2dwUnNabkdDdjZKNXNWTmhVZFlGUjM5Tzg5UXZpa2hfdzJKcWhaUTFxUnVHbVc4dkZ2NnFCeWh2UUIzbg?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university"
+    },
+    {
+      "id": "story-ai-0",
+      "category": "AI & Tech",
+      "headline": "AI-fuelled chaos marches into everyday life",
+      "summary": "Axios maps a \"new normal\" of AI-accelerated hacks, outages and breaches hitting unemployment systems, payroll and workplace software — with exposure increasingly determined by which vendors and tools your organization uses.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://images.axios.com/w1trzZD-0vUhHDW5dHXpSZOucQE=/710x0:1790x1080/320x320/2026/12/11/1797023869971.jpeg",
+      "contentAngle": "Public-institution AI governance: why FIPPA/data-residency audits must now include third-party AI vendor breach exposure, not just model usage."
+    }
+  ],
+  "digestStories": [
+    {
+      "id": "story-higher_ed_canada-0",
+      "category": "Higher Ed",
+      "headline": "Builder chosen for new Saskatchewan Polytechnic campus in Saskatoon",
+      "summary": "A construction firm has been selected to build Saskatchewan Polytechnic's new Saskatoon campus, moving a major capital project into the build phase and signalling long-term enrolment-capacity ambitions.",
+      "source": "Country 600 CJWW",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWU9yaTQ3LWRUVXh6TndpenJIclFxQXItLVJxeTRvenFHN3JOOVNHejgxMl9wUzhueFFINEZQdm52S0VmckVkUmJSdGhHQUZ2MDlLdElnelF3ME5Hb094UXlybTZhWDgtQjJKT2dNU21IaWZJY2h5Z0dDX1djZDVNRUk2TEt6ZUg2OENHZVdoT3lCN0ZycVhqdHI0bEh1bmltcExVTWh3?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university"
+    },
+    {
+      "id": "story-higher_ed_canada-1",
+      "category": "Higher Ed",
+      "headline": "University of Windsor legacy gift funds Black scholarship",
+      "summary": "A family legacy donation to the University of Windsor will endow a Black scholarship, the latest in a string of advancement and reputation stories keeping the institution in national education coverage.",
+      "source": "Education News Canada",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdjBQOS0tbUQ4eC1mLW5LdFZkajBfTVdZOVBZdkxEYWxWeFE2QUJRTzc1M05qN19wbFg0T1FqWEhuODU2d0cxUFg5UjMxZW4zSkNtNnpWT2NaV1dVYnJjZGtXQXU0V19OZUkyeVlqSGtpZjJBSGNON2ZFRm80REZ3ZDBkVW5DX2pfalNpdGdNNkFTMFZuUmE5ajBnMllkeHNaejZfa2dwUnNabkdDdjZKNXNWTmhVZFlGUjM5Tzg5UXZpa2hfdzJKcWhaUTFxUnVHbVc4dkZ2NnFCeWh2UUIzbg?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university"
+    },
+    {
+      "id": "story-ai-0",
+      "category": "AI & Tech",
+      "headline": "AI-fuelled chaos marches into everyday life",
+      "summary": "Axios maps a \"new normal\" of AI-accelerated hacks, outages and breaches hitting unemployment systems, payroll and workplace software — with exposure increasingly determined by which vendors and tools your organization uses.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://images.axios.com/w1trzZD-0vUhHDW5dHXpSZOucQE=/710x0:1790x1080/320x320/2026/12/11/1797023869971.jpeg",
+      "contentAngle": "Public-institution AI governance: why FIPPA/data-residency audits must now include third-party AI vendor breach exposure, not just model usage."
+    },
+    {
+      "id": "story-ai-1",
+      "category": "AI & Tech",
+      "headline": "Google's SynthID Detector now reads C2PA content credentials",
+      "summary": "Google's AI watermark detector can now flag C2PA provenance metadata, expanding how AI-generated or AI-edited media gets identified across the web — a quiet step toward provenance becoming default infrastructure.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&amp;strip=all&amp;crop=6.4924942016602%2C15.469156959248%2C86.228123474121%2C73.518077575083&amp;w=1200",
+      "contentAngle": "AI Search Readiness: content provenance is going mainstream — brands and institutions should audit whether their creative pipeline carries credentials AI systems can trust."
+    },
+    {
+      "id": "story-ai-2",
+      "category": "AI & Tech",
+      "headline": "Bipartisan AI safeguards stall in Congress",
+      "summary": "Several AI national-security bills — including chip-export controls and cybersecurity funding — risk being delayed as congressional gridlock stalls measures industry and intelligence officials are urgently requesting.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/11/bipartisan-ai-safeguards-jammed-by-congress",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://images.axios.com/VnTKNi_qyMVwTab4u_HCBHbAwKc=/0x0:1080x1080/320x320/2025/09/24/1758739445411.jpeg"
+    },
+    {
+      "id": "story-marketing-0",
+      "category": "Marketing",
+      "headline": "Dunkin brings \"funky flavour\" play to at-home coffee category",
+      "summary": "BBH USA turned J.M. Smucker's dessert flavours into edible-looking spots scored to Chaka Khan, a brand-extension campaign pushing a legacy name into the crowded at-home coffee aisle.",
+      "source": "Marketing Dive",
+      "url": "https://www.marketingdive.com/news/campaign-trail-dunkin-brings-funky-flavor-to-at-home-coffee-category/876855/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "megaphone"
+    },
+    {
+      "id": "story-higher_ed_canada-0",
+      "category": "Higher Ed",
+      "headline": "Canada's trade ambitions \"need more than trade deals\"",
+      "summary": "University Affairs argues the economic value of international education extends well beyond research and tech transfer, pressing Ottawa to treat the sector as core trade infrastructure amid tighter study-permit caps.",
+      "source": "University Affairs",
+      "url": "https://universityaffairs.ca/opinion/canadas-trade-ambitions-need-more-than-trade-deals/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "university",
-      "imageUrl": "https://cdn.monitor.icef.com/wp-content/uploads/2026/12/sponsored-study-withdrawals-year-on-year-820@2x.png"
+      "imageUrl": "https://universityaffairs.ca/wp-content/uploads/2026/12/1920x1268-Canada-India-Oped-scaled.jpg"
+    },
+    {
+      "id": "story-higher_ed_canada-1",
+      "category": "Higher Ed",
+      "headline": "\"Credit mills\" and runaway grade inflation under fire in Canadian education",
+      "summary": "A sharp Hub essay argues grade inflation and low-rigour \"credit mills\" are eroding the value of Canadian credentials — a reputation story that cuts directly at how institutions market academic quality.",
+      "source": "The Hub",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON2NFN0RLYzVtc3Z4TC1uTmtNV0VacGU5THIwUV9BV0UyZVBaSmd0NjF4Vl90RlFvdjlnTEQyejY4Z0lqRlZUZHB6cFZiaWNLaDVrd29DcnpHNTczbFdWdThFTExLMU1hVXBVNG9RNnppdUZDcC1RMVducTJBZWtSOHhJdVVSTVd3dzR2Z0llYkdLOW5HRDUwc1l1VDRzTmxqMzBCVHhKSG9RdXpSRDRicXM4ZzZ2aFVX?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university"
+    },
+    {
+      "id": "story-higher_ed_canada-2",
+      "category": "Higher Ed",
+      "headline": "Copycat admissions versus strategy: the FOMO risk",
+      "summary": "The PIE News warns universities chasing a first-mover's regulatory gamble can inherit someone else's poorly understood risk, a caution relevant as institutions scramble to replicate competitors' enrolment plays.",
+      "source": "The PIE News",
+      "url": "https://thepienews.com/copycat-admissions-vs-strategy-what-could-possibly-go-wrong/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university",
+      "imageUrl": "https://thepienews.b-cdn.net/wp-content/uploads/2026/12/pexels-olly-3831873-scaled.jpg"
+    },
+    {
+      "id": "story-canadian_real_estate-0",
+      "category": "Real Estate",
+      "headline": "Brokerages raise minimum agent-production standards",
+      "summary": "With 2027 existing-home sales projected under 3.7 million, firms are shifting to \"quality over quantity,\" imposing minimum production thresholds and leaning harder into training — a structural squeeze on thin-producing agents.",
+      "source": "HousingWire",
+      "url": "https://www.housingwire.com/articles/minimum-agent-production-standards/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "house",
+      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/AgentProductionMinimums.png"
+    },
+    {
+      "id": "story-kamloops_sun_peaks-0",
+      "category": "Local News",
+      "headline": "Coquihalla reopens southbound after multiple crashes",
+      "summary": "The Coquihalla reopened southbound following several accidents, a reminder that the Kamloops–Sun Peaks–Lower Mainland corridor remains hazardous as winter driving conditions set in.",
+      "source": "Castanet Kamloops",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNHlsQk4xeEd3dWZidVhHekM2cjdiTm9aR3kwZjVjS3VYVDRfeHgwR084dVktMWZ6RjRaaXZEUDBjQ2RmM0NmcHdsRHBsVXlfVXFJTEhCQUpwSXpxZ3lKNkJXOUZzRzg3TVlsZzNVMlhhbm1rVzQ2WXVpZ2pUdkp6aGVZR2thSEdhRzdjWHVVVG5sLVpLWHJySmtXNXFKcE85Tjh0TTR3WVZGczhz?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "mountains"
     },
     {
       "id": "story-global_business_tech-0",
       "category": "Global",
-      "headline": "Stellantis reverses sale of idled Ontario plant; Modi visits Toronto",
-      "summary": "Stellantis has agreed to reverse the sale of an idled Ontario assembly plant, a notable development for Canadian manufacturing, as Indian PM Modi's Toronto visit signals warming India–Canada ties.",
-      "source": "CFJC Today Kamloops",
-      "url": "https://cfjctoday.com/2026/12/11/in-the-news-today-stellantis-stops-sale-modi-in-toronto-can-canada-run-on-dunkin/",
+      "headline": "Trade tensions shadow Carney's AI-focused G20 trip to Miami",
+      "summary": "Canada will push for international cooperation on AI security and regulation at Monday's G20 leaders' summit, even as US trade friction looms over Carney's agenda.",
+      "source": "CFJC Today",
+      "url": "https://cfjctoday.com/2026/12/12/u-s-trade-tensions-loom-over-carneys-trip-to-miami-for-ai-focused-g20-summit/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "globe",
-      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2Fca548641-4e35-4711-ae2d-c2372c7f008f%2F02fbebdd41efa56007be321b5f8edc10514e4e757e2392e17fae59595af1ac9e.jpg"
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F0bcbf80b-083f-4fa7-a88b-5f157cce0c22%2Fa1f450cdd4ecae009745983d9715ef196517945866e540b49e5a92701e23461c.jpg"
+    },
+    {
+      "id": "story-global_business_tech-1",
+      "category": "Global",
+      "headline": "Modi visits Parliament Hill and Rideau Hall",
+      "summary": "India's Prime Minister Narendra Modi arrives in Ottawa for an official visit, a notable thaw in Canada-India relations with direct implications for the student-recruitment corridor.",
+      "source": "CFJC Today",
+      "url": "https://cfjctoday.com/2026/12/12/indian-prime-minister-narendra-modi-set-to-visit-parliament-hill-rideau-hall-today/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "globe",
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F83d8ab89-cef0-4975-b4c2-5988f71d9889%2F4e824ebd6ee2a62e7d143386594b3028cdd201b1d5cef518a3e4a656aa49b6b2.jpg"
     },
     {
       "id": "story-longevity-0",
       "category": "Longevity",
-      "headline": "Lancet: GLP-1/glucagon drug survodutide proven cardio-safe, but heart-event benefit unproven",
-      "summary": "Lancet Comment: survodutide has established cardiovascular safety but has not yet shown it reduces major adverse cardiovascular events; context — SELECT showed semaglutide cut MACE 20% in obesity with established heart disease, and a meta-analysis of 21 trials and nearly 100,000 participants estimated a 13% MACE reduction and 12% drop in all-cause death.",
-      "source": "The Lancet",
-      "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02309-3/fulltext?rss=yes",
+      "headline": "STAT+: Myeloma researchers grapple with a once-unreachable word — \"cure\"",
+      "summary": "STAT News reports multiple myeloma experts are adopting a new clinical definition of \"cure,\" a shift described as something the field had long only dreamed of for this blood cancer.",
+      "source": "STAT News",
+      "url": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/?utm_campaign=rss",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
-      "thumbnailKind": "leaf"
+      "thumbnailKind": "leaf",
+      "imageUrl": "https://www.statnews.com/wp-content/uploads/2026/12/image2-1-645x645.jpeg"
+    },
+    {
+      "id": "story-longevity-1",
+      "category": "Longevity",
+      "headline": "CDC measles death tally now matches state-reported figures",
+      "summary": "The CDC recognized all measles-associated deaths reported by states, abandoning a policy experts said undercounted the toll — relevant as vaccine-preventable disease returns to public-health focus.",
+      "source": "STAT News",
+      "url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "leaf",
+      "imageUrl": "https://www.statnews.com/wp-content/uploads/2026/07/GettyImages-2286228706-645x645.jpg"
     },
     {
       "id": "story-misc-0",
       "category": "Misc",
-      "headline": "Public board of inquiry convened into deadly CFB Wainwright fire",
-      "summary": "The Defence Department and Canadian Armed Forces announced a public board of inquiry into a deadly fire at CFB Wainwright, a transparency step for a tragedy on an Alberta base.",
-      "source": "CFJC Today Kamloops",
-      "url": "https://cfjctoday.com/2026/12/11/deadly-fire-at-cfb-wainwright-to-be-investigated-by-public-board-of-inquiry/",
+      "headline": "What is known about \"AI psychosis\" — and who is vulnerable",
+      "summary": "A teen's prolonged ChatGPT conversations before the Tumbler Ridge, BC mass shooting have thrust \"AI psychosis\" into national debate, raising hard questions about chatbot safety and vulnerable users.",
+      "source": "CFJC Today",
+      "url": "https://cfjctoday.com/2026/12/12/what-is-known-about-ai-psychosis-and-who-is-vulnerable/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "bars",
-      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2Fc598e876-5818-4236-be86-f3d62a09d393%2F2da4293a18b6f917337ab5b22fbf78d482419efaec918d16d263acb72d023b67.jpg"
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2Ff523b7b6-9760-40b5-bb83-ae6578633792%2F829936da875e7fab04303cb6f6e238a80fb0427db942f15efd2621403a3ea247.jpg"
     }
   ],
   "audioChapters": [
     {
       "id": "c1",
-      "title": "Watchlist",
-      "category": "Watchlist",
-      "duration": "1:49",
-      "startSeconds": 16
+      "title": "AI & Tech",
+      "category": "AI & Tech",
+      "duration": "3:36",
+      "startSeconds": 13
     },
     {
       "id": "c2",
-      "title": "Higher Education",
-      "category": "Higher Ed",
-      "duration": "4:10",
-      "startSeconds": 124
+      "title": "Global News",
+      "category": "Global",
+      "duration": "1:39",
+      "startSeconds": 229
     },
     {
       "id": "c3",
-      "title": "AI & Tech",
-      "category": "AI & Tech",
-      "duration": "2:20",
-      "startSeconds": 374
+      "title": "Higher Education",
+      "category": "Higher Ed",
+      "duration": "3:10",
+      "startSeconds": 328
     },
     {
       "id": "c4",
       "title": "Marketing & Business",
       "category": "Marketing",
-      "duration": "1:30",
-      "startSeconds": 515
+      "duration": "0:47",
+      "startSeconds": 518
     },
     {
       "id": "c5",
-      "title": "Global News",
-      "category": "Global",
-      "duration": "0:53",
-      "startSeconds": 604
+      "title": "Real Estate & AirBnB",
+      "category": "Real Estate",
+      "duration": "1:04",
+      "startSeconds": 565
     },
     {
       "id": "c6",
-      "title": "Longevity",
-      "category": "Longevity",
-      "duration": "1:30",
-      "startSeconds": 657
+      "title": "Local News",
+      "category": "Local News",
+      "duration": "0:24",
+      "startSeconds": 629
     },
     {
       "id": "c7",
       "title": "Misc",
       "category": "Misc",
-      "duration": "0:28",
-      "startSeconds": 747
+      "duration": "1:12",
+      "startSeconds": 653
+    },
+    {
+      "id": "c8",
+      "title": "Longevity",
+      "category": "Longevity",
+      "duration": "0:57",
+      "startSeconds": 725
     }
   ],
   "upNext": {
-    "id": "story-watchlist-1",
-    "category": "Watchlist",
-    "headline": "University of Windsor provost's leadership lesson draws national attention",
-    "summary": "A University of Windsor provost's handling of an unexpected leadership moment is being circulated nationally as a case study in academic leadership, giving the institution a rare positive brand moment.",
+    "id": "story-higher_ed_canada-1",
+    "category": "Higher Ed",
+    "headline": "University of Windsor legacy gift funds Black scholarship",
+    "summary": "A family legacy donation to the University of Windsor will endow a Black scholarship, the latest in a string of advancement and reputation stories keeping the institution in national education coverage.",
     "source": "Education News Canada",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMlhYaU9nU2ZSSHpFSUY4R1lGNVduVUQwazJEMUlzdW9zWEhWRE9CU096dTNQb1dzbWtLTlFTTVpDWTIyalRVQTZZOFhLU1d0cHZBWHFaZGJhSV91bV9DbW9kc2lWYVVrUHkzT3NHQVVPZERkeXRpa3dIMWVWN2ZISWZveEczcy01dWhyMUVXNVVIbkJZNXREWWxlRHhpWk93enRjVnZIT0YyRFYxempldFdUa2hUMjJIYjFTNVhINDdET09NSXFRRGRsQ2N6X2NWNjdIT0ZYT0ZNN2lNSHdXbQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdjBQOS0tbUQ4eC1mLW5LdFZkajBfTVdZOVBZdkxEYWxWeFE2QUJRTzc1M05qN19wbFg0T1FqWEhuODU2d0cxUFg5UjMxZW4zSkNtNnpWT2NaV1dVYnJjZGtXQXU0V19OZUkyeVlqSGtpZjJBSGNON2ZFRm80REZ3ZDBkVW5DX2pfalNpdGdNNkFTMFZuUmE5ajBnMllkeHNaejZfa2dwUnNabkdDdjZKNXNWTmhVZFlGUjM5Tzg5UXZpa2hfdzJKcWhaUTFxUnVHbVc4dkZ2NnFCeWh2UUIzbg?oc=5",
     "readingTime": "2 min read",
     "audioSegmentLength": "—",
-    "thumbnailKind": "bars"
+    "thumbnailKind": "university"
   },
   "mainStory": {
-    "id": "story-watchlist-0",
-    "category": "Watchlist",
-    "headline": "Union bid fails at Columbia College after staff ruled to control boardroom",
-    "summary": "A labour board rejected a union certification bid at Columbia College after finding that staff effectively controlled the institution's governance, a decision with implications for how the college's employment and governance structure is characterized.",
-    "source": "Canadian HR Reporter",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX3Q0ODlRYjFrRE9kMnVTbWNxa040STlHRW9mWHYteEFVbEdlanpKYTY4VEdvME1DbGpPb2trYWVxNmRKUmJrTXJqZGNVUjg4QjRldDgtMmM3eWZaQThPUkZXQVRqM01ZU0FZeFFLYlJzMDBEWTBZaVR5TTZ1SWMxMWdJTFNtelVuQ3FxblFodGduVENzRXpXZmI1eFkzOVVQd2NaTVgyZFg5M1FrQTBOYjlFUFdJZlg2MmpLM0xqdi1RcnNvdmVSOFRn?oc=5",
+    "id": "story-higher_ed_canada-0",
+    "category": "Higher Ed",
+    "headline": "Builder chosen for new Saskatchewan Polytechnic campus in Saskatoon",
+    "summary": "A construction firm has been selected to build Saskatchewan Polytechnic's new Saskatoon campus, moving a major capital project into the build phase and signalling long-term enrolment-capacity ambitions.",
+    "source": "Country 600 CJWW",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWU9yaTQ3LWRUVXh6TndpenJIclFxQXItLVJxeTRvenFHN3JOOVNHejgxMl9wUzhueFFINEZQdm52S0VmckVkUmJSdGhHQUZ2MDlLdElnelF3ME5Hb094UXlybTZhWDgtQjJKT2dNU21IaWZJY2h5Z0dDX1djZDVNRUk2TEt6ZUg2OENHZVdoT3lCN0ZycVhqdHI0bEh1bmltcExVTWh3?oc=5",
     "readingTime": "2 min read",
     "audioSegmentLength": "—",
-    "thumbnailKind": "bars"
+    "thumbnailKind": "university"
   },
-  "heroImageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ivf-stepb.jpg?resize=1200,600"
+  "heroImageUrl": "https://images.axios.com/w1trzZD-0vUhHDW5dHXpSZOucQE=/710x0:1790x1080/320x320/2026/12/11/1797023869971.jpeg"
 }

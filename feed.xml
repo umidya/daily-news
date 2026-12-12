@@ -12,19 +12,19 @@
       <link>https://umidya.github.io/daily-news</link>
     </image>
     <language>en-CA</language>
-    <lastBuildDate>Fri, 11 Dec 2026 11:36:30 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:35:28 +0000</lastBuildDate>
     <itunes:author>Daily News</itunes:author>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <item>
-      <title>Daily News for Friday, December 11, 2026</title>
-      <link>https://umidya.github.io/daily-news/digests/2026-12-11.html</link>
-      <description>Today's briefing clusters around two threads that sit squarely in your sell-into lanes. First, the international-education file is moving fast: Ottawa's new foreign-policy framework is prompting the sector to argue it should be an explicit instrument of economic strategy, while a...</description>
-      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-11.mp3</guid>
-      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-11.mp3" length="13173504" type="audio/mpeg"/>
-      <pubDate>Fri, 11 Dec 2026 14:00:00 +0000</pubDate>
+      <title>Daily News for Saturday, December 12, 2026</title>
+      <link>https://umidya.github.io/daily-news/digests/2026-12-12.html</link>
+      <description>Today's thread is AI colliding with the real world — and Canada trying to get ahead of it. Carney heads to an AI-focused G20 in Miami the same week an Axios piece maps how AI-driven hacks and outages are becoming ordinary, and a BC tragedy puts "AI psychosis" into national conver...</description>
+      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-12.mp3</guid>
+      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-12.mp3" length="12997632" type="audio/mpeg"/>
+      <pubDate>Sat, 12 Dec 2026 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
