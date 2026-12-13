@@ -12,19 +12,19 @@
       <link>https://umidya.github.io/daily-news</link>
     </image>
     <language>en-CA</language>
-    <lastBuildDate>Sat, 12 Dec 2026 11:35:28 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 11:37:07 +0000</lastBuildDate>
     <itunes:author>Daily News</itunes:author>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <item>
-      <title>Daily News for Saturday, December 12, 2026</title>
-      <link>https://umidya.github.io/daily-news/digests/2026-12-12.html</link>
-      <description>Today's thread is AI colliding with the real world — and Canada trying to get ahead of it. Carney heads to an AI-focused G20 in Miami the same week an Axios piece maps how AI-driven hacks and outages are becoming ordinary, and a BC tragedy puts "AI psychosis" into national conver...</description>
-      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-12.mp3</guid>
-      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-12.mp3" length="12997632" type="audio/mpeg"/>
-      <pubDate>Sat, 12 Dec 2026 14:00:00 +0000</pubDate>
+      <title>Daily News for Sunday, December 13, 2026</title>
+      <link>https://umidya.github.io/daily-news/digests/2026-12-13.html</link>
+      <description>Today's briefing clusters hard around the one lane where Midya sells most directly: Canada's international-student pipeline. An India–Canada mobility pact, falling IRCC temporary-visa processing times, and the shape of the 2027 study-permit cap all landed in the same news cycle —...</description>
+      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-13.mp3</guid>
+      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-13.mp3" length="12534144" type="audio/mpeg"/>
+      <pubDate>Sun, 13 Dec 2026 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
