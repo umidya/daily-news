@@ -12,19 +12,19 @@
       <link>https://umidya.github.io/daily-news</link>
     </image>
     <language>en-CA</language>
-    <lastBuildDate>Mon, 14 Dec 2026 11:35:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:50:12 +0000</lastBuildDate>
     <itunes:author>Daily News</itunes:author>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <item>
-      <title>Daily News for Monday, December 14, 2026</title>
-      <link>https://umidya.github.io/daily-news/digests/2026-12-14.html</link>
-      <description>Today's through-line is AI crossing from pilot into plumbing — and the governance questions trailing behind it. Ottawa quietly confirming it now uses AI to screen contraband and review disability applications is exactly the public-institution AI story your governance lens was bui...</description>
-      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-14.mp3</guid>
-      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-14.mp3" length="13020672" type="audio/mpeg"/>
-      <pubDate>Mon, 14 Dec 2026 14:00:00 +0000</pubDate>
+      <title>Daily News for Tuesday, December 15, 2026</title>
+      <link>https://umidya.github.io/daily-news/digests/2026-12-15.html</link>
+      <description>Today's signal is quieter than Friday's but points in two directions you care about. First, the India–Canada corridor keeps moving: Universities Canada's endorsement of the Talent and Innovation Strategy, five new bilateral agreements, and fresh institutional partnerships all lan...</description>
+      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-15.mp3</guid>
+      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-15.mp3" length="13601280" type="audio/mpeg"/>
+      <pubDate>Tue, 15 Dec 2026 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

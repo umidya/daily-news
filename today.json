@@ -1,26 +1,26 @@
 {
   "schemaVersion": 2,
-  "date": "Monday, December 14, 2026",
-  "dateIso": "2026-12-14",
+  "date": "Tuesday, December 15, 2026",
+  "dateIso": "2026-12-15",
   "greeting": "Good morning, Midya",
-  "totalDuration": "13:33",
+  "totalDuration": "14:10",
   "currentTime": "0:00",
-  "remaining": "13 min total",
+  "remaining": "14 min total",
   "hookCopy": "Good morning, Midya.",
-  "digestIntro": "Today's through-line is AI crossing from pilot into plumbing — and the governance questions trailing behind it. Ottawa quietly confirming it now uses AI to screen contraband and review disability applications is exactly the public-institution AI story your governance lens was built for, and it maps cleanly onto the FIPPA and data-residency questions your BC higher-ed and public-sector prospects are wrestling with. In parallel, Inside Higher Ed's year-end verdict that AI lowered the skill floor for campus cyberattacks tells enrollment and IT leaders the same thing from the threat side.",
-  "digestReadingTime": "8 min read",
-  "whyItMatters": "Today's through-line is AI crossing from pilot into plumbing — and the governance questions trailing behind it. Ottawa quietly confirming it now uses AI to screen contraband and review disability applications is exactly the public-institution AI story your governance lens was built for, and it maps cleanly onto the FIPPA and data-residency questions your BC higher-ed and public-sector prospects are wrestling with. In parallel, Inside Higher Ed's year-end verdict that AI lowered the skill floor for campus cyberattacks tells enrollment and IT leaders the same thing from the threat side. On the data front, Statistics Canada released fresh college revenue figures showing provincial funding offsetting softer tuition — read it at source before anyone else frames it. And in real estate, the word \"housing recession\" is now in Bloomberg headlines, which is the macro weather your husband's brokerage and your real-estate lane both operate inside. Pick one or two of these to turn into a post this week; the governance and higher-ed cyber angles are the most defensible for your 2027 thought-leadership build.",
-  "audioUrl": "https://umidya.github.io/daily-news/audio/2026-12-14.mp3",
-  "audioDurationSeconds": 813,
-  "audioScript": "Good morning, Midya. It's Monday, December fourteenth, twenty twenty-six. The thread running through today's news is AI quietly moving from pilot to plumbing — and the governance and security questions trailing right behind it. Let's get into it.\n\nWe'll start with AI, because the lead story is one that lands squarely in your public-institution governance lane. The federal government has confirmed that departments and agencies are now expanding their use of artificial intelligence into some genuinely consequential places — including screening for contraband and reviewing disability applications. Sit with that second one for a moment. A disability application is a rights-adjacent, benefits-determining decision about a real person's livelihood. When a public body runs that kind of review through an automated system, the question is no longer whether the tool is accurate on average. The question is whether, if a citizen files a FIPPA request or appeals a denial, the institution can actually reconstruct how the decision was reached. Can it show the inputs, the model version, the human checkpoint? That's the governance gap, and it's the exact thing your Public-Institution Governance Lens is built to surface. This is a strong candidate for a post this week — not a hot take, but a sober audit-checklist framing: here are the five questions a public institution should be able to answer before it automates an eligibility decision. That content positions you as the person who asks the boring, important questions while everyone else is celebrating the efficiency gains.\n\nThe second AI story is a fascinating one from MIT Technology Review, and it feeds your marketing lane directly. Drug companies spend billions of dollars every year paying doctors for market research — interviewing them to understand why they prescribe the way they do. Now a wave of startups is betting they can do it cheaper and faster by paying doctors roughly five hundred dollars an hour to build AI clones of themselves, and then selling interviews with the clone instead of the human. Think about what that is: synthetic respondents replacing human research panels. This is coming for marketing research broadly, not just pharma. And it deserves a clear-eyed take from someone who actually understands research methodology, because the honest answer is nuanced. A well-trained persona can be useful for rapid directional sensing — testing message variants, pressure-testing a value proposition. But a clone will confidently fabricate when pushed past what it actually knows, and it has no genuine surprise in it, no new information from the real world. The commentary angle for you is: where synthetic respondents are credible, where they quietly mislead, and what you should never outsource to a clone. That's a differentiated POV because most people will either dismiss it or oversell it.\n\nAnd a quick third note on AI sentiment. Anthropic surveyed nearly half a million Claude and Claude Code users about how AI has affected their lives and what they want from the company. The top request wasn't more features or more speed — it was safety. That's a meaningful signal, because it comes from power users, the people most invested in the tools. When your heaviest users are asking for guardrails rather than horsepower, that's a data point you can cite when a client asks why governance should come before expansion.\n\nNow to higher education, and there's new data out this morning worth slowing down for. Statistics Canada released financial figures for the twenty twenty-four, twenty twenty-five year showing that revenue growth has slowed at Canadian colleges, with provincial funding offsetting lower tuition. Now, I want to be careful here, because the release as it's carried doesn't hand us the specific dollar figures and percentages — you'll want to pull those from the Statistics Canada source directly before you cite anything publicly. But the shape of the story is clear, and the shape is what matters strategically. Colleges are leaning harder on provincial grants to make up for softer tuition revenue, and a big part of that softness is the international enrollment pullback we've been tracking all year under the study permit caps. Here's the read for an enrollment or marketing leader that the headline misses: the institutions that replaced international tuition with provincial top-ups haven't actually reduced their risk — they've swapped it. They've traded recruitment risk, which they can influence through brand and funnel work, for provincial budget-cycle risk, which they cannot influence at all. One depends on how well you recruit. The other depends on a finance minister's next budget. If you want a data-led post for enrollment leaders, that's the frame: revenue concentration just moved, and the new dependency is more political than operational. Go read the numbers at source and you'll be the one person giving it that second-order reading.\n\nStaying in higher ed, Inside Higher Ed has declared twenty twenty-six the year of the higher-ed cyber hack, and the mechanism is directly relevant to the AI conversation we just had. The argument is that increasingly sophisticated AI tools have lowered the skill floor required to breach the systems that support colleges and universities — enrollment platforms, student records, financial systems. One expert called this year's wave of incidents the tip of the iceberg. For your governance work this is the threat-side mirror of the opportunity story: the same AI that's helping institutions automate is helping attackers get in. If you're advising a higher-ed client on an AI roadmap, cyber resilience and data governance can't be a separate workstream from the AI adoption plan. They're the same conversation.\n\nAnd one international signal for the recruitment side. Studyportals, the big Netherlands-based study-choice platform, has acquired a Singapore scholarship platform called BrightSparks. The plan is to scale BrightSparks' funding-matching model internationally and make financial aid a more central factor in how students pick where to study. Watch this trend. As affordability moves to the center of the student decision, the institutions that make their funding and scholarship picture clear, structured, and machine-readable — findable by exactly these kinds of matching platforms — will have an edge. That's an AI Search Readiness idea hiding inside a recruitment story: is your scholarship information structured so the platforms and the AI assistants can actually surface it?\n\nOn to marketing and brand. There's a sharp little piece in Adweek about Prada's rebrand that makes a counterintuitive point: boring corporate parent names work. From Prada to Meta to Tapestry, companies are deliberately choosing neutral, slightly forgettable holding-company names for the parent entity. And the logic is sound architecture. A neutral parent name leaves room to acquire, expand, and launch without the whole house being boxed in by one product's identity. There's a lesson in there for how you advise clients on brand architecture — the parent brand and the market-facing brand are doing different jobs, and the parent's job is flexibility, not flash. It's a useful reframe for any founder-led or institution-led brand that's over-indexing on making the top-level name exciting.\n\nTwo more from the marketing desk, both worth a skim. Marketing Dive ran a piece arguing that marketing's next real advantage isn't AI itself — it's better decisions, and AI alone won't make them. As the models commoditize and everyone has access to the same tools, the edge shifts to turning customer signals into better judgment calls. I like this because it's the exact counterweight to the tool-first hype, and it's close to your own thesis: the value isn't the AI, it's the operator who knows what question to ask it. And separately, they published their six email marketing trends for twenty twenty-seven — inboxes getting smarter, lists getting noisier, subscribers getting pickier. Nothing revolutionary, but if email is in your clients' channel mix, it's a quick orientation on where deliverability and relevance are heading.\n\nNow real estate, where the macro weather turned a shade darker. Bloomberg is now using the words housing recession in its headline, describing a market that's hurting both buyers and sellers at once. High borrowing costs have frozen buyers out, and sellers are staring at stagnant demand — a lose-lose stall rather than a clean correction. This is the backdrop your husband's brokerage and your real-estate advisory lane are both operating inside heading into twenty twenty-seven. When the market is this stuck, the brokerages that win aren't the ones waiting for volume to return — they're the ones using the quiet period to sharpen agent productivity and operational efficiency, which is exactly where the AI-in-brokerage-operations conversation becomes concrete rather than theoretical. A stalled market is when efficiency tooling stops being a nice-to-have.\n\nAlso from HousingWire, a more technical but genuinely consequential item: a credit-score rule shift that lands harder on FHA than the market expects. Starting January twenty twenty-seven, FHA will allow Classic FICO, VantageScore four-point-zero, or ten-T scores, while the FHFA targets broad ten-T use by September twenty twenty-eight. That's a U.S.-specific mechanism, but the principle travels: changes to which scoring model governs qualification quietly reshape who can get approved and how front-line agents and brokers need to advise first-time buyers. If any of your clients touch cross-border lending or watch the U.S. market for signal, it's worth knowing the scoring floor is moving.\n\nA few things from the wider world. BP has agreed a three-point-six-billion-dollar deal to exit the North Sea after sixty years. It's a striking marker — a legacy oil major walking away from the asset base that helped define it, and it's reigniting the debate over Britain's energy strategy and the future of its oil and gas industry. For you it's less an energy story than a reminder of how fast even the most entrenched legacy portfolios are being restructured when the economics shift. Incumbency is not permanence.\n\nAn update on the G20 coverage from last week: Mark Carney is in Miami for the summit and has secured one-on-one meetings with several world leaders on day one — but notably, not with Trump. U.S.–Canada trade tensions continue to shadow the whole gathering, which, remember, is itself focused on AI. The absence of that particular bilateral is the story. Watch whether it materializes before the summit wraps, because the trade relationship underneath it touches everything from the dollar to the housing market we just discussed.\n\nAnd from the Middle East, Israel's new government has unanimously approved a state commission of inquiry into the security and intelligence failures surrounding the October seventh attacks. It's a significant accountability step with real regional political weight, and one to keep on your radar as a senior leader tracking global stability.\n\nA brief watchlist note. There's an update on the Saskatchewan Polytechnic construction story we flagged last week. Education News Canada reports a design builder has been selected for the new Skilled Trades and Technology Building, advancing the Saskatoon campus program we covered on Friday. It's incremental, but it confirms Sask Polytech is in active capital-expansion mode — the kind of institution that tends to be rethinking its recruitment and brand positioning at the same time it's pouring foundations. Worth keeping the continuity in mind.\n\nFinally, one health item from STAT News that's more investigation than study, and it's a good cautionary tale about evidence. STAT reports that the maker of Monster energy drinks defended an injury lawsuit — brought after a teenager's heart stopped following years of heavy consumption — using cardiovascular-safety studies that were funded through a shell company. The reporting is about industry-sponsored science and how it gets deployed in court, but the takeaway for everyday life is simpler and worth passing to family: energy drink cardiac load is real, especially for teenagers, and the reassuring studies aren't always as independent as they look. A useful reminder to read the funding line before you trust the finding — which, honestly, is the same discipline we just applied to that doctor-funded market research story. Follow the money through the evidence, every time.\n\nThat's your Monday briefing, Midya. If you do one thing today, pull the Statistics Canada college revenue numbers at the source and start sketching the revenue-concentration post — you'll be ahead of everyone framing it as just a quiet year. And the federal-AI governance story is your sharpest thought-leadership opening this week; the audit-checklist angle is yours to own before someone less careful claims it. I'll keep tracking the G20 and the housing-recession signal for you. Have a focused start to the week.",
+  "digestIntro": "Today's signal is quieter than Friday's but points in two directions you care about. First, the India–Canada corridor keeps moving: Universities Canada's endorsement of the Talent and Innovation Strategy, five new bilateral agreements, and fresh institutional partnerships all land in the same week Canada tightens study-visa rules — a genuinely contradictory setup you can read for clients recruiting into a market that is politically warming while regulatorily cooling. Second, the marketing-and-AI commentary cycle has turned toward restraint: two separate pieces argue that when AI commoditizes polished output, the differentiator becomes judgment and clarity — which is exactly your AI Search Readiness and 'better decisions' thesis handed back to you as industry consensus.",
+  "digestReadingTime": "7 min read",
+  "whyItMatters": "Today's signal is quieter than Friday's but points in two directions you care about. First, the India–Canada corridor keeps moving: Universities Canada's endorsement of the Talent and Innovation Strategy, five new bilateral agreements, and fresh institutional partnerships all land in the same week Canada tightens study-visa rules — a genuinely contradictory setup you can read for clients recruiting into a market that is politically warming while regulatorily cooling. Second, the marketing-and-AI commentary cycle has turned toward restraint: two separate pieces argue that when AI commoditizes polished output, the differentiator becomes judgment and clarity — which is exactly your AI Search Readiness and 'better decisions' thesis handed back to you as industry consensus. On the watchlist, a senior leadership change at Kwantlen is the kind of transition that reshapes an institution's brand and enrollment posture for years. The Nature Medicine CRISPR results are worth a glance for the family-health file. And locally, a Kamloops school-board compensation story is the sort of public-institution governance detail you track professionally.",
+  "audioUrl": "https://umidya.github.io/daily-news/audio/2026-12-15.mp3",
+  "audioDurationSeconds": 850,
+  "audioScript": "Good morning, Midya. It's Tuesday, December fifteenth, twenty twenty-six. The news cycle is a touch quieter than last week, so today is less about breaking events and more about threads worth pulling — the India corridor, the marketing-and-AI consensus shifting toward restraint, and a leadership change at an institution you track closely. Let's get into it.\n\nWe'll start on the watchlist, where there's one genuine move worth your attention. Kwantlen Polytechnic University has named Dr. Christine Watson as its next President and Vice-Chancellor. Watson is coming over from RRC Polytech in Manitoba, and the appointment was warm enough that her current institution put out its own congratulations note. Now, why does a presidential appointment matter when you're reading this as an industry editor rather than an insider? Because a top-of-house transition is one of the few events that reliably resets an institution's entire posture — its brand narrative, its enrollment strategy, its risk appetite on things like international recruitment and AI adoption, and its governance priorities. New presidents arrive wanting to signal direction. They commission strategic plans, they revisit brand positioning, and in the current climate they're almost always forced to make early decisions about financial sustainability given the permit caps squeezing the sector. For a polytechnic specifically — a credential-focused, labour-market-aligned institution — the first eighteen months of a new leader usually tell you whether they're going to lean into applied programs and employer partnerships or retrench. It's a transition worth watching for how KPU repositions, and the kind of moment where institutions often go looking for outside strategic help. Keep it on the radar.\n\nNow to AI, and today the most useful item isn't a product launch — it's a piece of commentary that lines up almost perfectly with the thesis you've been building. A marketing-industry essay out this morning makes the argument that thinking for ourselves should not become a lost art. The core point: as teams get comfortable handing tasks to AI, there's a creeping temptation to outsource not just the production — the first draft, the image, the subject line — but the judgment itself. The strategy. The decision about what's actually worth saying. And the author's warning is that when you automate the thinking, you quietly erode the thing that differentiated the brand in the first place. This is the same drum you've been beating in your own positioning, and it dovetails with that Marketing Dive piece from last week about how marketing's next advantage is better decisions, and AI alone won't make them. There's a content lane here for you. The contrarian, defensible take isn't 'AI is bad' — it's that AI collapses the cost of execution to near zero, which means the only remaining scarcity is judgment, and the firms that win are the ones that protect human decision-making rather than delegate it. For a consultant selling into marketing teams and enrollment offices, that's a sellable frame: let AI do the production, keep the strategy human, and build governance that enforces that line. I'd flag this as post-worthy.\n\nThe second AI item is more of a market-temperature reading. Oracle told investors it is, quote, fully funded through twenty-thirty for its AI data-centre build-out, which is the company essentially thumbing its nose at the growing chorus of AI-bubble skeptics. The nuance the reporting draws out is important, though: Oracle's remaining performance obligations — basically its contracted future revenue — still reveal a meaningful gap between the enormous capital it's spending now and the revenue actually booked. So the bull case and the bear case are both visible in the same disclosure. Why does this matter to you even though you're not an infrastructure investor? Because the pace and confidence of this build-out is what determines whether the AI tools your clients depend on keep getting cheaper and more capable, or whether there's a correction that tightens budgets and slows adoption. When you're advising an institution or a brokerage on a multi-year AI roadmap, the macro question of 'is this capacity real and durable' sits underneath every recommendation. File it as context.\n\nOn the marketing and business front, there's a theme emerging across the year-ahead pieces, and it's one you'll like. RISMedia published a sharp argument titled 'The 2027 Marketing Advantage: Clarity Over Volume.' The premise is that technology — AI especially — has made producing polished marketing effortless and cheap. Anyone can generate content in seconds and run campaigns at scale that used to require real time and budget. But, the piece argues, when everyone has the same capabilities, simply making more stops being a differentiator. The edge in twenty-twenty-seven becomes clarity: knowing what to say, to whom, and having the discipline to say less of it, better. For your real estate lane this is almost tailor-made, because the brokerage world is drowning in commoditized AI content right now — every agent has the same tools producing the same listing descriptions and the same social posts. The firms that stand out will be the ones with a clear, findable, distinctive position. And that connects directly to your AI Search Readiness methodology: in a world where AI generates infinite polished noise, the brands that win are the ones AI systems can clearly identify, summarize, and surface. Volume isn't a strategy; findability and clarity are. I'd treat this as the second content angle of the day — the 'volume is not a moat' post for brokerage marketing.\n\nAlso in marketing, the IAB is out with guidance on creator marketing for twenty-twenty-seven, and the headline takeaway is maturity. They're saying the two things that will separate successful creator programs from the rest are, first, securing genuine senior-leadership buy-in, and second, building a unified approach to measurement. In plain terms: influencer and creator spend is graduating from an experimental line item into something the C-suite expects to see measured like any other channel. For your clients that's a governance-and-measurement conversation as much as a creative one, which is squarely your territory.\n\nNow to higher education, where the dominant story remains the India corridor — and it's genuinely contradictory, which makes it interesting. Universities Canada this morning welcomed progress on the Canada–India Talent and Innovation Strategy. That's the sector's national voice publicly endorsing a diplomatic thaw with the country that is, by a wide margin, Canada's largest source of international students. And it doesn't stand alone — Canada and India signed five bilateral agreements this week, building on the Modi visit and the mobility pact we covered last week, plus the string of institutional partnerships like the TRU–IIIT Pune link. So on the diplomatic and relationship side, the door with India is swinging open again.\n\nHere's the contradiction, and it's the whole story: at the very same time, Canada is tightening its study-visa rules — new caps, tighter proof-of-funds requirements, stricter provincial attestation letters. So you have a market that is politically warming while being regulatorily cooled. For an enrollment leader that's not a simple 'good news, India is back' narrative. It's a sequencing and modelling problem: the demand signal and the diplomatic goodwill are recovering, but the intake capacity is constrained by Ottawa. The institutions that get this right will be the ones that model source-market recovery against the cap rather than assuming one offsets the other. That's a data-brief I think you could own — the India-corridor recovery read for enrollment leaders, holding the warming relationship and the cooling permit regime in the same frame. There's real thought-leadership value in being the person who refuses to oversimplify that.\n\nAnd there's a useful cautionary comparison from across the Atlantic. The Financial Times ran an investigation finding that the UK Home Office quietly changed its visa criteria — issued new guidance to its visa officers — right before a surge in study-visa refusals, and crucially did not share those changes with universities. The stated reason was a fear that transparency would invite gaming by bad-faith applicants. Whatever you make of that logic, the result is institutions planning recruitment against rules they couldn't actually see. For a public-institution governance lens, that's a clean illustration of the transparency problem: when the rules of the game change silently, universities can't do responsible planning, and students get caught in the gap. As Canada reshapes its own permit regime, it's the kind of comparison worth keeping in your back pocket — because the Canadian sector's biggest asset versus the UK right now could be predictability, if IRCC chooses to communicate clearly.\n\nOn real estate, two things worth a quick note. First, RISMedia's Economic Outlook for twenty-twenty-seven lays out the potential paths for the economy and what they mean for housing — rates, inflation, employment, consumer confidence, all the usual levers, with the honest framing that the year ahead holds both challenges and opportunities and that positioning for uncertainty is the real task. Nothing in it will shock you, but it's a useful shared vocabulary if you're in planning conversations with a brokerage going into the new year. The through-line connecting it to the marketing piece is the same: in an uncertain market, clarity of positioning beats volume of activity.\n\nSecond, a BC-flavoured item that caught my eye. The company behind Storeys has launched something called Off-Site — a Whistler retreat built for real estate and industrial industry leaders to get out of the office and tackle the big strategic decisions that keep getting pushed to next quarter. Rebrands, acquisitions, leadership alignment — the transformational moments. It's a small thing, but it's a signal about where industry networking and advisory is heading: experiential, destination-based, leadership-focused, and right in your Sea-to-Sky backyard. Worth knowing it exists, both as a competitive-landscape note and as a potential venue if you're thinking about where the decision-makers in your real estate lane are gathering.\n\nLocally, in Kamloops: documents have surfaced showing that the former SD73 superintendent, Dr. Rhonda Nixon, was paid ninety-three thousand dollars in the last fiscal year. It's a public-sector compensation disclosure that's now circulating in the local press, the kind of story that tends to generate a few news cycles of community discussion around school-district governance and spending. Nothing earth-shattering, but it's the sort of public-institution accountability detail you track professionally, and it's happening in your nearest city.\n\nAnd on a lighter note, the Kamloops Blazers are heading to Alberta before the WHL holiday break, having found some character lately in tight one-goal games. If you're around town over the break, they'll be a decent night out when they're back on home ice.\n\nInternationally, one data point worth absorbing as a senior leader. In the UK, pay growth has slowed to three-point-four percent over the three months to October, and once you adjust for inflation, real earnings were flat — the first time in more than three years that British pay has failed to outpace price rises. On its own it's a UK story, but it's a useful tell about where several advanced economies sit right now: the post-pandemic wage momentum that let households absorb higher prices is fading, which tends to cool consumer spending and, downstream, housing demand and discretionary budgets. For anyone forecasting into twenty-twenty-seven — including the real estate outlook we just discussed — it's another brick in the 'slower, softer, more cautious' wall.\n\nAnd finally, for the health file, a genuinely landmark result in Nature Medicine. Two phase-three trials published their final analyses on CRISPR gene editing — the therapy called exa-cel — for inherited blood disorders. In transfusion-dependent beta-thalassemia, with up to seven-point-four years of follow-up, the therapy achieved transfusion independence in fifty-six patients. And in severe sickle cell disease, with up to seven years of follow-up, it delivered freedom from the painful vaso-occlusive crises in forty-six patients. Both with positive safety profiles over that long window. Why does this matter beyond the specific patients? Because this is the maturing proof that one-time CRISPR gene editing can produce durable, years-long results in real human disease — not a press-release headline, but final, long-follow-up data. It's the kind of milestone that reshapes what's considered curable, and it's a reminder that the gene-editing era is quietly moving from promise to track record.\n\nSo here's where I'd point your attention today, Midya. The India corridor is the thread with the most professional upside — the diplomacy is warming while the permits are tightening, and the advisor who can hold both truths at once, with the numbers, is the one clients will trust. The marketing commentary has converged on your exact thesis — clarity over volume, judgment over automation — which means the market is ready to hear it from you, so I'd move on that post sooner rather than later. And keep half an eye on Kwantlen's new leadership, because transitions like that are where strategy gets rewritten. That's your Tuesday. I'll be back tomorrow with whatever moves next.",
   "topStories": [
     {
       "id": "story-watchlist-0",
       "category": "Watchlist",
-      "headline": "Design builder named for Saskatchewan Polytechnic's new Skilled Trades and Technology building",
-      "summary": "An update on last week's Sask Polytech construction news: Education News Canada reports the design builder for the new Skilled Trades and Technology Building has been selected, advancing the Saskatoon campus program.",
+      "headline": "Kwantlen Polytechnic names Dr. Christine Watson as next President and Vice-Chancellor",
+      "summary": "KPU appointed Dr. Christine Watson, currently a senior leader at RRC Polytech in Manitoba, as its incoming President and Vice-Chancellor — a top-of-house transition that typically resets an institution's brand, enrollment strategy and governance priorities.",
       "source": "Education News Canada",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNUG9QR0tPb0lyZkZSQWs3OFVPZUpGUUtrbWhyUEFhRnQxV0xaMlpvZDNUUU56c1JOWHVMN1preHZVUFhwMDZIZVhtWVJQTW0tTmxiZjJrOWJCOFJfLVp0aUhDOEo3d1VncEdwTEg3azc4cVBaMEF5X0gxeWp1bGRwZm5UYjRHai1TYTE2amxGWk4yVk92bThPaDkxWUhGN19qWEhxZzNHTVZtV2ZmRlZUbEQwOUYxMDQ3NUpmU2FfbDA2UjRBNElhVFhYN0NZZ3BfMFkwTXlQTGxQWTVqc2Q2QnY0VHVYcmhMNzFNZUp5dUFSYkozU05xNWRlRnpfc1oxVW0zTjNOQUtWNXM0RTNkaHZSako?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRXlESl92SjBCVnBybmFvNUhWRWVPd0tuSW0zN3BSZXA1QmJwbC1UUUxkaURZYzA0NkNnNkpjZTFPUnd5ckFzX1Y0cmdGdERSdHBWbGNyRzhkamt6QW1nd2RoM2ZVVDdjeWNDSmJZWkdDMGJXSExUYWhSdnY1THZpWkVjeDFMMHYxSVNyTjlQTmRwNjl6VDlZclVwUW9aNmdxT2lXd1JPMnItcFJUNGhwWS1SNFh2TzFsb1pKMGxOSTA3M0VwSXYzazNmQlhjRHRfZGc1Qm4xaEd4bHV2WVlpbA?oc=5",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "bars"
@@ -28,38 +28,36 @@
     {
       "id": "story-ai-0",
       "category": "AI & Tech",
-      "headline": "Federal departments expand AI into contraband detection and disability application reviews",
-      "summary": "Ottawa confirmed it is now using AI across functions including flagging contraband and reviewing disability applications — high-stakes, rights-adjacent decisions running on automated systems with limited public visibility into oversight.",
-      "source": "CFJC Today Kamloops",
-      "url": "https://cfjctoday.com/2026/12/14/federal-departments-now-using-ai-to-find-contraband-review-disability-applications/",
+      "headline": "Industry essay: don't outsource strategic judgment to AI",
+      "summary": "A marketing-trade essay argues that reflexively handing judgment to AI erodes original thinking — a timely caution for teams automating strategy, not just production, and a clean echo of the 'AI won't make the decisions for you' theme.",
+      "source": "Campaign Middle East",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10akpZUTQ2cFlTajMwUGs3SWJIS1N2SUlZUVhTVlBTWlpnMFl6UEpxa3p1dGtndjBDR29YN19LTzRUc2lPdzE3OXE0cVdFbGR3ZmxfVUlOTTI3SDZpRFdLcE1BRW1CUy11YzZfNw?oc=5",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "chip",
-      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F1d938acb-e8a2-4324-892a-97c549a67916%2F62951d75e415f8f6c100c4fe3982088cd67df015f16b478cf2b32636b75404e4.jpg",
-      "contentAngle": "Public-institution AI governance: when a public body automates benefit-eligibility decisions, the audit question isn't 'does it work' but 'can a FIPPA request reconstruct how it decided' — a governance-checklist post."
+      "contentAngle": "AI in marketing operations: the contrarian 'keep judgment human' post — where automating strategy (not just production) quietly degrades a brand's decisions."
     },
     {
       "id": "story-ai-1",
       "category": "AI & Tech",
-      "headline": "Doctors are being paid $500/hour to let startups build AI clones of themselves",
-      "summary": "Pharma spends billions interviewing doctors for market research; startups now pay physicians to create AI replicas that can be interviewed instead — a direct test of whether synthetic respondents can replace human panels.",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "headline": "Oracle says it's 'fully funded' through 2030 for its AI build-out",
+      "summary": "Oracle pushed back on AI-bubble skeptics, telling investors its data-centre expansion is fully funded through 2030 — though its remaining performance obligations still expose the gap between massive capex and booked revenue.",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "chip",
-      "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600",
-      "contentAngle": "AI in marketing: synthetic respondents and AI personas are coming for market research — a clear-eyed post on where they're credible, where they quietly fabricate, and what to never outsource to a clone."
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/09/GettyImages-2234339951.jpg?resize=1200,800"
     }
   ],
   "digestStories": [
     {
       "id": "story-watchlist-0",
       "category": "Watchlist",
-      "headline": "Design builder named for Saskatchewan Polytechnic's new Skilled Trades and Technology building",
-      "summary": "An update on last week's Sask Polytech construction news: Education News Canada reports the design builder for the new Skilled Trades and Technology Building has been selected, advancing the Saskatoon campus program.",
+      "headline": "Kwantlen Polytechnic names Dr. Christine Watson as next President and Vice-Chancellor",
+      "summary": "KPU appointed Dr. Christine Watson, currently a senior leader at RRC Polytech in Manitoba, as its incoming President and Vice-Chancellor — a top-of-house transition that typically resets an institution's brand, enrollment strategy and governance priorities.",
       "source": "Education News Canada",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNUG9QR0tPb0lyZkZSQWs3OFVPZUpGUUtrbWhyUEFhRnQxV0xaMlpvZDNUUU56c1JOWHVMN1preHZVUFhwMDZIZVhtWVJQTW0tTmxiZjJrOWJCOFJfLVp0aUhDOEo3d1VncEdwTEg3azc4cVBaMEF5X0gxeWp1bGRwZm5UYjRHai1TYTE2amxGWk4yVk92bThPaDkxWUhGN19qWEhxZzNHTVZtV2ZmRlZUbEQwOUYxMDQ3NUpmU2FfbDA2UjRBNElhVFhYN0NZZ3BfMFkwTXlQTGxQWTVqc2Q2QnY0VHVYcmhMNzFNZUp5dUFSYkozU05xNWRlRnpfc1oxVW0zTjNOQUtWNXM0RTNkaHZSako?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRXlESl92SjBCVnBybmFvNUhWRWVPd0tuSW0zN3BSZXA1QmJwbC1UUUxkaURZYzA0NkNnNkpjZTFPUnd5ckFzX1Y0cmdGdERSdHBWbGNyRzhkamt6QW1nd2RoM2ZVVDdjeWNDSmJZWkdDMGJXSExUYWhSdnY1THZpWkVjeDFMMHYxSVNyTjlQTmRwNjl6VDlZclVwUW9aNmdxT2lXd1JPMnItcFJUNGhwWS1SNFh2TzFsb1pKMGxOSTA3M0VwSXYzazNmQlhjRHRfZGc1Qm4xaEd4bHV2WVlpbA?oc=5",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "bars"
@@ -67,257 +65,238 @@
     {
       "id": "story-ai-0",
       "category": "AI & Tech",
-      "headline": "Federal departments expand AI into contraband detection and disability application reviews",
-      "summary": "Ottawa confirmed it is now using AI across functions including flagging contraband and reviewing disability applications — high-stakes, rights-adjacent decisions running on automated systems with limited public visibility into oversight.",
-      "source": "CFJC Today Kamloops",
-      "url": "https://cfjctoday.com/2026/12/14/federal-departments-now-using-ai-to-find-contraband-review-disability-applications/",
+      "headline": "Industry essay: don't outsource strategic judgment to AI",
+      "summary": "A marketing-trade essay argues that reflexively handing judgment to AI erodes original thinking — a timely caution for teams automating strategy, not just production, and a clean echo of the 'AI won't make the decisions for you' theme.",
+      "source": "Campaign Middle East",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10akpZUTQ2cFlTajMwUGs3SWJIS1N2SUlZUVhTVlBTWlpnMFl6UEpxa3p1dGtndjBDR29YN19LTzRUc2lPdzE3OXE0cVdFbGR3ZmxfVUlOTTI3SDZpRFdLcE1BRW1CUy11YzZfNw?oc=5",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "chip",
-      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F1d938acb-e8a2-4324-892a-97c549a67916%2F62951d75e415f8f6c100c4fe3982088cd67df015f16b478cf2b32636b75404e4.jpg",
-      "contentAngle": "Public-institution AI governance: when a public body automates benefit-eligibility decisions, the audit question isn't 'does it work' but 'can a FIPPA request reconstruct how it decided' — a governance-checklist post."
+      "contentAngle": "AI in marketing operations: the contrarian 'keep judgment human' post — where automating strategy (not just production) quietly degrades a brand's decisions."
     },
     {
       "id": "story-ai-1",
       "category": "AI & Tech",
-      "headline": "Doctors are being paid $500/hour to let startups build AI clones of themselves",
-      "summary": "Pharma spends billions interviewing doctors for market research; startups now pay physicians to create AI replicas that can be interviewed instead — a direct test of whether synthetic respondents can replace human panels.",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "chip",
-      "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600",
-      "contentAngle": "AI in marketing: synthetic respondents and AI personas are coming for market research — a clear-eyed post on where they're credible, where they quietly fabricate, and what to never outsource to a clone."
-    },
-    {
-      "id": "story-ai-2",
-      "category": "AI & Tech",
-      "headline": "Claude users' top request to Anthropic is AI safety",
-      "summary": "Anthropic surveyed 490,074 Claude and Claude Code users on how AI has affected their lives; safety topped the list of what they want from the company — a notable signal that adoption isn't drowning out caution among power users.",
+      "headline": "Oracle says it's 'fully funded' through 2030 for its AI build-out",
+      "summary": "Oracle pushed back on AI-bubble skeptics, telling investors its data-centre expansion is fully funded through 2030 — though its remaining performance obligations still expose the gap between massive capex and booked revenue.",
       "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "chip",
-      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024"
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/09/GettyImages-2234339951.jpg?resize=1200,800"
     },
     {
       "id": "story-marketing-0",
       "category": "Marketing",
-      "headline": "Prada's rebrand shows why boring corporate parent names win",
-      "summary": "From Prada to Meta to Tapestry, parent companies are choosing deliberately neutral holding-company names that leave room to acquire and expand without boxing the brand in — a quiet lesson in architecture over flash.",
-      "source": "Adweek",
-      "url": "https://www.adweek.com/brand-marketing/pradas-rebrand-shows-why-boring-corporate-names-work/",
+      "headline": "The 2027 marketing edge: clarity over volume",
+      "summary": "RISMedia argues that because AI now makes polished content effortless and commoditized, the real differentiator for 2027 is strategic clarity and restraint — not producing more — a direct fit for real estate and brand teams.",
+      "source": "RISMedia",
+      "url": "https://www.rismedia.com/2026/12/14/the-2027-marketing-advantage-clarity-over-volume/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "megaphone",
-      "imageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/12/Names-Hero.png?w=600&h=315&crop=1"
+      "imageUrl": "https://www.rismedia.com/wp-content/uploads/2026/12/9_image_1.jpg",
+      "contentAngle": "AI Search Readiness / AI in real estate operations: when everyone can generate infinite polished content, the moat is clarity and findability — the 'volume is not a strategy' post for brokerage marketing."
     },
     {
       "id": "story-marketing-1",
       "category": "Marketing",
-      "headline": "Marketing's next advantage is better decisions — and AI alone won't make them",
-      "summary": "Zeta's growth chief argues that as AI becomes commoditized, the edge shifts to turning customer signals into better decisions, not simply deploying more models — a useful counterweight to tool-first hype.",
+      "headline": "Creator marketing in 2027 needs C-suite buy-in and unified measurement",
+      "summary": "The IAB says securing senior-leadership support and a single measurement framework will be decisive for brands running creator programs next year, as influencer spend matures into a board-level line item.",
       "source": "Marketing Dive",
-      "url": "https://www.marketingdive.com/spons/marketings-next-advantage-is-better-decisions-and-ai-alone-wont-make-them/876495/",
+      "url": "https://www.marketingdive.com/news/how-marketers-can-optimize-their-creator-marketing-strategies-in-2027/876967/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "megaphone"
     },
     {
-      "id": "story-marketing-2",
-      "category": "Marketing",
-      "headline": "Six email marketing trends set to define 2027",
-      "summary": "Smarter inboxes, noisier lists and pickier subscribers are reshaping email; Marketing Dive flags what to prioritize next year as deliverability and relevance tighten further.",
-      "source": "Marketing Dive",
-      "url": "https://www.marketingdive.com/spons/6-email-marketing-trends-that-will-define-2027/877131/",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "megaphone"
-    },
-    {
-      "id": "story-higher_ed_canada-0",
+      "id": "story-intl_students_canada-0",
       "category": "Higher Ed",
-      "headline": "Enrolment Data Watch: StatsCan says 2024/2025 college revenue growth slowed as provincial funding offset lower tuition",
-      "summary": "Statistics Canada released 2024/2025 financial data showing revenue growth slowing at Canadian colleges, with provincial funding offsetting lower tuition. The release, carried via Education News Canada, signals a structural shift: colleges leaning harder on public grants as tuition — especially international — softens. The snippet is thin on specific figures, so the exact dollar and percentage movements need to be read at the source before citing them. For enrollment and marketing leaders, the headline that matters isn't the slowdown itself but the dependency it exposes: institutions that replaced international tuition with provincial top-ups are now more exposed to provincial budget cycles than to their own recruitment funnels. Read it as a warning about revenue concentration, not just a quieter year.",
-      "source": "Statistics Canada / Education News Canada",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQRXdvOGNkTjNtbnhGb1U0VzZsdG93WG5PX3V3dzRiVVpkLWdONWxxMzJXX0Y4M2VqUExrNVNUaFJzYlBkWWw5OUt3RXZqaHEwN2hGbEgtS1luLWtlMVFNNXF1N21qM3UySG9VaUZQc1hQQ3RvNjU5RW1qRlB4XzF3QXhtU1RIeElWdFRTb2dqVUtnYmJibkR2RVdZM2FLU1VNcDF3WTZNcW5peEVacTNucjZVZEFjczZHSWVMZnpHTjZXcm5KX0x4dDJkWGdfb2w2SDZNTkJOLUE3VE1PcVhZT0tVdEpqN3RBWUdSU3dWN0l2QlBFVjlXbS1ackhNQnNBU0FZV0h6YTVGQQ?oc=5",
+      "headline": "Universities Canada welcomes progress on Canada–India Talent and Innovation Strategy",
+      "summary": "Universities Canada endorsed movement on the Canada–India Talent and Innovation Strategy, signalling a diplomatic thaw that could reopen India — Canada's largest source market — just as permit caps constrain the intake side.",
+      "source": "Education News Canada",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYWJfcXBYZm1HT0FrS25aQVRRa0JobkJDbDE3SjJnUFhiRlE3cnRhLXYwempWNlZVbFQ0UDBPQ01kT0pmMzVlSFdtcDMwaWE1bHRJcFppU0lBNmtvQ2JjUVl4ekJrb2JCcmtTN2piWmVTM2xpa1pvN0RHX0ZXU3JLMGFRTjZEN0tFbjl1NzloOTY3OWNyTkJFZDVDdzFfVGstOWY5cDFBdGpWdloxLVNYVXVEa1R1TFhsN1JmME8xc1d2OHVOWVNKOWJvYVRHUms2Mkc4NkxwRzBscGdOM1dNQ25UcmlPYVlUeUp5ZXJjbkdSbzlpbHRNekRBWQ?oc=5",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "university",
-      "contentAngle": "AI in higher-ed enrollment: a data-led post on why colleges that swapped international tuition for provincial grants just traded recruitment risk for budget-cycle risk."
+      "contentAngle": "AI in higher-ed enrollment: the India-corridor data-brief angle — modelling source-market recovery against the permit cap for enrollment leaders."
     },
     {
-      "id": "story-higher_ed_canada-1",
+      "id": "story-intl_students_canada-1",
       "category": "Higher Ed",
-      "headline": "Inside Higher Ed calls 2026 'the year of the higher-ed cyber hack'",
-      "summary": "AI tools lowered the skill needed to breach campus systems, driving a wave of attacks on higher education; one expert calls the year's incidents \"the tip of the iceberg.\"",
-      "source": "Inside Higher Ed",
-      "url": "https://www.insidehighered.com/news/tech-innovation/administrative-tech/2026/12/14/2026-year-higher-ed-cyber-hack",
+      "headline": "Update: five India–Canada agreements signed even as Canada tightens study-visa rules",
+      "summary": "Building on the Modi visit and mobility pact covered last week, Canada and India signed five agreements while Ottawa simultaneously tightened study-visa requirements — leaving Indian applicants to weigh new pathways against stricter permits and proof-of-funds rules.",
+      "source": "Education Times",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNUkYtcHZOaW9zMTRpSjZfRFA2Ymk0OXZpbjRTUWRUR2xodTg2SVlSMFlRMUpnVGlaRjFjREJGQnlCS0lSTVpzQkhVVERxWVdfVzVKdTNla29Od244bkktVGNVLVo0bW5pU0hQaktYWnp1RjdsTldNcVluT0ZmSjFuWV9HZ3M1czRfcmFmNXVHZFA3aWlCQzVoRUlQNEtwSjNUUlAzajJTdkVvaEcwRFpVTmRHampXYjFwY1dXWTFnRnZ6WGZ5X0FiVjZXYjQ0c0E5ODFfY0VfMFBqUmtLUERRUWg5RlN6cVBJc3ZHTlRTWl91amU4RFpRaFhHMnVBclFFNmZCYU0wSC1SN2lnRGhsSmxhQUVlWlRhd3d6cUVUQQ?oc=5",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
-      "thumbnailKind": "university",
-      "imageUrl": "https://www.insidehighered.com/sites/default/files/styles/large/public/2026-05/hacking_lock.jpg?itok=yU4Gu34D"
+      "thumbnailKind": "university"
     },
     {
-      "id": "story-higher_ed_canada-2",
+      "id": "story-intl_students_canada-2",
       "category": "Higher Ed",
-      "headline": "Studyportals acquires Singapore scholarship platform BrightSparks",
-      "summary": "Netherlands-based Studyportals bought scholarship platform BrightSparks, planning to scale its funding-matching model internationally and make financial aid a more central factor in where students choose to study.",
+      "headline": "FT: UK Home Office quietly changed visa criteria, withheld details from universities",
+      "summary": "A Financial Times investigation found UK Visa & Immigration issued new guidance just before a surge in study-visa refusals but didn't share the changes with universities — a transparency cautionary tale as Canada reshapes its own permit regime.",
       "source": "The PIE News",
-      "url": "https://thepienews.com/studyportals-acquires-singapore-scholarship-platform-brightsparks/",
+      "url": "https://thepienews.com/ft-probe-finds-uk-home-office-has-changed-visa-criteria-but-wont-tell-unis-the-details/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "university",
-      "imageUrl": "https://thepienews.b-cdn.net/wp-content/uploads/2020/05/computer-1185626_1920.jpg"
+      "imageUrl": "https://thepienews.b-cdn.net/wp-content/uploads/2022/07/iStock-1050933730-1.jpg"
     },
     {
       "id": "story-canadian_real_estate-0",
       "category": "Real Estate",
-      "headline": "Bloomberg: a housing recession is taking hold, hurting both buyers and sellers",
-      "summary": "Bloomberg frames the current North American market as a full housing recession — high borrowing costs freezing buyers while sellers face stagnant demand, a lose-lose stall that sets the macro backdrop for brokerage strategy into 2027.",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbDQ4Tjh6V3FOelY3bkVMSHltc2M1RS0zTUVBVW9MREctN0JJbVVqM3BDQmNIM0N2Wm1HeEctMTVmR251dzV2Z0oyaWlWREh1VlRucHBkOUowM0Q4XzgyR1pDMVlmSC1MSHBUdUZtRW8zcGNEV0E5X3lSRTAydUZLb1NGVUxxd1NiZ0N4aFFBVW5waXhXelBpckJpUzZ4VklWQXF5bzlHcEpOdldaaTNXTGk2N0xYR2FuYndvQ0RaemI1YUM5Nnc?oc=5",
+      "headline": "Economic Outlook 2027: the paths that will shape housing",
+      "summary": "RISMedia maps potential 2027 economic scenarios — rates, inflation, employment and consumer confidence — and how real estate should position for continued uncertainty heading into the new year.",
+      "source": "RISMedia",
+      "url": "https://www.rismedia.com/2026/12/14/economic-outlook-2027-potential-paths-economy-how-prepare/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
-      "thumbnailKind": "house"
+      "thumbnailKind": "house",
+      "imageUrl": "https://www.rismedia.com/wp-content/uploads/2026/12/RERNY27_DrLisaSturtevant.jpg"
     },
     {
       "id": "story-canadian_real_estate-1",
       "category": "Real Estate",
-      "headline": "Credit-score rule shift lands harder on FHA than the market expects",
-      "summary": "FHA will allow Classic FICO, VantageScore 4.0 or 10T from January 2027 while FHFA targets broad 10T use by September 2028 — a scoring transition with real implications for who qualifies and how brokerages advise first-time buyers.",
-      "source": "HousingWire",
-      "url": "https://www.housingwire.com/articles/fha-credit-score-shift/",
+      "headline": "Storeys launches 'Off-Site,' a Whistler leadership retreat for industry executives",
+      "summary": "The company behind Storeys launched Off-Site, a Whistler getaway where real estate and industrial leaders tackle rebrand, acquisition and strategy decisions away from the office — a BC-based signal of where industry networking is heading.",
+      "source": "Storeys",
+      "url": "https://storeys.com/off-site-leadership-retreat-whistler/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "house",
-      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/Featured-image-fha-credit-score-shift.png"
+      "imageUrl": "https://storeys.com/media-library/off-site.png?id=68903123&width=980"
+    },
+    {
+      "id": "story-kamloops_sun_peaks-0",
+      "category": "Local News",
+      "headline": "Documents show former SD73 superintendent paid $93K last fiscal year",
+      "summary": "Newly released documents show former Kamloops-Thompson (SD73) superintendent Dr. Rhonda Nixon was paid $93,000 in the last fiscal year — a public-compensation disclosure now circulating locally.",
+      "source": "CFJC Today Kamloops",
+      "url": "http://cfjctoday.com/2026/12/14/documents-show-former-sd73-superintendent-paid-93k-in-last-fiscal-year/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "mountains",
+      "imageUrl": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/2311/files/2026/12/a1a0a6f3-8cba-47f2-89a8-bf962ef5b42a-2.jpg"
+    },
+    {
+      "id": "story-kamloops_sun_peaks-1",
+      "category": "Local News",
+      "headline": "Blazers sharpen in one-goal games ahead of Alberta road trip",
+      "summary": "The Kamloops Blazers, finding their edge in tight one-goal contests, head to Alberta before the WHL holiday break.",
+      "source": "CFJC Today Kamloops",
+      "url": "http://cfjctoday.com/2026/12/14/blazers-sharpening-mettle-in-one-goal-games-head-to-alberta-before-holiday-break/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "mountains",
+      "imageUrl": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/2311/files/2026/12/5e8c9b44-7d85-4f56-88b3-5f24417fe1b4.jpg"
     },
     {
       "id": "story-global_business_tech-0",
       "category": "Global",
-      "headline": "BP agrees $3.6bn deal to exit the North Sea after 60 years",
-      "summary": "BP is selling out of the North Sea after six decades, reigniting debate over Britain's energy strategy and the future of its oil and gas industry — a marker of how fast legacy energy portfolios are being reshaped.",
+      "headline": "UK pay growth fails to beat inflation for first time in over three years",
+      "summary": "Growth in UK regular earnings slowed to 3.4% in the three months to October and, adjusted for inflation, was flat — the first time real pay hasn't risen in more than three years, a signal of cooling in a major economy.",
       "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "globe",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40d6/live/30546d40-f75b-11f1-b627-5d0a472f14c5.jpg"
-    },
-    {
-      "id": "story-global_business_tech-1",
-      "category": "Global",
-      "headline": "Carney holds bilaterals at G20 Miami — but no sit-down with Trump",
-      "summary": "An update on last week's G20 coverage: Carney secured one-on-one meetings with several world leaders on day one in Miami, but notably not with Trump, as U.S. trade tensions continue to shadow the AI-focused summit.",
-      "source": "CFJC Today Kamloops",
-      "url": "https://cfjctoday.com/2026/12/14/carney-has-one-on-one-time-with-several-world-leaders-at-g20-but-not-with-trump/",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "globe",
-      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2Fd200451e-d61b-45e4-824e-c138425153f6%2F95cf525ea35ad68a8cb06d2f9d82363699328aece04842c42b88284bdbb68b51.jpg"
-    },
-    {
-      "id": "story-global_business_tech-2",
-      "category": "Global",
-      "headline": "Israel's new government approves official inquiry into Oct. 7 security failures",
-      "summary": "Israel's cabinet unanimously approved a state commission of inquiry into the security and intelligence failures surrounding the Oct. 7, 2023 Hamas-led attacks — a significant accountability step with regional political weight.",
-      "source": "CFJC Today Kamloops",
-      "url": "https://cfjctoday.com/2026/12/14/israels-new-government-approves-official-inquiry-into-security-failures-around-the-oct-7-attacks/",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "globe",
-      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F59c2998b-72f0-44c3-921b-d982c9c445f6%2F33f4b35db8e9f258fa4bf1974ac8234b5bf7ec17396a01335b86936ea1ead968.jpg"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5d0/live/07b2a940-f7d5-11f1-b390-bfacab8ed0b3.jpg"
     },
     {
       "id": "story-longevity-0",
       "category": "Longevity",
-      "headline": "STAT investigation: Monster fought a teen's cardiac-injury suit with studies it secretly funded",
-      "summary": "STAT reports the maker of Monster energy drinks defended an injury trial — brought after a teen's heart stopped following years of consumption — using cardiovascular-safety studies funded through a shell company, a cautionary tale on industry-sponsored evidence.",
-      "source": "STAT News",
-      "url": "https://www.statnews.com/2026/12/14/monster-energy-drink-injury-lawsuit-funded-studies/?utm_campaign=rss",
+      "headline": "Nature Medicine: CRISPR therapy delivers durable results in blood disorders",
+      "summary": "Nature Medicine, two phase-3 final analyses: CRISPR gene therapy exa-cel achieved transfusion independence in 56 transfusion-dependent β-thalassemia patients (up to 7.4 years follow-up) and freedom from vaso-occlusive events in 46 severe sickle cell patients (up to 7 years), both with positive safety profiles.",
+      "source": "Nature Medicine",
+      "url": "https://www.nature.com/articles/s41591-026-04801-z",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
-      "thumbnailKind": "leaf",
-      "imageUrl": "https://www.statnews.com/wp-content/uploads/2026/12/260412-Energy-Drinks-07-JJ-645x645.jpg"
+      "thumbnailKind": "leaf"
     }
   ],
   "audioChapters": [
     {
       "id": "c1",
-      "title": "AI & Tech",
-      "category": "AI & Tech",
-      "duration": "3:17",
-      "startSeconds": 15
+      "title": "Watchlist",
+      "category": "Watchlist",
+      "duration": "1:27",
+      "startSeconds": 22
     },
     {
       "id": "c2",
-      "title": "Higher Education",
-      "category": "Higher Ed",
-      "duration": "3:15",
-      "startSeconds": 212
+      "title": "AI & Tech",
+      "category": "AI & Tech",
+      "duration": "2:37",
+      "startSeconds": 109
     },
     {
       "id": "c3",
       "title": "Marketing & Business",
       "category": "Marketing",
-      "duration": "1:41",
-      "startSeconds": 407
+      "duration": "2:05",
+      "startSeconds": 267
     },
     {
       "id": "c4",
-      "title": "Real Estate & AirBnB",
-      "category": "Real Estate",
-      "duration": "1:37",
-      "startSeconds": 509
+      "title": "Higher Education",
+      "category": "Higher Ed",
+      "duration": "2:48",
+      "startSeconds": 392
     },
     {
       "id": "c5",
-      "title": "Global News",
-      "category": "Global",
-      "duration": "1:27",
-      "startSeconds": 606
+      "title": "Real Estate & AirBnB",
+      "category": "Real Estate",
+      "duration": "1:28",
+      "startSeconds": 560
     },
     {
       "id": "c6",
-      "title": "Watchlist",
-      "category": "Watchlist",
-      "duration": "0:34",
-      "startSeconds": 693
+      "title": "Local News",
+      "category": "Local News",
+      "duration": "0:50",
+      "startSeconds": 648
     },
     {
       "id": "c7",
+      "title": "Global News",
+      "category": "Global",
+      "duration": "0:48",
+      "startSeconds": 698
+    },
+    {
+      "id": "c8",
       "title": "Longevity",
       "category": "Longevity",
-      "duration": "0:54",
-      "startSeconds": 728
+      "duration": "1:02",
+      "startSeconds": 746
     }
   ],
   "upNext": {
     "id": "story-ai-0",
     "category": "AI & Tech",
-    "headline": "Federal departments expand AI into contraband detection and disability application reviews",
-    "summary": "Ottawa confirmed it is now using AI across functions including flagging contraband and reviewing disability applications — high-stakes, rights-adjacent decisions running on automated systems with limited public visibility into oversight.",
-    "source": "CFJC Today Kamloops",
-    "url": "https://cfjctoday.com/2026/12/14/federal-departments-now-using-ai-to-find-contraband-review-disability-applications/",
+    "headline": "Industry essay: don't outsource strategic judgment to AI",
+    "summary": "A marketing-trade essay argues that reflexively handing judgment to AI erodes original thinking — a timely caution for teams automating strategy, not just production, and a clean echo of the 'AI won't make the decisions for you' theme.",
+    "source": "Campaign Middle East",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10akpZUTQ2cFlTajMwUGs3SWJIS1N2SUlZUVhTVlBTWlpnMFl6UEpxa3p1dGtndjBDR29YN19LTzRUc2lPdzE3OXE0cVdFbGR3ZmxfVUlOTTI3SDZpRFdLcE1BRW1CUy11YzZfNw?oc=5",
     "readingTime": "2 min read",
     "audioSegmentLength": "—",
     "thumbnailKind": "chip",
-    "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F1d938acb-e8a2-4324-892a-97c549a67916%2F62951d75e415f8f6c100c4fe3982088cd67df015f16b478cf2b32636b75404e4.jpg",
-    "contentAngle": "Public-institution AI governance: when a public body automates benefit-eligibility decisions, the audit question isn't 'does it work' but 'can a FIPPA request reconstruct how it decided' — a governance-checklist post."
+    "contentAngle": "AI in marketing operations: the contrarian 'keep judgment human' post — where automating strategy (not just production) quietly degrades a brand's decisions."
   },
   "mainStory": {
     "id": "story-watchlist-0",
     "category": "Watchlist",
-    "headline": "Design builder named for Saskatchewan Polytechnic's new Skilled Trades and Technology building",
-    "summary": "An update on last week's Sask Polytech construction news: Education News Canada reports the design builder for the new Skilled Trades and Technology Building has been selected, advancing the Saskatoon campus program.",
+    "headline": "Kwantlen Polytechnic names Dr. Christine Watson as next President and Vice-Chancellor",
+    "summary": "KPU appointed Dr. Christine Watson, currently a senior leader at RRC Polytech in Manitoba, as its incoming President and Vice-Chancellor — a top-of-house transition that typically resets an institution's brand, enrollment strategy and governance priorities.",
     "source": "Education News Canada",
-    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNUG9QR0tPb0lyZkZSQWs3OFVPZUpGUUtrbWhyUEFhRnQxV0xaMlpvZDNUUU56c1JOWHVMN1preHZVUFhwMDZIZVhtWVJQTW0tTmxiZjJrOWJCOFJfLVp0aUhDOEo3d1VncEdwTEg3azc4cVBaMEF5X0gxeWp1bGRwZm5UYjRHai1TYTE2amxGWk4yVk92bThPaDkxWUhGN19qWEhxZzNHTVZtV2ZmRlZUbEQwOUYxMDQ3NUpmU2FfbDA2UjRBNElhVFhYN0NZZ3BfMFkwTXlQTGxQWTVqc2Q2QnY0VHVYcmhMNzFNZUp5dUFSYkozU05xNWRlRnpfc1oxVW0zTjNOQUtWNXM0RTNkaHZSako?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRXlESl92SjBCVnBybmFvNUhWRWVPd0tuSW0zN3BSZXA1QmJwbC1UUUxkaURZYzA0NkNnNkpjZTFPUnd5ckFzX1Y0cmdGdERSdHBWbGNyRzhkamt6QW1nd2RoM2ZVVDdjeWNDSmJZWkdDMGJXSExUYWhSdnY1THZpWkVjeDFMMHYxSVNyTjlQTmRwNjl6VDlZclVwUW9aNmdxT2lXd1JPMnItcFJUNGhwWS1SNFh2TzFsb1pKMGxOSTA3M0VwSXYzazNmQlhjRHRfZGc1Qm4xaEd4bHV2WVlpbA?oc=5",
     "readingTime": "2 min read",
     "audioSegmentLength": "—",
     "thumbnailKind": "bars"
   },
-  "heroImageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F1d938acb-e8a2-4324-892a-97c549a67916%2F62951d75e415f8f6c100c4fe3982088cd67df015f16b478cf2b32636b75404e4.jpg"
+  "heroImageUrl": "https://techcrunch.com/wp-content/uploads/2025/09/GettyImages-2234339951.jpg?resize=1200,800"
 }
