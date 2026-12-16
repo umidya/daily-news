@@ -1,0 +1,315 @@
+{
+  "schemaVersion": 2,
+  "date": "Wednesday, December 16, 2026",
+  "dateIso": "2026-12-16",
+  "greeting": "Good morning, Midya",
+  "totalDuration": "13:37",
+  "currentTime": "0:00",
+  "remaining": "13 min total",
+  "hookCopy": "Good morning, Midya.",
+  "digestIntro": "The headline today is data: IRCC's October file is out, and the January-to-October picture is now firm enough to build a point of view on. Post-secondary study-permit holders are down more than twelve per cent year-to-date, Ontario is absorbing the deepest cut, and Alberta is quietly moving the other way — that divergence is the story a BC-based enrolment advisor can own this week before the sector catches up. Alongside it, two of your lanes are converging in the AI coverage: autonomous campaign systems are forcing a redefinition of what a CMO actually leads, and a new encryption-vendor weakness is exactly the kind of supply-chain governance gap your public-institution lens is built to flag.",
+  "digestReadingTime": "8 min read",
+  "whyItMatters": "The headline today is data: IRCC's October file is out, and the January-to-October picture is now firm enough to build a point of view on. Post-secondary study-permit holders are down more than twelve per cent year-to-date, Ontario is absorbing the deepest cut, and Alberta is quietly moving the other way — that divergence is the story a BC-based enrolment advisor can own this week before the sector catches up. Alongside it, two of your lanes are converging in the AI coverage: autonomous campaign systems are forcing a redefinition of what a CMO actually leads, and a new encryption-vendor weakness is exactly the kind of supply-chain governance gap your public-institution lens is built to flag. The real-estate thread is practical — mortgage platforms opening to clients' own AI tools is the brokerage-operations future in miniature. Watch the international comparison too: the UK, US and Australia are all tightening or stumbling at once, which reshapes where Canada sits in the global student market. Move on the enrolment data today; it's the most ownable asset in this briefing.",
+  "audioUrl": "https://umidya.github.io/daily-news/audio/2026-12-16.mp3",
+  "audioDurationSeconds": 817,
+  "audioScript": "Good morning, Midya. It's Wednesday, December sixteenth, twenty twenty-six. New enrolment data landed overnight, and it's the most useful thing in this briefing — so let's start there.\n\nNew enrolment data is out this morning. IRCC posted its October file, which means the January-through-October picture for twenty twenty-six is now solid enough to build a real point of view on — and this is exactly the kind of release you want to be first to read properly.\n\nLet me walk you through it slowly. Across all study levels, Canada had about two hundred ninety-six thousand study-permit holders take effect in the first ten months of the year. Last year, over the same ten months, that number was about three hundred twenty-six thousand. So we're down about nine per cent year to date. That's the headline number, but the more important one for your work sits underneath it.\n\nPost-secondary specifically — the population that matters most for the colleges and universities you track — came in at about one hundred eighty-two thousand, down from about two hundred eight thousand last year. That's a drop of roughly twelve and a half per cent. Meanwhile the secondary-or-less group, the K-to-twelve students, barely moved — about a hundred two thousand, essentially flat, up two-tenths of a per cent. So the entire contraction is landing on the post-secondary side. The cap and the policy tightening are doing precisely what they were designed to do, and the school-age segment is riding it out untouched.\n\nNow the part worth really sitting with — the provincial split, because the national average hides a story. Ontario's post-secondary count fell to about seventy-eight thousand from about ninety-six thousand. That's down almost nineteen per cent — nearly one in five, gone. British Columbia fell to about thirty-five thousand from about forty thousand, down roughly twelve per cent. Quebec held up comparatively well, down just over five per cent to about thirty-three thousand. And then Alberta — Alberta went the other way. Alberta rose to about fourteen thousand seven hundred from about fourteen thousand, up nearly five per cent. In a year when the national number dropped, Alberta grew.\n\nThat divergence is the story. Ontario is absorbing the overwhelming share of the national contraction. BC is sitting right in the middle — real pain, but nothing like Ontario. And Alberta is quietly gaining ground. For an enrolment or marketing leader, that reframes the whole conversation. The question isn't \"how bad is the decline\" — it's \"where is the decline, and where is it not.\" If you're advising a BC institution, you're not in Ontario's free-fall, and you can defend that in a board room with these numbers. If you're thinking about where the market is actually moving, Alberta is the signal nobody's talking about yet.\n\nA few caveats to keep you honest, because they travel with the numbers. These count study-permit holders in the month their permit took effect — not approvals, not arrivals, not new permits. Province means intended destination. The figures are sums of IRCC's rounded monthly cells, so every one is approximate — that's why I keep saying \"about.\" And IRCC revises earlier months whenever it posts a new one, so treat these as current, not final. One more: the single month of October, taken alone, looks catastrophic — all levels down about thirty-two per cent, post-secondary down almost thirty-nine per cent year-over-year. Don't lead with that. A single month misleads. The year-to-date is the reliable read; October is just context.\n\nThere's a content asset sitting right here for you. A clean, data-led post dissecting the provincial divergence — why Alberta grew while Ontario cratered, and what that means for where institutions defend recruitment spend in twenty twenty-seven — would land before the sector consensus forms. You'd be the person who read the October file the week it dropped. That's the positioning.\n\nTwo stories reinforce this. Daily Hive is running the arrivals version of the same contraction — a different lens, counting actual arrivals rather than permit holders — and it shows new student arrivals down sixty-seven per cent and new temporary foreign workers down fifty-six per cent against twenty twenty-four, roughly a sixty per cent drop overall. Different unit, same direction, and it underlines the scale: this is a two-year reset reshaping housing and labour markets, not a blip.\n\nAnd it's not just Canada. The UK lost nearly twenty-seven thousand international students in twenty twenty-five/twenty-six, driven by a ten per cent drop in new postgraduate entrants — their third straight year of decline. The US State Department, meanwhile, is warning study-visa applicants to apply early because of new vetting delays ordered by the Trump administration. When the UK, the US and Australia are all tightening or stumbling at the same moment, Canada's relative position shifts under our feet. The global demand reset is structural, and the competitive map for twenty twenty-seven recruitment is genuinely in flux. That's worth watching closely as you advise on where to point the limited dollars.\n\nOn to AI, where two of your lanes are converging. The sharpest piece today is from CMSWire, and it asks a question you should own: when autonomous systems run the campaign, what does the CMO actually lead? The argument is that agentic, self-running campaign systems are hollowing out the traditional execution role of marketing leadership — the budget allocation, the channel mix, the optimization — and pushing the role toward judgment, brand stewardship, and governance. This is the clearest articulation yet of the thing senior marketers will wrestle with all of next year, and it's squarely in your AI-in-marketing-operations lane.\n\nHere's the POV I'd hand you on it. The reflex take is \"CMOs become strategists, not operators.\" That's true but soft. The sharper, more defensible position is that the CMO's job becomes governance — defining the guardrails the autonomous system runs inside, the brand-safety constraints, the escalation thresholds, the human-in-the-loop checkpoints. When the machine can execute, the scarce skill is deciding what it's allowed to do and verifying what it did. That's a post worth writing: what human oversight of an autonomous campaign should actually look like, as a checklist, not a vibe. It bridges your marketing lane and your governance lane in one move.\n\nSecond, from Axios, a governance story with teeth. New research found that ninety-four per cent of nearly seventeen hundred companies relied on at least one software vendor whose servers don't yet support AI-resistant encryption standards. The point is the supply chain: most large institutions have hardened their own systems after the NSA and the big AI labs flagged encryption weaknesses, but their vendors haven't — so the weak link is one layer removed, in the software you buy, not the software you build. For your public-institution governance lens, this is directly on point. When you advise a university or a public body on AI tooling and data residency, the vendor's cryptographic posture belongs on the due-diligence checklist. Most procurement processes don't ask about it yet. That's a gap you can name.\n\nAnd a quick third signal: Senator Mark Warner is planning a sixty-day AI sprint when he takes over the Senate Intelligence Committee in January, focused on how AI reshapes intelligence collection, analysis, and cyber defence. On its own it's US politics, but the throughline matters — governance momentum is building, and that eventually flows into the compliance and vendor expectations your public-sector clients will face. Keep it in your peripheral vision.\n\nMarketing and business now. Mi3 out of Australia published its top twenty-five marketing stories of twenty twenty-six, and the threads they pull are the ones defining the year: a looming privacy threat, ad-industry redundancies rippling through, AI upending brand discovery, and a stubborn gap between media efficiency gains and actual proven effectiveness. That brand-discovery disruption is the one that touches your AI Search Readiness work directly — when AI is reshaping how people discover brands in the first place, the old discovery funnel and the old measurement both wobble. It's a good year-end read to steal framing from.\n\nGeneral Mills named a new CMO — company veteran Ben Irby — and tasked him with advancing influencer marketing, retail media, and data. The interesting thing isn't the person, it's the mandate: even a legacy cereal maker is reorganizing its marketing leadership around creator ecosystems and data rather than classic brand advertising. The lines between culture and commerce keep blurring, and the org charts are following.\n\nAnd a small but telling one from Axios: holiday bonuses are shrinking. Glassdoor data shows mentions of holiday bonuses down sharply this year — a marker of a softer job market, weaker worker leverage, and a year of AI-driven anxiety about roles. For you, running a consulting practice, it's a read on employer confidence heading into twenty twenty-seven: companies are tightening the discretionary stuff, which usually means they're also scrutinizing every outside dollar harder. Price and position accordingly.\n\nReal estate. The story I'd flag is from HousingWire: ICE is opening its mortgage platforms — Encompass and MSP — to let a select group of lenders plug in their own AI tools, in a limited release, with servicing partners sought next. This is the AI-in-real-estate-operations future in miniature. The core infrastructure that brokerages and lenders run on is becoming AI-extensible — you'll bring your own models and connect them into the system of record. For your real-estate lane, that's the pattern to watch: not AI as a bolt-on chatbot, but AI woven into the operational backbone. When the platforms become extensible, the competitive edge shifts to which shop builds the smartest connectors. It's US mortgage tech for now, but the architecture tells you where brokerage ops are heading.\n\nAnd a grounding note from the same outlet: HousingWire's President's Club recap found the top-performing originators emphasized database calls and partner relationships over rate forecasts and inventory headlines. In a soft market, pipeline discipline beats market-timing — a durable reminder that even as the tooling gets more sophisticated, the fundamentals of relationship-driven production don't change.\n\nA few things from the wider world you should have in view. US envoys Steve Witkoff and Jared Kushner arrived in Belarus to witness the final stage of a major Russia-Ukraine prisoner exchange — a notable marker in the ongoing US-brokered diplomacy, and worth tracking as a signal of where that process stands.\n\nCloser to home for Canadian business: Singapore's Prime Minister Lawrence Wong is in Ottawa on an official visit, with trade at the centre. It's part of Canada's deliberate push to deepen Indo-Pacific ties and diversify away from over-reliance on the US market — a strategic direction that matters for any Canadian business thinking about where growth comes from over the next few years.\n\nAnd one worth a longer thought: Axios reports that the \"beat China at all costs\" doctrine in AI is starting to crack. Evidence of a widening and more durable US lead is challenging the long-held belief that competing with China justifies accelerating without regard for safety. If that reframing holds, it opens political space for restraint and governance arguments that were previously dismissed as naive. For anyone whose work touches AI policy and public-institution governance, that's a meaningful shift in the underlying narrative — the safety case gets easier to make when the race argument weakens.\n\nFinally, one that sits at the intersection of family and your governance interests. Canada's chief public health officer is raising concerns about young people turning to AI chatbots for mental health support. The framing is balanced — there are genuine benefits in accessibility, but also real risks when a chatbot becomes a teenager's default emotional outlet without any clinical oversight. It's a family-relevant story if you have young people in your orbit, and it's also a governance story: it's the same core question you work on professionally — what guardrails belong around AI when it's deployed into sensitive, high-stakes human contexts — just showing up in a different setting. Worth a read for both reasons.\n\nThat's your Wednesday, Midya. If you do one thing today, pull the IRCC October file and draft the provincial-divergence post — Alberta up, Ontario down nearly nineteen per cent, BC in the middle — because that asset has a short shelf life and you're positioned to be first. The AI thread is handing you two clean POV pieces this week: the CMO-as-governance angle and the vendor-encryption gap, both of which sit right where your lanes cross. And keep half an eye on the global student picture — when the UK, US and Australia all stumble at once, Canada's relative story gets more interesting, and that's a conversation worth being ready for. Talk tomorrow.",
+  "topStories": [
+    {
+      "id": "story-intl_students_canada-0",
+      "category": "Higher Ed",
+      "headline": "Enrolment Data Watch: post-secondary study-permit holders down 12.4% year-to-date to about 181,900",
+      "summary": "About 181,900 post-secondary study-permit holders took effect across Canada in January through October 2026, down 12.4% from about 207,600 in the same ten months of 2025. The figures come from IRCC's monthly open-data file; across all study levels the national count was about 296,400 versus about 326,400 (-9.2%), while secondary-or-less held flat at about 102,000 (+0.2%). The provincial split is where it gets interesting: Ontario post-secondary fell to about 77,700 from about 95,800 (-18.9%), British Columbia to about 35,400 from about 40,300 (-12.2%), and Quebec to about 33,200 from about 35,000 (-5.3%) — but Alberta rose to about 14,740 from about 14,080 (+4.7%). October alone looks brutal, with all levels down about 31.9%, but a single month misleads and the unit counts permit holders in the month their permit took effect, not approvals or arrivals. The read a marketing leader should take: the national decline is real but uneven — Ontario is carrying the lion's share of the contraction while Alberta grew against the trend, and BC sits squarely in the middle, which should shape where recruitment spend is defended versus reallocated.",
+      "source": "IRCC open data",
+      "url": "https://open.canada.ca/data/en/dataset/90115b00-f9b8-49e8-afa3-b4cff8facaee",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university",
+      "contentAngle": "AI in higher-ed enrollment: a data-led post dissecting the provincial divergence — why Alberta grew while Ontario absorbed the cut, and what it means for where institutions defend recruitment spend in 2027."
+    },
+    {
+      "id": "story-intl_students_canada-1",
+      "category": "Higher Ed",
+      "headline": "Canada records another steep fall in new student and worker arrivals",
+      "summary": "Daily Hive reports IRCC arrivals data showing new international student arrivals down 67% and new temporary foreign workers down 56% over January-October 2026 versus the same period in 2024 — a roughly 60% overall drop in new arrivals. This is the arrivals lens rather than the permit-holder count, but it reinforces the scale of the two-year contraction reshaping Canada's housing and labour markets.",
+      "source": "Daily Hive Vancouver",
+      "url": "https://dailyhive.com/vancouver/international-students-foreign-workers-decline-canada",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university",
+      "imageUrl": "https://images-dh-production-baselayer.dailyhive.com/uploads/2026/12/international-students-canada.jpg?format=auto"
+    },
+    {
+      "id": "story-intl_students_canada-2",
+      "category": "Higher Ed",
+      "headline": "UK international student numbers fall 27,000 as taught masters slump",
+      "summary": "UK universities lost 26,755 international students in 2025/26, driven by a 10% drop in new postgraduate entrants, extending a three-year decline. Canada's competitors are contracting in parallel — a useful signal that the global demand reset is structural, not just a Canadian policy artifact.",
+      "source": "The PIE News",
+      "url": "https://thepienews.com/taught-masters-slump-drives-27k-drop-in-uk-international-students/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university",
+      "imageUrl": "https://thepienews.com/wp-content/uploads/2026/12/iStock-1353372838.jpg"
+    }
+  ],
+  "digestStories": [
+    {
+      "id": "story-intl_students_canada-0",
+      "category": "Higher Ed",
+      "headline": "Enrolment Data Watch: post-secondary study-permit holders down 12.4% year-to-date to about 181,900",
+      "summary": "About 181,900 post-secondary study-permit holders took effect across Canada in January through October 2026, down 12.4% from about 207,600 in the same ten months of 2025. The figures come from IRCC's monthly open-data file; across all study levels the national count was about 296,400 versus about 326,400 (-9.2%), while secondary-or-less held flat at about 102,000 (+0.2%). The provincial split is where it gets interesting: Ontario post-secondary fell to about 77,700 from about 95,800 (-18.9%), British Columbia to about 35,400 from about 40,300 (-12.2%), and Quebec to about 33,200 from about 35,000 (-5.3%) — but Alberta rose to about 14,740 from about 14,080 (+4.7%). October alone looks brutal, with all levels down about 31.9%, but a single month misleads and the unit counts permit holders in the month their permit took effect, not approvals or arrivals. The read a marketing leader should take: the national decline is real but uneven — Ontario is carrying the lion's share of the contraction while Alberta grew against the trend, and BC sits squarely in the middle, which should shape where recruitment spend is defended versus reallocated.",
+      "source": "IRCC open data",
+      "url": "https://open.canada.ca/data/en/dataset/90115b00-f9b8-49e8-afa3-b4cff8facaee",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university",
+      "contentAngle": "AI in higher-ed enrollment: a data-led post dissecting the provincial divergence — why Alberta grew while Ontario absorbed the cut, and what it means for where institutions defend recruitment spend in 2027."
+    },
+    {
+      "id": "story-intl_students_canada-1",
+      "category": "Higher Ed",
+      "headline": "Canada records another steep fall in new student and worker arrivals",
+      "summary": "Daily Hive reports IRCC arrivals data showing new international student arrivals down 67% and new temporary foreign workers down 56% over January-October 2026 versus the same period in 2024 — a roughly 60% overall drop in new arrivals. This is the arrivals lens rather than the permit-holder count, but it reinforces the scale of the two-year contraction reshaping Canada's housing and labour markets.",
+      "source": "Daily Hive Vancouver",
+      "url": "https://dailyhive.com/vancouver/international-students-foreign-workers-decline-canada",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university",
+      "imageUrl": "https://images-dh-production-baselayer.dailyhive.com/uploads/2026/12/international-students-canada.jpg?format=auto"
+    },
+    {
+      "id": "story-intl_students_canada-2",
+      "category": "Higher Ed",
+      "headline": "UK international student numbers fall 27,000 as taught masters slump",
+      "summary": "UK universities lost 26,755 international students in 2025/26, driven by a 10% drop in new postgraduate entrants, extending a three-year decline. Canada's competitors are contracting in parallel — a useful signal that the global demand reset is structural, not just a Canadian policy artifact.",
+      "source": "The PIE News",
+      "url": "https://thepienews.com/taught-masters-slump-drives-27k-drop-in-uk-international-students/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university",
+      "imageUrl": "https://thepienews.com/wp-content/uploads/2026/12/iStock-1353372838.jpg"
+    },
+    {
+      "id": "story-intl_students_canada-3",
+      "category": "Higher Ed",
+      "headline": "US warns of longer student visa processing after new vetting order",
+      "summary": "The US State Department is urging study-visa applicants to apply early amid expected delays from additional vetting ordered by President Trump. With the UK, US and Australia all tightening at once, Canada's relative positioning in the 2027 recruitment cycle is in flux.",
+      "source": "The PIE News",
+      "url": "https://thepienews.com/us-state-department-warns-of-longer-visa-processing-times/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university",
+      "imageUrl": "https://thepienews.com/wp-content/uploads/2026/12/iStock-2235412852.jpg"
+    },
+    {
+      "id": "story-ai-0",
+      "category": "AI & Tech",
+      "headline": "When autonomous systems run the campaign, what does the CMO actually lead?",
+      "summary": "CMSWire examines how agentic, self-running campaign systems are hollowing out the traditional execution role of marketing leadership and forcing a redefinition toward judgment, brand stewardship and governance. It's the cleanest articulation yet of the question senior marketers will face in 2027.",
+      "source": "CMSWire",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdUVRT1drbnlPQ1VydGVCdHIwYzQ2WUhYVFJqNms3TVBFOWQyZFBxcXRQM1hpYWR2YjZnbTBxb3BxUlQ5enRPZzlGbjB4RklMRTNMVlJyRzFFRnJsdHRqQ2ZPMUlLdTIwMEV3Y2xfUjBtd3loWkN2dl9sODNPN3hsRE9jS3h1R2JwblVFa3dNWlkwT0RNUEE?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "contentAngle": "AI in marketing operations: the CMO's role shifts from campaign executor to governance-and-judgment lead — a POV piece on what human oversight of autonomous campaigns should actually look like."
+    },
+    {
+      "id": "story-ai-1",
+      "category": "AI & Tech",
+      "headline": "The hidden weak link in AI-era encryption: your software vendors",
+      "summary": "New research shared with Axios found 94% of 1,669 companies relied on at least one vendor whose servers don't yet support AI-resistant encryption standards — a supply-chain gap even as most large institutions have hardened their own systems.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/16/ai-encryption-weak-link-software-vendors",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://images.axios.com/w7QhQjjGE2ft1OJvI9eois9OF9M=/320x320/smart/2023/06/02/000242-1685664162350.jpg"
+    },
+    {
+      "id": "story-ai-2",
+      "category": "AI & Tech",
+      "headline": "Senator Warner plans a 60-day 'AI sprint' as new Senate Intel chair",
+      "summary": "Mark Warner will make AI central to the Senate Intelligence Committee, launching a January sprint on how AI reshapes collection, analysis and cyber defence. A signal that US AI governance momentum is building into 2027, with downstream effects on vendor compliance expectations.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/16/mark-warner-senate-intelligence-ai-review-41",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://images.axios.com/PT-3gf2Ykl1z4mCxLZXFO9Yh8XI=/312x0:1392x1080/320x320/2026/03/25/1774463908500.png"
+    },
+    {
+      "id": "story-marketing-0",
+      "category": "Marketing",
+      "headline": "Mi3's top 25 marketing stories of 2026: AI disrupts brand discovery",
+      "summary": "Mi3's year-end roundup flags the defining threads of 2026 — looming privacy threats, ad-industry redundancies, AI upending brand discovery, and a persistent gap between media efficiency gains and proven effectiveness. The brand-discovery disruption is the thread that most directly touches generative-search visibility.",
+      "source": "Mi-3.com.au",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KNHdLWkd2UUlSNWNkVDRQRnNGVTh6TDlBQXlDb0l3cUxnUjhIZzBOYmZiaE84MVNBaTRfcC1CRERoSU53Q3VsZFRfSnRwNU0xdDQ5YVY2SEVMSHFVOHRJREhOcjdiNlljUmpUNDVPelZabGhNbVgxXw?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "megaphone"
+    },
+    {
+      "id": "story-marketing-1",
+      "category": "Marketing",
+      "headline": "General Mills names new CMO as culture and commerce blur",
+      "summary": "Company veteran Ben Irby takes the CMO role, charged with advancing bets in influencer marketing, retail media and data. A reminder that even legacy CPG brands are reorganizing marketing leadership around data and creator ecosystems.",
+      "source": "Marketing Dive",
+      "url": "https://www.marketingdive.com/news/general-mills-names-new-cmo-as-lines-between-culture-commerce-blur/877335/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "megaphone"
+    },
+    {
+      "id": "story-marketing-2",
+      "category": "Marketing",
+      "headline": "Holiday bonuses shrink as the job market softens",
+      "summary": "Glassdoor data shows mentions of holiday bonuses down sharply this year, a marker of weaker worker leverage amid rising AI-driven anxiety. A small but telling read on employer confidence heading into 2027.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/16/holiday-bonus-christmas-pay",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "megaphone",
+      "imageUrl": "https://images.axios.com/-XGYrRspeRWD6UNaaVKTGKvFrng=/128x128/smart/2026/12/15/1797364705169.png"
+    },
+    {
+      "id": "story-canadian_real_estate-0",
+      "category": "Real Estate",
+      "headline": "ICE opens mortgage platforms to clients' own AI tools",
+      "summary": "ICE is letting a select group of lenders connect their own AI tools into its Encompass and MSP platforms in a limited release, with servicing partners sought next. A concrete look at how core brokerage and lending infrastructure is becoming AI-extensible.",
+      "source": "HousingWire",
+      "url": "https://www.housingwire.com/articles/ice-ai-connectors-encompass-msp/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "house",
+      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/ICE-e1797349999503.png"
+    },
+    {
+      "id": "story-canadian_real_estate-1",
+      "category": "Real Estate",
+      "headline": "Top originators: relationships beat rate forecasts",
+      "summary": "HousingWire's President's Club recap found the highest performers emphasized database calls and partner relationships over rate predictions and inventory headlines. A durable reminder that in a soft market, pipeline discipline outperforms market-timing.",
+      "source": "HousingWire",
+      "url": "https://www.housingwire.com/articles/presidents-club-mortgage-lessons/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "house",
+      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/Featured-image-presidents-club-mortgage-lessons.png"
+    },
+    {
+      "id": "story-global_business_tech-0",
+      "category": "Global",
+      "headline": "US envoys in Belarus for major Russia-Ukraine prisoner exchange",
+      "summary": "Steve Witkoff and Jared Kushner arrived in Belarus to witness the final stage of a large Russia-Ukraine prisoner swap, a notable diplomatic marker in the ongoing US-brokered process.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://cfjctoday.com/2026/12/16/witkoff-and-kushner-expected-in-belarus-for-final-stage-of-major-russia-ukraine-prisoner-exchange/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "globe",
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F0e035247-60de-4ad4-851b-e6f561aa675a%2F6555104684160a81f5ea476c755e7a9f57ac88cd1d54c131fad44b5618e30bfe.jpg"
+    },
+    {
+      "id": "story-global_business_tech-1",
+      "category": "Global",
+      "headline": "Singapore PM visits Ottawa to deepen Indo-Pacific trade ties",
+      "summary": "Prime Minister Lawrence Wong's official visit is part of Canada's push to build closer Indo-Pacific trade relationships — relevant context as Ottawa diversifies away from US dependence.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://cfjctoday.com/2026/12/16/singapores-prime-minister-expected-to-talk-trade-during-visit-to-canada/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "globe",
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2Fd68a9222-dfc7-4a49-a362-56d165070ec3%2F148d1828a11284c7515c6c870b1a77abf93a47c5aa3dba04a8a87e867c187971.jpg"
+    },
+    {
+      "id": "story-global_business_tech-2",
+      "category": "Global",
+      "headline": "The 'beat China' AI doctrine starts to crack as US lead widens",
+      "summary": "Axios reports growing evidence of a durable US AI lead is challenging the long-held belief that competing with China justifies acceleration at all costs — potentially opening space for safety and restraint arguments in policy debates.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/16/china-ai-race-superintelligence-safety",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "globe",
+      "imageUrl": "https://images.axios.com/Rpd3FJu8WM5AWV7i3vxMHepz0N8=/128x128/smart/2026/12/15/1797294548677.jpg"
+    },
+    {
+      "id": "story-misc-0",
+      "category": "Misc",
+      "headline": "Youth are turning to AI for mental health support — what parents should know",
+      "summary": "Canada's chief public health officer is warning about young people using AI chatbots for mental health support, citing both benefits and real risks. A family-relevant and governance-relevant story as AI becomes a default emotional outlet for teens.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://cfjctoday.com/2026/12/16/youth-are-turning-to-ai-for-mental-health-support-heres-what-parents-need-to-know/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "bars",
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2Fb90055e0-3262-4101-ab32-f75b6eb662d9%2F3fcd1a554febbf171a55b42794f01664f6d28beb26a67d1be1c236fec443f515.jpg"
+    }
+  ],
+  "audioChapters": [
+    {
+      "id": "c1",
+      "title": "Higher Education",
+      "category": "Higher Ed",
+      "duration": "5:07",
+      "startSeconds": 11
+    },
+    {
+      "id": "c2",
+      "title": "AI & Tech",
+      "category": "AI & Tech",
+      "duration": "2:40",
+      "startSeconds": 318
+    },
+    {
+      "id": "c3",
+      "title": "Marketing & Business",
+      "category": "Marketing",
+      "duration": "1:38",
+      "startSeconds": 478
+    },
+    {
+      "id": "c4",
+      "title": "Real Estate & AirBnB",
+      "category": "Real Estate",
+      "duration": "1:15",
+      "startSeconds": 576
+    },
+    {
+      "id": "c5",
+      "title": "Global News",
+      "category": "Global",
+      "duration": "1:22",
+      "startSeconds": 651
+    },
+    {
+      "id": "c6",
+      "title": "Misc",
+      "category": "Misc",
+      "duration": "0:45",
+      "startSeconds": 733
+    }
+  ],
+  "upNext": {
+    "id": "story-intl_students_canada-1",
+    "category": "Higher Ed",
+    "headline": "Canada records another steep fall in new student and worker arrivals",
+    "summary": "Daily Hive reports IRCC arrivals data showing new international student arrivals down 67% and new temporary foreign workers down 56% over January-October 2026 versus the same period in 2024 — a roughly 60% overall drop in new arrivals. This is the arrivals lens rather than the permit-holder count, but it reinforces the scale of the two-year contraction reshaping Canada's housing and labour markets.",
+    "source": "Daily Hive Vancouver",
+    "url": "https://dailyhive.com/vancouver/international-students-foreign-workers-decline-canada",
+    "readingTime": "2 min read",
+    "audioSegmentLength": "—",
+    "thumbnailKind": "university",
+    "imageUrl": "https://images-dh-production-baselayer.dailyhive.com/uploads/2026/12/international-students-canada.jpg?format=auto"
+  },
+  "mainStory": {
+    "id": "story-intl_students_canada-0",
+    "category": "Higher Ed",
+    "headline": "Enrolment Data Watch: post-secondary study-permit holders down 12.4% year-to-date to about 181,900",
+    "summary": "About 181,900 post-secondary study-permit holders took effect across Canada in January through October 2026, down 12.4% from about 207,600 in the same ten months of 2025. The figures come from IRCC's monthly open-data file; across all study levels the national count was about 296,400 versus about 326,400 (-9.2%), while secondary-or-less held flat at about 102,000 (+0.2%). The provincial split is where it gets interesting: Ontario post-secondary fell to about 77,700 from about 95,800 (-18.9%), British Columbia to about 35,400 from about 40,300 (-12.2%), and Quebec to about 33,200 from about 35,000 (-5.3%) — but Alberta rose to about 14,740 from about 14,080 (+4.7%). October alone looks brutal, with all levels down about 31.9%, but a single month misleads and the unit counts permit holders in the month their permit took effect, not approvals or arrivals. The read a marketing leader should take: the national decline is real but uneven — Ontario is carrying the lion's share of the contraction while Alberta grew against the trend, and BC sits squarely in the middle, which should shape where recruitment spend is defended versus reallocated.",
+    "source": "IRCC open data",
+    "url": "https://open.canada.ca/data/en/dataset/90115b00-f9b8-49e8-afa3-b4cff8facaee",
+    "readingTime": "2 min read",
+    "audioSegmentLength": "—",
+    "thumbnailKind": "university",
+    "contentAngle": "AI in higher-ed enrollment: a data-led post dissecting the provincial divergence — why Alberta grew while Ontario absorbed the cut, and what it means for where institutions defend recruitment spend in 2027."
+  },
+  "heroImageUrl": "https://images-dh-production-baselayer.dailyhive.com/uploads/2026/12/international-students-canada.jpg?format=auto"
+}
