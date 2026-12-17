@@ -12,19 +12,19 @@
       <link>https://umidya.github.io/daily-news</link>
     </image>
     <language>en-CA</language>
-    <lastBuildDate>Wed, 16 Dec 2026 11:36:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:36:35 +0000</lastBuildDate>
     <itunes:author>Daily News</itunes:author>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <item>
-      <title>Daily News for Wednesday, December 16, 2026</title>
-      <link>https://umidya.github.io/daily-news/digests/2026-12-16.html</link>
-      <description>The headline today is data: IRCC's October file is out, and the January-to-October picture is now firm enough to build a point of view on. Post-secondary study-permit holders are down more than twelve per cent year-to-date, Ontario is absorbing the deepest cut, and Alberta is qui...</description>
-      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-16.mp3</guid>
-      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-16.mp3" length="13083264" type="audio/mpeg"/>
-      <pubDate>Wed, 16 Dec 2026 14:00:00 +0000</pubDate>
+      <title>Daily News for Thursday, December 17, 2026</title>
+      <link>https://umidya.github.io/daily-news/digests/2026-12-17.html</link>
+      <description>Today's centre of gravity is data and discipline. Statistics Canada dropped a fresh persistence-and-graduation dataset covering 2011 to 2024 entry cohorts — the kind of release that lets an enrolment advisor talk about retention economics, not just the front-door numbers everyone...</description>
+      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-17.mp3</guid>
+      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-17.mp3" length="13034496" type="audio/mpeg"/>
+      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

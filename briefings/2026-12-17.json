@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 2,
+  "date": "Thursday, December 17, 2026",
+  "dateIso": "2026-12-17",
+  "greeting": "Good morning, Midya",
+  "totalDuration": "13:34",
+  "currentTime": "0:00",
+  "remaining": "13 min total",
+  "hookCopy": "Good morning, Midya.",
+  "digestIntro": "Today's centre of gravity is data and discipline. Statistics Canada dropped a fresh persistence-and-graduation dataset covering 2011 to 2024 entry cohorts — the kind of release that lets an enrolment advisor talk about retention economics, not just the front-door numbers everyone else obsesses over. Pair that with the India migration debate and another international-student fraud case, and the message to higher-ed clients is the same: the regulatory and reputational climate is tightening, so brand trust and clean recruitment pipelines are now competitive assets, not compliance chores.",
+  "digestReadingTime": "8 min read",
+  "whyItMatters": "Today's centre of gravity is data and discipline. Statistics Canada dropped a fresh persistence-and-graduation dataset covering 2011 to 2024 entry cohorts — the kind of release that lets an enrolment advisor talk about retention economics, not just the front-door numbers everyone else obsesses over. Pair that with the India migration debate and another international-student fraud case, and the message to higher-ed clients is the same: the regulatory and reputational climate is tightening, so brand trust and clean recruitment pipelines are now competitive assets, not compliance chores. On the AI front, the year-in-review charts and the fresh safety-standards allegations against OpenAI and Anthropic give you concrete governance material — exactly the FIPPA-and-data-residency conversation institutions keep deferring. And watch Rocket's LLM-content play: it's a real AI Search Readiness case study you can point clients to this week. Close to home, Sun Peaks is fully open ahead of the holiday rush and Kamloops council is again confronting its housing shortfall.",
+  "audioUrl": "https://umidya.github.io/daily-news/audio/2026-12-17.mp3",
+  "audioDurationSeconds": 814,
+  "audioScript": "Good morning, Midya. It's Thursday, December seventeenth, twenty twenty-six. Fresh enrolment data landed overnight, the AI labs are catching heat over their own safety records, and Sun Peaks just lit up every lift — here's what matters today.\n\nLet's start with higher education, because there's new data on the table and it's exactly the kind you like to get ahead of.\n\nStatistics Canada released fresh postsecondary pathway indicators yesterday, covering college and university students from the twenty-eleven through twenty-twenty-four entry cohorts. This isn't about who's walking in the front door — it's about who stays and who finishes. The release reports two things: persistence rates, meaning the share of students who stay enrolled from one academic year to the next, and graduation rates, the share who actually complete. And crucially, they've broken it out by credential, by field of study, by age group, by gender, and by student status in Canada — national, provincial, and territorial levels. It all comes out of the Postsecondary Student Information System, and they've shipped a technical guide plus two interactive dashboards that also carry enrolments, graduations, and tuition fees.\n\nNow, a word of caution: the summary release itself doesn't publish the headline percentages in plain text — those live in the tables and the dashboards. So if you want to quote a persistence rate or a graduation figure, you need to pull it directly from the source, and I'd do that before you build anything public on it. But here's the real value, and it's the part most people will miss. Everyone obsesses over applicant volume and front-door numbers — and after the last two years of federal caps, those numbers are brutal. Persistence and graduation data by field of study and student status is a completely different lever. It lets you talk to an enrolment client about retention economics and lifetime value by program, not just raw intake. Which program holds its students? Which credential type leaks them in year two? That's a far more defensible conversation to be having with a VP right now than chasing a shrinking applicant pool. There's a data-led post in this for enrolment and marketing leaders, and you'd be one of the few framing it around retention rather than recruitment.\n\nStaying with the file, the Globe and Mail ran an opinion piece this morning arguing Canada should cap the number of migrants coming in under the newly signed Canada–India talent agreement. We covered the India agreements earlier this week — this is the pushback forming around them. The through-line for your higher-ed clients is simple: the political mood has not softened. Every new bilateral deal now arrives with a chorus calling for limits attached. Institutions planning their international recruitment for twenty-twenty-seven should be building for a constrained, scrutinized environment, not a rebound.\n\nAnd reinforcing that reputational pressure — Toronto police charged six people in a vehicle-financing scam that recruited temporary foreign workers and international students as so-called straw buyers to fraudulently finance cars. Now, the students here are largely the ones being exploited, not the masterminds. But in the current climate, every headline that pairs the words \"international students\" with \"fraud\" adds friction to the whole sector's social licence. For institutions, this is a trust-and-brand issue: the schools that visibly protect and support their international students will stand apart from the ones treated as volume machines.\n\nNow to the organizations I track closely in your market, where there were a couple of quieter moves worth noting.\n\nThe University of Windsor is out with a feature on students turning coding skills into solutions for real-world problems. On its own it's a small story, but read it as positioning — it's part of a sustained workforce-relevance message coming out of Windsor. In an Ontario market fighting hard for domestic applicants after the international caps, \"our graduates can actually build things employers need\" is the differentiation play. Watch how consistently they hammer that theme; it tells you where their enrolment narrative is headed.\n\nAnd Saskatchewan Polytechnic has joined the Canadian Energy Workforce Consortium, alongside Humber Polytechnic. This is smart recruitment infrastructure dressed up as a partnership announcement. Aligning trades and technology programs directly with energy-sector labour demand gives them a clean, outcomes-based recruiting story — enrol here, there's a job waiting. For a polytechnic, that kind of demonstrable pipeline is worth more than any brand campaign. It's the same logic as the Windsor coding story: in a tighter market, proof of employability is the message that converts.\n\nOn the AI front, two stories today that both feed your governance thesis.\n\nFirst, MIT Technology Review published its year-end review — ten charts showing what actually changed in AI across twenty-twenty-six. Strip away the noise and the big structural finding is concentration: AI power consolidated further into a handful of countries and a handful of companies this year, even as China closed the gap faster than most expected. Keep this one bookmarked. When you're advising a public institution on AI procurement, the concentration story is the backdrop to every vendor conversation — you are not negotiating with a diverse, competitive market, you're negotiating with an oligopoly. That changes your leverage, your lock-in risk, and your data-residency exposure.\n\nWhich leads straight into the second story, and this one is genuinely useful ammunition. Former researchers from both OpenAI and Anthropic have filed sworn statements alleging the companies bent their own safety standards to stay competitive — that commercial pressure, employee financial incentives, and the arms race between labs undermined their ability to police themselves. Sit with what that means for your Public-Institution Governance Lens. When the vendors themselves, under oath, are described as cutting safety corners to win, the argument for independent guardrails stops being theoretical. This is the clearest possible case for why a public institution cannot outsource its AI governance to the model provider's good intentions. FIPPA compliance, BC data residency, a real vendor-risk audit — these aren't bureaucratic friction, they're the only backstop when the supplier's own incentives are pulling the other way. There's a strong thought-leadership piece in this: the model labs just told the world why you need a governance framework, so stop treating it as optional.\n\nOn the marketing side, there's a case study today that lands right in your AI Search Readiness wheelhouse.\n\nRocket — the mortgage company — had its CMO Jonathan Mildenhall explain why they built a podcast designed to serve both human consumers and large language models. Read that again: they are deliberately producing marketing content structured so that LLMs ingest and surface it, not just so people listen. This is the thing you've been telling clients is coming, now showing up as an actual budgeted strategy at a major brand. When a company starts creating content at scale specifically to be discoverable inside AI answers, that's the AI Search Readiness thesis made concrete. I'd use Rocket as your lead example this week — it's far more persuasive to a skeptical higher-ed or brokerage client to say \"here's what Rocket is already doing\" than to describe the shift in the abstract. The audit framework practically writes itself: is your content structured to be cited by an LLM, or is it invisible to the layer where discovery is moving?\n\nAnd a useful counterweight from Fast Company — a piece asking whether AI is making marketing faster at the cost of making brands less authentic. The argument is that the efficiency gains are real, but if everyone's generating content the same way, distinctiveness erodes and brands start to blur together. This is the tension to name explicitly when you're selling AI-in-marketing services, because it's the objection a thoughtful CMO will raise. Your answer — and it's a good one — is that AI should accelerate execution while a sharp human point of view protects the brand's edge. Speed without a distinctive voice just gets you to sameness faster.\n\nQuick note on real estate and rates. The Mortgage Bankers Association is now projecting thirty-year mortgage rates will stay above seven percent through twenty-twenty-seven, with serious delinquencies ticking up to one-point-six-oh percent in the third quarter. That's a US figure, but the direction of travel matters on both sides of the border: borrowing stays expensive, affordability stays pinched, and transaction volumes stay under pressure well into next year. For a brokerage, that's the planning assumption — not a spring rebound, but a prolonged grind where agent productivity and operational efficiency are what separate the firms that thrive from the ones that just survive. It's also, frankly, the environment where the AI-in-brokerage-operations argument gets easiest to make: when every deal is harder to close, anything that frees up an agent's time pays for itself.\n\nCloser to home now, and the headline is a good one. Sun Peaks has opened all thirteen lifts, well ahead of the holiday rush, thanks to fresh snow and cold temperatures. Strong early-season conditions for the village — good news if you're there, and good news for everyone whose season depends on a solid holiday window. The mountain's fully open before the crowds arrive, which is about the best setup you could ask for heading into the break.\n\nDown in Kamloops, city council is pressing staff for answers on why the city keeps falling short of its housing-construction goals. This is a recurring theme and worth tracking — it's a direct signal on local supply constraints. When a council publicly demands to know why targets keep getting missed, it usually means either the targets were unrealistic or the pipeline is genuinely stuck, and either way it tells you something about where the regional market is headed. For anyone watching Kamloops real estate, this is the kind of structural detail that matters more than any single listing.\n\nAnd a harder story: a Kamloops family is facing an uncertain Christmas after a fire gutted their North Shore townhouse. Community support efforts are underway. A reminder, at this time of year, of how quickly things can turn for a family — and of the resilience of a small community that rallies.\n\nTwo global threads worth your awareness as a senior leader.\n\nFirst, rare earths have suddenly become a top-table geopolitical issue. At this week's G20, alongside Ukraine and AI governance, leaders were talking about dysprosium — a lanthanide metal most people have never heard of. The reason is China's dominance over rare-earth supply, which are the critical inputs for AI hardware, clean-tech, and advanced manufacturing. The strategic point: the AI boom everyone's investing in runs on physical materials controlled largely by one country, and that chokepoint is now reshaping global supply-chain strategy. It's a useful reminder that the AI story isn't only about software and models — it's about who controls the dirt it's built from.\n\nSecond, and related, US Commerce Secretary Howard Lutnick faces a blockbuster Senate hearing today over Nvidia's chip sales, with Republicans — his own party — sharpening their knives and demanding answers under oath. This is the AI-chip export fight coming to a head in public. Who gets access to the most advanced chips, and on what terms, is one of the defining economic-security questions of the moment, and the fact that Lutnick won't get a friendly reception from his own side tells you how high the stakes have climbed.\n\nAnd one for the longevity file, from STAT News — a careful, skeptical piece that intersects your AI interest too. There's an AI tool for coronary artery disease, called FFR-CT, that promised to reduce unnecessary invasive cardiac procedures and cut healthcare costs. STAT went looking at what the real-world data actually shows versus the marketing promise. I flag it for two reasons. One, cardiometabolic screening is directly relevant to the kind of preventive health worth staying on top of. And two, it's a clean example of the gap between an AI tool's promised ROI and its measured clinical reality — the exact discipline you bring to AI claims in your own field. Worth a read on both counts.\n\nThat's your Thursday, Midya. If you do one thing today, pull the StatCan persistence and graduation numbers before anyone else frames them — retention economics is a conversation you can own while everyone else is still mourning the applicant decline. Keep the OpenAI and Anthropic safety allegations in your back pocket; they're the strongest argument you'll get all month for why governance can't be outsourced to the vendor. And enjoy the fact that the mountain is fully open before the rush — that's a good omen for the season. I'll be back tomorrow.",
+  "topStories": [
+    {
+      "id": "story-watchlist-0",
+      "category": "Watchlist",
+      "headline": "University of Windsor students turn coding skills into real-world solutions",
+      "summary": "The University of Windsor is spotlighting student projects applying coding to applied problems, part of a steady stream of workforce-relevance messaging from the institution as Ontario schools fight for domestic applicants.",
+      "source": "Education News Canada",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTkJQQzFFRm5EWTkxTWxLUDVlSHo4enlVSnJjQzRNaUZVNk1IRlJiM2Y5cXU3a3lCYUtsbWVkTVR5TE1hYTYtdXRvcklHQk1vS0FpSldzTHFXcUxTYjVKdUgyc2ZnOVBIVnM4cS13bjF4emJoNmNKeUFUbXYwS25aQThqTHU4ZlhTQk1xUUNDamhOaUdTdkppUmxfaGhtMFhQeFAxaVNYOFotX0t0d1Y5VVFxN2w5ZTZLQUplR3VHcktwUG51eVFEc193QjZTODYwVkVTRGZ3MGJ0ZHFYb2wtQUp5OFU?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "bars"
+    },
+    {
+      "id": "story-watchlist-1",
+      "category": "Watchlist",
+      "headline": "Saskatchewan Polytechnic joins Canadian Energy Workforce Consortium",
+      "summary": "Saskatchewan Polytechnic has joined a national energy-workforce consortium alongside Humber Polytechnic, positioning its trades and technology programs against labour-market demand — a recruitment story more than an academic one.",
+      "source": "Education News Canada",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNlNtbkdJbEY0UGpnRzIyc2JGYWVZdzdlUllNX0gwZk1iZl9qOHlkM0NNbE5GZzUyZTB4Wm9aaWdUUnVZTEwySGZjTFNKZENmR2tBM240dzZyTmJsTmY1T1h0dGNPbzRBWVc4Y1V3b01mOVcwVmZFMHFrdlU1WjRRNFpla19kYnJSRnNWeVpKV3JaZjZFeHcyMlNWejQ5SmNWaWhORHo2SldlbVpCeHJLMGdSSWs2MVFjLXR1OUhWY0NjdmdLa3VZTExOMS00OFdlNmtBR3k0dVFJUmQyM0piYQ?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "bars"
+    },
+    {
+      "id": "story-ai-0",
+      "category": "AI & Tech",
+      "headline": "Ten charts that show what actually changed in AI in 2026",
+      "summary": "MIT Technology Review's year-end data review tracks how AI power concentrated among a handful of countries and companies in 2026, with China rapidly closing the gap — a useful fact base for any AI-adoption conversation.",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600"
+    }
+  ],
+  "digestStories": [
+    {
+      "id": "story-watchlist-0",
+      "category": "Watchlist",
+      "headline": "University of Windsor students turn coding skills into real-world solutions",
+      "summary": "The University of Windsor is spotlighting student projects applying coding to applied problems, part of a steady stream of workforce-relevance messaging from the institution as Ontario schools fight for domestic applicants.",
+      "source": "Education News Canada",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTkJQQzFFRm5EWTkxTWxLUDVlSHo4enlVSnJjQzRNaUZVNk1IRlJiM2Y5cXU3a3lCYUtsbWVkTVR5TE1hYTYtdXRvcklHQk1vS0FpSldzTHFXcUxTYjVKdUgyc2ZnOVBIVnM4cS13bjF4emJoNmNKeUFUbXYwS25aQThqTHU4ZlhTQk1xUUNDamhOaUdTdkppUmxfaGhtMFhQeFAxaVNYOFotX0t0d1Y5VVFxN2w5ZTZLQUplR3VHcktwUG51eVFEc193QjZTODYwVkVTRGZ3MGJ0ZHFYb2wtQUp5OFU?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "bars"
+    },
+    {
+      "id": "story-watchlist-1",
+      "category": "Watchlist",
+      "headline": "Saskatchewan Polytechnic joins Canadian Energy Workforce Consortium",
+      "summary": "Saskatchewan Polytechnic has joined a national energy-workforce consortium alongside Humber Polytechnic, positioning its trades and technology programs against labour-market demand — a recruitment story more than an academic one.",
+      "source": "Education News Canada",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNlNtbkdJbEY0UGpnRzIyc2JGYWVZdzdlUllNX0gwZk1iZl9qOHlkM0NNbE5GZzUyZTB4Wm9aaWdUUnVZTEwySGZjTFNKZENmR2tBM240dzZyTmJsTmY1T1h0dGNPbzRBWVc4Y1V3b01mOVcwVmZFMHFrdlU1WjRRNFpla19kYnJSRnNWeVpKV3JaZjZFeHcyMlNWejQ5SmNWaWhORHo2SldlbVpCeHJLMGdSSWs2MVFjLXR1OUhWY0NjdmdLa3VZTExOMS00OFdlNmtBR3k0dVFJUmQyM0piYQ?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "bars"
+    },
+    {
+      "id": "story-ai-0",
+      "category": "AI & Tech",
+      "headline": "Ten charts that show what actually changed in AI in 2026",
+      "summary": "MIT Technology Review's year-end data review tracks how AI power concentrated among a handful of countries and companies in 2026, with China rapidly closing the gap — a useful fact base for any AI-adoption conversation.",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600"
+    },
+    {
+      "id": "story-ai-1",
+      "category": "AI & Tech",
+      "headline": "Former OpenAI and Anthropic researchers allege safety standards were bent to stay competitive",
+      "summary": "Sworn statements from ex-researchers claim commercial pressure and financial incentives undermined the two labs' ability to police their own safety practices — direct ammunition for governance-first AI procurement arguments.",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021",
+      "contentAngle": "Public-institution AI governance: when the model vendors themselves cut safety corners under competitive pressure, the case for FIPPA/data-residency guardrails and a vendor-risk audit writes itself."
+    },
+    {
+      "id": "story-marketing-0",
+      "category": "Marketing",
+      "headline": "Why Rocket built a podcast to serve both consumers and LLMs",
+      "summary": "Rocket CMO Jonathan Mildenhall explains the mortgage firm is producing marketing content at scale designed to feed large language models, not just humans — an explicit bet that discoverability now runs through generative search.",
+      "source": "Marketing Dive",
+      "url": "https://www.marketingdive.com/news/why-rocket-created-a-podcast-to-meet-the-needs-of-consumers-and-llms/885931/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "megaphone",
+      "contentAngle": "AI Search Readiness: Rocket is a clean case study for structuring content so LLMs surface a brand — the exact audit framework to pitch higher-ed and brokerage clients."
+    },
+    {
+      "id": "story-marketing-1",
+      "category": "Marketing",
+      "headline": "AI is making marketing faster — but is it making brands less authentic?",
+      "summary": "A critical look at speed-versus-authenticity as AI floods marketing workflows, arguing the efficiency gains risk hollowing out brand distinctiveness unless teams keep a human point of view.",
+      "source": "Fast Company",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS0JmSWkwQ1dSWXlNd0U5dElTcmd0dFFEZ3hLQjlDZnBwV0o2b2lMYmlOUVFLVzdZMHZTdUdIZ1lUdEdoelJWYkdsWnFUdVE4TFF4TDQ4ajNVeUxhdGl3YnhzLWJHTmxxQ0gtTTRjUnZwMlpPWmlzZEZtVTVpeGF1QzlwcFNlTDR0QkpYb3dEREFHUFowenJIYVVrN00tclRTbERoQm9NWFlPSEk?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "megaphone"
+    },
+    {
+      "id": "story-higher_ed_canada-0",
+      "category": "Higher Ed",
+      "headline": "Enrolment Data Watch: StatCan releases student persistence and graduation data for 2011–2024 entry cohorts",
+      "summary": "Statistics Canada published new postsecondary pathway indicators covering college and university students from the 2011 through 2024 entry cohorts. The release reports persistence rates — the share of students who stay enrolled year to year — and graduation rates, broken out by credential, field of study, age group, gender and student status, at national, provincial and territorial levels. The data comes from the Postsecondary Student Information System, with a companion technical guide and two interactive dashboards covering enrolments, graduations and tuition fees. The headline tables carry no single figure in the release summary itself, so the specific persistence and graduation percentages need to be read directly at the source and the dashboards. For an enrolment leader, the real value isn't the top-line graduation rate — it's the field-of-study and student-status cuts, which let you model retention risk and lifetime-value by program rather than chasing raw applicant volume.",
+      "source": "Statistics Canada — The Daily",
+      "url": "https://www.statcan.gc.ca/daily-quotidien/261216/dq261216e-eng.htm",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university",
+      "contentAngle": "AI in higher-ed enrollment: a data-led post turning StatCan persistence/graduation cuts into a program-level retention-economics argument for recruitment leaders."
+    },
+    {
+      "id": "story-higher_ed_canada-1",
+      "category": "Higher Ed",
+      "headline": "Opinion: Canada should cap migrant numbers under the new India deal",
+      "summary": "A Globe and Mail opinion argues Ottawa should limit intake under the freshly signed Canada–India talent agreement, reflecting continued political pressure to keep immigration — including students — constrained.",
+      "source": "The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSlQ2UU1rN05YNWJ1MEZpOEI0b1pMOG8xclp0QjB5M1lYbFFTY1BUNUYwalQ0UmtwNm1ETHhTMkt4MGxoSG9sS1ItNmRIRU1HeXVRQ0Zubk1uaVgxSXhtWDlJWG9GM1JBeTl0Z3JJZkpKWnlxMVFRZ1BxUG40TDkzN0xydDl4QWl3VlVDRHhBQmpUVGJIVXFTbGRBdkhHM1dvc0ZUZENpUzB4UENSMm5iemhaZDRlSFdyanBWNm43bG8zMHl0d0E?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university"
+    },
+    {
+      "id": "story-higher_ed_canada-2",
+      "category": "Higher Ed",
+      "headline": "Toronto police charge six in vehicle-financing scam that recruited international students as 'straw buyers'",
+      "summary": "Police say a vehicle-theft ring used temporary workers and international students to fraudulently finance cars — a reputational-risk reminder for institutions as the international-student file stays politically charged.",
+      "source": "CBC",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd0lscUxrZk52c0FMQ1JYTEFTV0NWM3lvWFNrN1EzNlp2eVpoSTRGdjdsaXQ5QzB2U3JMZWlEWkNRY3NSTGtkZXJzRzgyU2lYZHJGZEE3dmY5TUp1MWZHT0VhdUFrX2daOFVGVGJXRll2aWZEbVROdENlb3dUV3hQQzNSZ3NNelFIOVRLNlRmVFBOaGJ1?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university"
+    },
+    {
+      "id": "story-canadian_real_estate-0",
+      "category": "Real Estate",
+      "headline": "MBA sees 30-year mortgage rates holding above 7% through 2027",
+      "summary": "The Mortgage Bankers Association projects 30-year rates staying above 7% into 2027 as serious delinquencies ticked up to 1.60% in Q3, signalling a stubbornly expensive borrowing environment that keeps pressure on North American transaction volumes.",
+      "source": "HousingWire",
+      "url": "https://www.housingwire.com/articles/va-residual-income-cash-flow/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "house",
+      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/Featured-image-va-residual-income-cash-flow.png"
+    },
+    {
+      "id": "story-kamloops_sun_peaks-0",
+      "category": "Local News",
+      "headline": "Sun Peaks opens all 13 lifts ahead of the holiday rush",
+      "summary": "Fresh snow and cold temperatures let Sun Peaks Resort open its full complement of 13 lifts well before the holiday crowds arrive — strong early-season conditions for the village.",
+      "source": "Castanet Kamloops",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTHB4elFJemlsQ1FoeERVWUZwSTE0TDBZb0FRbWY0OEQ4T1FJa3BZRmtmYk9DTTRfOVhUQ3ZzSkV5TUtCZWJPTkhWYmVhSnNIVnNPSldYOXJpbTNaUF9uQVVuNFFmM3ZMdzFJdDU4OXRMT0NqdWxUQWxzMkx5SnloRFQtOVZqXy1GUWFFR3JFbEZCYnl6S184SXlkSnk1bXVZeGNxbXlEM3pybGxhVmVDQl9yRkpGMXRybkEtT3RKU2hEak5FcGZ0Q2VlX1I1dHVIR2U4?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "mountains"
+    },
+    {
+      "id": "story-kamloops_sun_peaks-1",
+      "category": "Local News",
+      "headline": "Kamloops council presses staff on why housing targets keep falling short",
+      "summary": "City council is demanding answers after Kamloops repeatedly missed its housing-construction goals — a live signal on local supply constraints relevant to anyone watching the regional market.",
+      "source": "Castanet Kamloops",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdGpWbWJ3SlJVUnRSV0R2YzdQRDdScENYTDRtMHlfOXdaY25RUDBHRk9Rb2R2SDM1M3NUZXZDeXNlcWd3R2JGaUNkcXVQREdIWGJSdUpRR3NmX0REamk0Y3NpWi0yWEsyeFdSbkcxcVFzT1FWbjc0SnNaRnJnQm5maUxVUjI4Wml6anVWc1lORlRGcGRBQl9LQ1BxTHJtbUVWR3NHal9mVHA1Y2U0bFpDbXBHcFE0XzRuWk1lMUUwakdWVlZiLUJNSTFR?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "mountains"
+    },
+    {
+      "id": "story-kamloops_sun_peaks-2",
+      "category": "Local News",
+      "headline": "Kamloops family faces uncertain Christmas after fire guts North Shore townhouse",
+      "summary": "A North Shore townhouse fire has displaced a Kamloops family just before the holidays, with community support efforts underway.",
+      "source": "Castanet Kamloops",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQzRxNHdxdm56ZFAtVnRYMWU5Qjd4WmxvRWZYYmJaRjBjRlhwcGVrMDdDY2QwNjVmeTVoSjJONmcxUGFwLWtBOWJ2d29VSUxxTmt5emlXejhvMVE4Zy1NQzRQVnI5bWR2OWJyMFlIM2lGVmR1UTI0REJzQXlMNDdwU1dMZTF5UTE2U2UwQ0pVVlNSMnRHXzVZWGJKQVY4d2pXaHh3TzlJWHlEOXV1VnNWSDJYUmNrMVdDUTdiazdEQmtCY09WV0ZQYTBySHJaZw?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "mountains"
+    },
+    {
+      "id": "story-global_business_tech-0",
+      "category": "Global",
+      "headline": "Why the world is suddenly worried about China's grip on rare earths",
+      "summary": "Rare-earth metals like dysprosium became a G20-level geopolitical flashpoint this week, underscoring how China's dominance over the inputs to AI hardware and clean tech is reshaping global supply-chain strategy.",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "globe",
+      "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rare-earth-china.jpg?resize=1200,600"
+    },
+    {
+      "id": "story-global_business_tech-1",
+      "category": "Global",
+      "headline": "Senate Republicans sharpen knives for Commerce Secretary Lutnick over Nvidia chip sales",
+      "summary": "Commerce Secretary Howard Lutnick faces a blockbuster Senate hearing on Nvidia's chip exports, with Republicans demanding answers under oath — a telling moment in the ongoing fight over who controls AI-chip access.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/17/senate-lutnick-hearing-commerce-nvidia",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "globe",
+      "imageUrl": "https://images.axios.com/2IMjTZRYemQw_cz9hGONekg3jcg=/0x0:3188x3188/320x320/2026/12/17/1797468337635.jpeg"
+    },
+    {
+      "id": "story-longevity-0",
+      "category": "Longevity",
+      "headline": "STAT: AI tool for coronary artery disease promised fewer invasive procedures — real-world data tests the claim",
+      "summary": "STAT examines FFR-CT, an AI tool meant to reduce unnecessary invasive cardiac procedures, and asks whether real-world evidence actually shows the promised cost and procedure reductions — a sober read on AI's clinical ROI in cardiology.",
+      "source": "STAT News",
+      "url": "https://www.statnews.com/2026/12/17/ai-cardiology-ffrct-coronary-artery-disease-cost-benefit-analysis/?utm_campaign=rss",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "leaf",
+      "imageUrl": "https://www.statnews.com/wp-content/uploads/2026/12/PayingforAIMedicareFFRCT_Illustration_MollyFerguson_120726-645x645.jpg"
+    }
+  ],
+  "audioChapters": [
+    {
+      "id": "c1",
+      "title": "Higher Education",
+      "category": "Higher Ed",
+      "duration": "3:26",
+      "startSeconds": 15
+    },
+    {
+      "id": "c2",
+      "title": "Watchlist",
+      "category": "Watchlist",
+      "duration": "1:17",
+      "startSeconds": 221
+    },
+    {
+      "id": "c3",
+      "title": "AI & Tech",
+      "category": "AI & Tech",
+      "duration": "1:56",
+      "startSeconds": 298
+    },
+    {
+      "id": "c4",
+      "title": "Marketing & Business",
+      "category": "Marketing",
+      "duration": "1:46",
+      "startSeconds": 413
+    },
+    {
+      "id": "c5",
+      "title": "Real Estate & AirBnB",
+      "category": "Real Estate",
+      "duration": "0:55",
+      "startSeconds": 520
+    },
+    {
+      "id": "c6",
+      "title": "Local News",
+      "category": "Local News",
+      "duration": "1:23",
+      "startSeconds": 575
+    },
+    {
+      "id": "c7",
+      "title": "Global News",
+      "category": "Global",
+      "duration": "1:19",
+      "startSeconds": 658
+    },
+    {
+      "id": "c8",
+      "title": "Longevity",
+      "category": "Longevity",
+      "duration": "0:43",
+      "startSeconds": 737
+    }
+  ],
+  "upNext": {
+    "id": "story-watchlist-1",
+    "category": "Watchlist",
+    "headline": "Saskatchewan Polytechnic joins Canadian Energy Workforce Consortium",
+    "summary": "Saskatchewan Polytechnic has joined a national energy-workforce consortium alongside Humber Polytechnic, positioning its trades and technology programs against labour-market demand — a recruitment story more than an academic one.",
+    "source": "Education News Canada",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNlNtbkdJbEY0UGpnRzIyc2JGYWVZdzdlUllNX0gwZk1iZl9qOHlkM0NNbE5GZzUyZTB4Wm9aaWdUUnVZTEwySGZjTFNKZENmR2tBM240dzZyTmJsTmY1T1h0dGNPbzRBWVc4Y1V3b01mOVcwVmZFMHFrdlU1WjRRNFpla19kYnJSRnNWeVpKV3JaZjZFeHcyMlNWejQ5SmNWaWhORHo2SldlbVpCeHJLMGdSSWs2MVFjLXR1OUhWY0NjdmdLa3VZTExOMS00OFdlNmtBR3k0dVFJUmQyM0piYQ?oc=5",
+    "readingTime": "2 min read",
+    "audioSegmentLength": "—",
+    "thumbnailKind": "bars"
+  },
+  "mainStory": {
+    "id": "story-watchlist-0",
+    "category": "Watchlist",
+    "headline": "University of Windsor students turn coding skills into real-world solutions",
+    "summary": "The University of Windsor is spotlighting student projects applying coding to applied problems, part of a steady stream of workforce-relevance messaging from the institution as Ontario schools fight for domestic applicants.",
+    "source": "Education News Canada",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTkJQQzFFRm5EWTkxTWxLUDVlSHo4enlVSnJjQzRNaUZVNk1IRlJiM2Y5cXU3a3lCYUtsbWVkTVR5TE1hYTYtdXRvcklHQk1vS0FpSldzTHFXcUxTYjVKdUgyc2ZnOVBIVnM4cS13bjF4emJoNmNKeUFUbXYwS25aQThqTHU4ZlhTQk1xUUNDamhOaUdTdkppUmxfaGhtMFhQeFAxaVNYOFotX0t0d1Y5VVFxN2w5ZTZLQUplR3VHcktwUG51eVFEc193QjZTODYwVkVTRGZ3MGJ0ZHFYb2wtQUp5OFU?oc=5",
+    "readingTime": "2 min read",
+    "audioSegmentLength": "—",
+    "thumbnailKind": "bars"
+  },
+  "heroImageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600"
+}
