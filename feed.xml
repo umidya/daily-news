@@ -12,19 +12,19 @@
       <link>https://umidya.github.io/daily-news</link>
     </image>
     <language>en-CA</language>
-    <lastBuildDate>Thu, 17 Dec 2026 11:36:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:36:17 +0000</lastBuildDate>
     <itunes:author>Daily News</itunes:author>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <item>
-      <title>Daily News for Thursday, December 17, 2026</title>
-      <link>https://umidya.github.io/daily-news/digests/2026-12-17.html</link>
-      <description>Today's centre of gravity is data and discipline. Statistics Canada dropped a fresh persistence-and-graduation dataset covering 2011 to 2024 entry cohorts — the kind of release that lets an enrolment advisor talk about retention economics, not just the front-door numbers everyone...</description>
-      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-17.mp3</guid>
-      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-17.mp3" length="13034496" type="audio/mpeg"/>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <title>Daily News for Friday, December 18, 2026</title>
+      <link>https://umidya.github.io/daily-news/digests/2026-12-18.html</link>
+      <description>Today is a quieter, year-end news cycle, which is exactly when the smart move is to step back and read the structural signals rather than chase headlines. Two threads deserve your attention: the ICEF year-in-review confirming that generative AI has fundamentally rewired how inter...</description>
+      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-18.mp3</guid>
+      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-18.mp3" length="13505664" type="audio/mpeg"/>
+      <pubDate>Fri, 18 Dec 2026 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
