@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 2,
+  "date": "Saturday, December 19, 2026",
+  "dateIso": "2026-12-19",
+  "greeting": "Good morning, Midya",
+  "totalDuration": "12:07",
+  "currentTime": "0:00",
+  "remaining": "12 min total",
+  "hookCopy": "Good morning, Midya.",
+  "digestIntro": "The signal this morning is OpenAI walking directly into the marketing department — ChatGPT for Marketing is a platform play that reframes how campaigns get planned, and it lands squarely inside your AI-in-marketing and AI Search Readiness lanes. Pair that with Anthropic paying scientists to validate AI-generated hypotheses and you have a week where the question shifts from 'can AI do the work' to 'who governs and verifies the output' — the exact ground your public-institution governance lens stands on. On the higher-ed side, fresh signals point to Canada settling around 150,000 study-permit intakes for 2027 with the backlog finally easing, which resets the recruitment math every enrolment office is modelling right now.",
+  "digestReadingTime": "8 min read",
+  "whyItMatters": "The signal this morning is OpenAI walking directly into the marketing department — ChatGPT for Marketing is a platform play that reframes how campaigns get planned, and it lands squarely inside your AI-in-marketing and AI Search Readiness lanes. Pair that with Anthropic paying scientists to validate AI-generated hypotheses and you have a week where the question shifts from 'can AI do the work' to 'who governs and verifies the output' — the exact ground your public-institution governance lens stands on. On the higher-ed side, fresh signals point to Canada settling around 150,000 study-permit intakes for 2027 with the backlog finally easing, which resets the recruitment math every enrolment office is modelling right now. Locally, a homicide charge in Kamloops and Sun Peaks Resort's published growth plans both touch your backyard. Watch the OpenAI launch closely — it's the most postable item of the day and the one most likely to change a client conversation before January.",
+  "audioUrl": "https://umidya.github.io/daily-news/audio/2026-12-19.mp3",
+  "audioDurationSeconds": 727,
+  "audioScript": "Good morning, Midya. It's Saturday, December nineteenth, twenty twenty-six. The holiday lull is here, but the news isn't sleeping — OpenAI just walked straight into the marketing department, and that's where we'll start.\n\nThe single most important story for your practice this morning comes out of Adweek. OpenAI has launched something called ChatGPT for Marketing, and the framing matters more than the feature list. This isn't a new assistant bolted onto the side of a workflow. OpenAI is pitching ChatGPT as the place where campaigns actually get planned — the layer where strategy, briefing, asset generation, and tool orchestration all live, tied into dozens of the platforms marketers already use. Read that carefully, because it's a category move, not a feature release. For years the marketing stack has been a federation — a CRM here, a planning tool there, an analytics suite, a creative platform, a dozen point solutions stitched together. OpenAI is making a bid to sit on top of all of it as the connective intelligence.\n\nHere's why this lands in your lap specifically. You've built two productized methodologies around exactly this moment. The first is AI Search Readiness — how brands appear inside AI-generated answers. The second is your public-institution governance lens — FIPPA, data residency, who controls the data and the discovery surface. When the campaign platform and the AI search engine become the same company, those two questions collapse into one. If a university enrolment team or a brokerage runs its planning through ChatGPT for Marketing, every prospect interaction, every creative brief, every piece of first-party data is now flowing through a layer that also shapes how that institution shows up in generative search. That's a governance conversation and a visibility conversation at the same time. The post almost writes itself: when your campaign platform is also your discovery engine, your intake audit needs a single new question — who owns the data, and who owns the answer. I'd move on this one before the new year, because every CMO and every marketing director is going to see this headline over the holidays and come back in January asking what it means.\n\nThe second AI story is a useful companion to the first. Anthropic announced that its Claude agents have generated what it calls tens of thousands of potential discoveries in biology — conjectures, hypotheses, possible findings. And then it did something telling. It's offering up to a hundred million dollars in grants to get human scientists to actually test them. Sit with the admission buried inside that generosity. The AI can produce an enormous volume of plausible-sounding output, but Anthropic itself is treating all of it as unverified until a human validates it in the real world. That is the entire governance thesis in one press release. Volume is not value. A conjecture is not a finding. For your public-sector clients, this is the cleanest possible argument for why AI output needs a verification layer, an accountability owner, and a human sign-off before it touches a decision. You can cite the richest AI company on earth paying a hundred million dollars to prove its own machine's work.\n\nAnd a quick third, for your situational awareness. Martin Casado, the star AI investor at Andreessen Horowitz, is pushing back hard on the AI security doom narrative — he says of all the things that worry him about AI, cybersecurity scares him least. I flag it not because I want you to adopt his view, but because it's a defensible contrarian position from a serious person, and the public-institution AI policy conversations you walk into are often shaped by the loudest fear in the room. Knowing where the credible skeptics sit helps you calibrate advice that isn't just riding the panic.\n\nNow to higher education, where several threads are pointing the same direction. Coverage circulating this morning frames Canada settling near a hundred and fifty thousand international student intakes for twenty twenty-seven. I want to be careful here — this is reporting that needs to be read against the source, not a fresh IRCC dataset I can hand you line by line. But the direction is unmistakable and it confirms what the last several months of numbers have been telling us. The cap era is no longer a shock to absorb. It is now the planning baseline. A hundred and fifty thousand is the steady state, not a trough to rebound from. For every enrolment office you advise, that reframes the entire exercise. The game stops being about volume at the top of the funnel and becomes about yield — converting a smaller, harder-won pool of qualified applicants at a higher rate. That is precisely where AI earns its keep: smarter targeting, faster response, better conversion, stronger generative-search visibility so you capture the students who are already searching. The data-led post for enrolment and marketing leaders is right there — when intake is capped, the ROI shifts from reach to conversion, and the institutions that win are the ones that treat their funnel like a revenue operation.\n\nReinforcing that, the Economic Times reports Canada's immigration backlog has finally fallen below one and a half million as processing speeds up. This matters operationally. One of the biggest drags on study-permit timelines over the last two years hasn't been policy alone — it's been the queue. Faster processing means more predictable arrival timing, which means enrolment planners can actually trust their yield models again. When you advise a recruitment team, predictability is worth as much as volume. A student you can count on arriving in September is worth more than three you can't model.\n\nStep back and look across the Anglosphere, because this isn't only a Canadian story. The PIE News reports Australia's net overseas migration has fallen for a third straight year, driven down again by dropping student arrivals. Put that next to the UK figures we covered earlier this week — the twenty-seven thousand drop tied to the masters slump — and the pattern is structural, not cyclical. Every major English-language destination is contracting international enrolment at the same time. For your clients, that's actually a competitive insight: the pie is smaller everywhere, which means differentiation and brand clarity matter more than ever. The institutions that stand still assuming the market rebounds are the ones that lose share.\n\nTwo more higher-ed items worth a moment. A new study reported by the National Post finds roughly two-thirds of faculty at Canadian and American universities say they've experienced antisemitism. Set the politics aside — as an operating reality, this is campus-climate and institutional-reputation risk, and it's exactly the kind of brand-trust pressure that marketing and communications teams at universities are being asked to manage without a playbook. And the University of Waterloo is out with a sharp national argument — that Canada invents but doesn't build, and needs to commercialize what it creates at home. That commercialization-gap framing is increasingly how research universities position themselves for funding and partnerships, and it's a useful narrative to have in your pocket when you're talking brand strategy with any institution leaning on its innovation story.\n\nOn the marketing craft side, there's a lovely little case study out of Adweek that I'd file under proof of a bigger principle. Papa John's ran a promo asking customers to send in photos of their pizzas — and got thirty thousand of them. The interesting part isn't the engagement number. It's what the CMO did with it. Those customer photos became a data set for product consistency — a feedback loop to make the actual pies more uniform across locations. That's marketing doing double duty: generating reach and generating operational intelligence at the same time. It's the kind of thing I'd point a real estate or higher-ed client to when they think of marketing as a cost center. A well-designed campaign isn't just demand generation — it's a listening instrument. The best marketers today are mining the engagement itself for signal, not just counting impressions.\n\nFor the real estate lane, keep one eye on the Compass litigation. HousingWire reports plaintiffs are urging the court to keep the Compass lawsuits consolidated rather than dismissed or severed, with a consolidation hearing set for late January. I know this is American and I know it's procedural, but the stakes are structural — this is part of the broader reshaping of how MLS rules and brokerage competition work across North America. The commission and listing-rule questions that have been reshaping the U.S. industry have a way of echoing north, and anyone running a brokerage should understand the direction of travel before it arrives. Late January is the date to watch.\n\nCloser to home now. The sobering local story: a nineteen-year-old Kamloops man has been charged with second-degree murder in a city homicide, following an arrest this week. It's a serious case and it's worth being aware of as something touching your family's community.\n\nOn a much more constructive note, Sun Peaks Resort has published its plans for future growth — a roadmap for development and expansion on the mountain. For you that's not abstract; as a property owner up there, the resort's growth trajectory is directly tied to both the lifestyle and the asset value. I'd give that one a proper read when you have a quiet moment this weekend, because resort master plans tend to telegraph where demand, amenities, and real estate values are heading over the next several years.\n\nAnd on the Kamloops cancer centre — the BC health minister says he's not opposed to delaying the project to build it properly, as borrowing projections come down and hospital taxes climb. It's a regional health-access story with real stakes for the whole Interior, and it's the kind of infrastructure decision that shapes the city for a generation. Worth keeping a thread on as it develops into the new year.\n\nTwo global items to close the awareness loop. The Census Bureau reports seventeen U.S. states plus Washington, D.C. lost population in the year to July — the most states shrinking since World War Two, driven by more people leaving the country than moving in. The why-it-matters is downstream and slow: states that leaned on immigration to staff hospitals and hold up their tax bases are facing shortfalls that could run for years. It's a useful contrast to the Canadian conversation — both countries are tightening the immigration tap, but the demographic and fiscal consequences are already showing up in the American data. And at home, Canada's defence chief says the military spent twenty twenty-six in what he calls construction mode, absorbing billions in new federal money as Ottawa rapidly shifts spending toward defence. That's a meaningful reallocation of the national balance sheet, and it's worth tracking for what it crowds out elsewhere.\n\nSo here's where I'd point your attention, Midya. The OpenAI marketing launch is the item of the day — it's the most postable thing on your desk and the one most likely to change a client conversation in January, so I'd draft that Search Readiness-meets-governance take while it's fresh. The higher-ed signal is quieter but just as consequential: a hundred and fifty thousand is the new normal, the backlog is clearing, and the whole Anglosphere is contracting at once — which means your enrolment clients need a yield strategy, not a rebound strategy. Enjoy the mountain this weekend, keep an eye on the Sun Peaks growth plan, and I'll have the next briefing ready when you are.",
+  "topStories": [
+    {
+      "id": "story-ai-0",
+      "category": "AI & Tech",
+      "headline": "OpenAI launches 'ChatGPT for Marketing,' a direct play for the marketing department",
+      "summary": "OpenAI is pitching ChatGPT as the place campaigns get planned, launching a marketing product that ties into dozens of tools marketers already use — moving from assistant to campaign operating layer.",
+      "source": "Adweek",
+      "url": "https://www.adweek.com/media/with-chatgpt-for-marketing-openai-makes-a-direct-play-for-the-marketing-department/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/12/chatgpt-marketing-2026.png?w=600&h=315&crop=1",
+      "contentAngle": "AI in marketing operations: when the campaign platform is also the AI search engine, your governance and AI Search Readiness audit becomes a single intake question — the 'who owns the data and the discovery layer' post."
+    },
+    {
+      "id": "story-ai-1",
+      "category": "AI & Tech",
+      "headline": "Anthropic offers up to $100M for scientists to test Claude's 'biology discoveries'",
+      "summary": "Anthropic says Claude agents generated tens of thousands of potential biology conjectures and is funding human researchers to validate them — a tacit admission that AI output without verification is a hypothesis, not a finding.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200"
+    },
+    {
+      "id": "story-ai-2",
+      "category": "AI & Tech",
+      "headline": "a16z's Martin Casado argues against the AI security 'apocalypse' narrative",
+      "summary": "The Andreessen Horowitz investor says cybersecurity is the AI risk that worries him least, pushing back on doom framing — a defensible contrarian position worth tracking as institutions write AI policy.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800"
+    }
+  ],
+  "digestStories": [
+    {
+      "id": "story-ai-0",
+      "category": "AI & Tech",
+      "headline": "OpenAI launches 'ChatGPT for Marketing,' a direct play for the marketing department",
+      "summary": "OpenAI is pitching ChatGPT as the place campaigns get planned, launching a marketing product that ties into dozens of tools marketers already use — moving from assistant to campaign operating layer.",
+      "source": "Adweek",
+      "url": "https://www.adweek.com/media/with-chatgpt-for-marketing-openai-makes-a-direct-play-for-the-marketing-department/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/12/chatgpt-marketing-2026.png?w=600&h=315&crop=1",
+      "contentAngle": "AI in marketing operations: when the campaign platform is also the AI search engine, your governance and AI Search Readiness audit becomes a single intake question — the 'who owns the data and the discovery layer' post."
+    },
+    {
+      "id": "story-ai-1",
+      "category": "AI & Tech",
+      "headline": "Anthropic offers up to $100M for scientists to test Claude's 'biology discoveries'",
+      "summary": "Anthropic says Claude agents generated tens of thousands of potential biology conjectures and is funding human researchers to validate them — a tacit admission that AI output without verification is a hypothesis, not a finding.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200"
+    },
+    {
+      "id": "story-ai-2",
+      "category": "AI & Tech",
+      "headline": "a16z's Martin Casado argues against the AI security 'apocalypse' narrative",
+      "summary": "The Andreessen Horowitz investor says cybersecurity is the AI risk that worries him least, pushing back on doom framing — a defensible contrarian position worth tracking as institutions write AI policy.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800"
+    },
+    {
+      "id": "story-marketing-0",
+      "category": "Marketing",
+      "headline": "30,000 Papa John's customers sent in pizza pics — here's what the brand learned",
+      "summary": "Papa John's CMO turned a user-generated promo into a product-consistency feedback loop, using customer photos to standardize pies — a clean example of marketing data feeding operations, not just reach.",
+      "source": "Adweek",
+      "url": "https://www.adweek.com/brand-marketing/30000-papa-johns-customers-sent-in-pizza-pics-heres-what-the-brand-learned/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "megaphone",
+      "imageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/12/Hero-Papa.png?w=600&h=315&crop=1"
+    },
+    {
+      "id": "story-intl_students_canada-0",
+      "category": "Higher Ed",
+      "headline": "Reports point to Canada targeting roughly 150,000 international students in 2027",
+      "summary": "Coverage this morning frames Canada settling near 150,000 international student intakes for 2027, a sharp reset from peak years. The figure needs reading at the source, but the direction confirms the cap era is now the planning baseline, not a shock — every enrolment office should be modelling steady-state, not rebound.",
+      "source": "Prothom Alo English",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiUUlrTVItLTNtckhUQzRGSXl5azhMZmZtaDdncm44OElrdHE5OG9neHBudHBPaXBJbVpTcGpwXzNlSU5aSEJfYkwtaWNlOElleUp5VlAwREItekVIUDY4WmxR0gFvQVVfeXFMUEJUWHpTclE2cUxMa0w3ZHRPcmF4Q2FnZmQxU2tNS09NZkx4YjZsUEVTWXpPSkpEWHF5RWRuNGFYMFNwSndJUUpNUEJsRjVMNjZjWEw4ak13ZkJCMC1EMmZ1eTVWMmllSkpfYlJfd0Vz?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university",
+      "contentAngle": "AI in higher-ed enrollment: with intake capped near 150k, recruitment shifts from volume to yield — the case for AI-driven conversion and Search Readiness over broad-funnel spend."
+    },
+    {
+      "id": "story-intl_students_canada-1",
+      "category": "Higher Ed",
+      "headline": "Canada's immigration backlog falls below 1.5 million as processing picks up",
+      "summary": "Faster processing pushed Canada's immigration backlog under 1.5 million, easing one of the biggest operational drags on study-permit timelines heading into the 2027 intake cycle.",
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN3owOGFoLUp1UlR0Y1lrbGdybHFLclJiNDdoY2JiYVRSODdqOWtjeUN3Yk4taDVlNFB4c1ZRelhNUlM2UVQxOVhTZjFxVWRVWE8zZjlEa1VONEh4dm1BTjFpcWhpMVppVWF2TmhES2VOM2x2aG5NTHZjc0ozQkVLRmVrazM0ZXgyVVJoN0hBUE03N3JVdWRQSVZYR0liU2FycGkta0NMUk44QW1ydVl1UHdqc01yTGJJWEoxdWxvZGY0U21sTkN3NnAxRC1JVEJPQXpRREpTNmpESng0dFVNWtIB5gFBVV95cUxQWU5CQml0Nk14Mk5YTkZlUmw2V0tSbEdzRDUwU00tVnZOdkhwYjUtaTI5dHczMjgzb29SR1NLdGxrRERYX1BMOEhPSnJmTnRieWF6RXdoS25DOTZwU2N3NS1yWkRtOWJEWkphcy1ucWdJZUhFcnJ6WnhYdmZiNm4xZkxwWGpVTXNHQnNiS3RSZGw4RTd0dkdiRXhHRndPQkwtdG52ZFUzbjlqcFg5NEkxMFh1VkhZNVM2dzhPcHBFbTVRdS1uVXJzM1hScVk3R25HMGV4cTFhRHVWVXVDYWU0NG9hNUdzQQ?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university"
+    },
+    {
+      "id": "story-intl_students_canada-2",
+      "category": "Higher Ed",
+      "headline": "Australia's net overseas migration falls a third straight year as student arrivals drop",
+      "summary": "Fewer student and permanent arrivals pushed Australia's net migration down again in 2025/26 — a reminder that the demand squeeze on international education is structural across the Anglosphere, not just a Canadian story.",
+      "source": "The PIE News",
+      "url": "https://thepienews.com/australias-net-overseas-migration-falls-for-third-straight-year-as-student-arrivals-drop/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university",
+      "imageUrl": "https://thepienews.com/wp-content/uploads/2026/12/iStock-503361780.jpg"
+    },
+    {
+      "id": "story-intl_students_canada-3",
+      "category": "Higher Ed",
+      "headline": "Two-thirds of faculty at Canadian and U.S. universities report antisemitism: study",
+      "summary": "A new study finds roughly two-thirds of faculty at Canadian and American universities reported experiencing antisemitism, intensifying the campus-climate and brand-reputation pressures institutions are managing.",
+      "source": "National Post",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbmRfenNEUGdfTUNPWElIM3ZxQnRxdVFDWnA0WmV0cktZR2tKVlFILU1lUl91Njc1enMzTkQ5NDhqNEpDdkVIY0FTTFd6Q0dwMXZFTXdZa216ZldEbU1ndTAzZkppVUMxQ2RkVDFOeFoxdFliSVlpXzB6a0V3TElIcDkta25zWXFvd1dBcDNEaml2clpkaE03Ug?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university"
+    },
+    {
+      "id": "story-intl_students_canada-4",
+      "category": "Higher Ed",
+      "headline": "'Canada needs to build what it invents,' Waterloo argues",
+      "summary": "University of Waterloo makes the case that Canada's commercialization gap — inventing but not building at home — is a national competitiveness problem, a framing that increasingly shapes research-university positioning and funding pitches.",
+      "source": "University of Waterloo",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE10dGtIMUo0dlI4Z1pZNHlPaEdxc19pN0dyM1hVaUczTnNLa2pqNVNxb2g2ZmxOWVNJT0hNWVlVT1hHNHFSTHhldGtCQ0hWRXZFVXBWYmxqSG81cUZ5WndMclNVZV8yNG9oaFJldXduUTludVJoVE4wZzduTEo?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university"
+    },
+    {
+      "id": "story-canadian_real_estate-0",
+      "category": "Real Estate",
+      "headline": "MLS plaintiffs urge court to keep Compass lawsuits together ahead of January hearing",
+      "summary": "Plaintiffs are opposing motions to dismiss or sever the Compass litigation, with a consolidation hearing set for late January — a case that could reshape MLS rules and brokerage competition across North America.",
+      "source": "HousingWire",
+      "url": "https://www.housingwire.com/articles/mls-plaintiffs-compass-lawsuits-together/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "house",
+      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/CompassMLSs-e1797628094394.png"
+    },
+    {
+      "id": "story-kamloops_sun_peaks-0",
+      "category": "Local News",
+      "headline": "19-year-old Kamloops man charged with second-degree murder",
+      "summary": "A 19-year-old has been charged with second-degree murder in a Kamloops homicide, with police having made the arrest this week.",
+      "source": "NanaimoNewsNOW",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcldYX01zYnpmY0ViQkcyTS1xTzlUeFRmbUpHa0UwaXliZjRqS3FGeXByYk9VZTJkT3lXOEpyREVXS2ZVeDQ1ZGplT3ZBSVNqeXB0MklEOEMzMWJPTnNtbjl1M3NXM3R0MjRqQlh4QXRYOERNeTl5eC1tR1JLUlNYMUpTNTI5SHVmSFFXSVAzMTBPbTlyMjc3cHVjMWtQNUR3OEdnMDFCMA?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "mountains"
+    },
+    {
+      "id": "story-kamloops_sun_peaks-1",
+      "category": "Local News",
+      "headline": "Sun Peaks Resort LLP outlines plans for future growth",
+      "summary": "The resort operator published its roadmap for future development and expansion — directly relevant to anyone who owns property on the mountain.",
+      "source": "Sun Peaks Independent News",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16c1ZZeEl1aEs2enJramRyMnBZREh6aGRKaVcwb2tQV0tDUzQtTHl0cHdRMV9Mb2ZFbktyYTNoN1ZmTy1XaU85OFVYekllSmlqUmp0M1MxZmpWRGdhc01taW1vM0o?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "mountains"
+    },
+    {
+      "id": "story-kamloops_sun_peaks-2",
+      "category": "Local News",
+      "headline": "BC health minister open to delaying Kamloops cancer centre to build it 'properly'",
+      "summary": "The health minister says he isn't opposed to delaying the Kamloops cancer centre to get it right, as borrowing projections fall and hospital taxes climb — a project with regional health-access stakes.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLThqcFYzeF9wR191STZ0QWlMak5xY2RkVWN5ZlJJWFNRcHNwV0NqRHhwY1luNWNyUXg1TUd5b0hxelliZHNEaUlteFQyVnVtVUZFSlJrMW03SHJiWUtGZEsydzdtRnBYWWlpQno5eWhqV2hKdjNQLVlISGIwZnhDN2FERjRwY0hpX3NBTEFZblltSVd0UWJZZlhBZjVQbF9VVGJUX1NoQm51YnJSM2lDeE9ZWjBadTg2ODU0LQ?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "mountains"
+    },
+    {
+      "id": "story-global_business_tech-0",
+      "category": "Global",
+      "headline": "17 U.S. states shrank in 2026 — the most since World War II",
+      "summary": "More people left the U.S. than moved in, and 17 states plus D.C. lost population, the Census Bureau reports; states relying on immigration to staff hospitals and sustain tax bases face multi-year shortfalls.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/19/us-population-shrinks-wwii-immigration-states",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "globe",
+      "imageUrl": "https://images.axios.com/siVGkLvRHhLO3pJbaLQ2yh2iAMo=/128x128/smart/2026/12/17/1797536646173.png"
+    },
+    {
+      "id": "story-global_business_tech-1",
+      "category": "Global",
+      "headline": "Flush with cash, Canada's military spent 2026 in 'construction mode'",
+      "summary": "Canada's defence chief says the military spent the year absorbing billions in new federal funding and shifting into build-out, as Ottawa rapidly redirects spending toward defence.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://cfjctoday.com/2026/12/19/flush-with-cash-canadas-military-spent-2026-in-construction-mode-defence-chief/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "globe",
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F124c19f0-e897-461e-bc65-a0e48cb0a7a6%2Fb9ef24fddadb0c19dea0fe18211424d17b16a257a87cf40468577cf84c0ecf13.jpg"
+    }
+  ],
+  "audioChapters": [
+    {
+      "id": "c1",
+      "title": "AI & Tech",
+      "category": "AI & Tech",
+      "duration": "3:43",
+      "startSeconds": 13
+    },
+    {
+      "id": "c2",
+      "title": "Higher Education",
+      "category": "Higher Ed",
+      "duration": "3:40",
+      "startSeconds": 236
+    },
+    {
+      "id": "c3",
+      "title": "Marketing & Business",
+      "category": "Marketing",
+      "duration": "0:54",
+      "startSeconds": 456
+    },
+    {
+      "id": "c4",
+      "title": "Real Estate & AirBnB",
+      "category": "Real Estate",
+      "duration": "0:43",
+      "startSeconds": 510
+    },
+    {
+      "id": "c5",
+      "title": "Local News",
+      "category": "Local News",
+      "duration": "1:15",
+      "startSeconds": 552
+    },
+    {
+      "id": "c6",
+      "title": "Global News",
+      "category": "Global",
+      "duration": "0:59",
+      "startSeconds": 627
+    }
+  ],
+  "upNext": {
+    "id": "story-ai-1",
+    "category": "AI & Tech",
+    "headline": "Anthropic offers up to $100M for scientists to test Claude's 'biology discoveries'",
+    "summary": "Anthropic says Claude agents generated tens of thousands of potential biology conjectures and is funding human researchers to validate them — a tacit admission that AI output without verification is a hypothesis, not a finding.",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+    "readingTime": "2 min read",
+    "audioSegmentLength": "—",
+    "thumbnailKind": "chip",
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200"
+  },
+  "mainStory": {
+    "id": "story-ai-0",
+    "category": "AI & Tech",
+    "headline": "OpenAI launches 'ChatGPT for Marketing,' a direct play for the marketing department",
+    "summary": "OpenAI is pitching ChatGPT as the place campaigns get planned, launching a marketing product that ties into dozens of tools marketers already use — moving from assistant to campaign operating layer.",
+    "source": "Adweek",
+    "url": "https://www.adweek.com/media/with-chatgpt-for-marketing-openai-makes-a-direct-play-for-the-marketing-department/",
+    "readingTime": "2 min read",
+    "audioSegmentLength": "—",
+    "thumbnailKind": "chip",
+    "imageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/12/chatgpt-marketing-2026.png?w=600&h=315&crop=1",
+    "contentAngle": "AI in marketing operations: when the campaign platform is also the AI search engine, your governance and AI Search Readiness audit becomes a single intake question — the 'who owns the data and the discovery layer' post."
+  },
+  "heroImageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/12/chatgpt-marketing-2026.png?w=600&h=315&crop=1"
+}

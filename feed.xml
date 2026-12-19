@@ -12,19 +12,19 @@
       <link>https://umidya.github.io/daily-news</link>
     </image>
     <language>en-CA</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:36:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:36:02 +0000</lastBuildDate>
     <itunes:author>Daily News</itunes:author>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <item>
-      <title>Daily News for Friday, December 18, 2026</title>
-      <link>https://umidya.github.io/daily-news/digests/2026-12-18.html</link>
-      <description>Today is a quieter, year-end news cycle, which is exactly when the smart move is to step back and read the structural signals rather than chase headlines. Two threads deserve your attention: the ICEF year-in-review confirming that generative AI has fundamentally rewired how inter...</description>
-      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-18.mp3</guid>
-      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-18.mp3" length="13505664" type="audio/mpeg"/>
-      <pubDate>Fri, 18 Dec 2026 14:00:00 +0000</pubDate>
+      <title>Daily News for Saturday, December 19, 2026</title>
+      <link>https://umidya.github.io/daily-news/digests/2026-12-19.html</link>
+      <description>The signal this morning is OpenAI walking directly into the marketing department — ChatGPT for Marketing is a platform play that reframes how campaigns get planned, and it lands squarely inside your AI-in-marketing and AI Search Readiness lanes. Pair that with Anthropic paying sc...</description>
+      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-19.mp3</guid>
+      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-19.mp3" length="11647104" type="audio/mpeg"/>
+      <pubDate>Sat, 19 Dec 2026 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
