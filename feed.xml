@@ -12,19 +12,19 @@
       <link>https://umidya.github.io/daily-news</link>
     </image>
     <language>en-CA</language>
-    <lastBuildDate>Sat, 19 Dec 2026 11:36:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:35:38 +0000</lastBuildDate>
     <itunes:author>Daily News</itunes:author>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <item>
-      <title>Daily News for Saturday, December 19, 2026</title>
-      <link>https://umidya.github.io/daily-news/digests/2026-12-19.html</link>
-      <description>The signal this morning is OpenAI walking directly into the marketing department — ChatGPT for Marketing is a platform play that reframes how campaigns get planned, and it lands squarely inside your AI-in-marketing and AI Search Readiness lanes. Pair that with Anthropic paying sc...</description>
-      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-19.mp3</guid>
-      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-19.mp3" length="11647104" type="audio/mpeg"/>
-      <pubDate>Sat, 19 Dec 2026 14:00:00 +0000</pubDate>
+      <title>Daily News for Sunday, December 20, 2026</title>
+      <link>https://umidya.github.io/daily-news/digests/2026-12-20.html</link>
+      <description>It's a quiet pre-holiday Sunday, so the signal-to-noise job matters more than usual — most of today's wire is hockey and championship parades. The through-line worth your attention is AI governance: a run of stories this week shows frontier labs shedding safety leaders, agent too...</description>
+      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-20.mp3</guid>
+      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-20.mp3" length="12183552" type="audio/mpeg"/>
+      <pubDate>Sun, 20 Dec 2026 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

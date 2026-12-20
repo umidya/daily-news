@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 2,
+  "date": "Sunday, December 20, 2026",
+  "dateIso": "2026-12-20",
+  "greeting": "Good morning, Midya",
+  "totalDuration": "12:41",
+  "currentTime": "0:00",
+  "remaining": "12 min total",
+  "hookCopy": "Good morning, Midya.",
+  "digestIntro": "It's a quiet pre-holiday Sunday, so the signal-to-noise job matters more than usual — most of today's wire is hockey and championship parades. The through-line worth your attention is AI governance: a run of stories this week shows frontier labs shedding safety leaders, agent tools quietly impersonating users, and a federal agency rolling AI out faster than its own people can absorb it. That's not abstract for you — every one of those failures is a case study for your Public-Institution Governance Lens and a reason enrollment and brokerage clients need an adoption checklist before they buy.",
+  "digestReadingTime": "5 min read",
+  "whyItMatters": "It's a quiet pre-holiday Sunday, so the signal-to-noise job matters more than usual — most of today's wire is hockey and championship parades. The through-line worth your attention is AI governance: a run of stories this week shows frontier labs shedding safety leaders, agent tools quietly impersonating users, and a federal agency rolling AI out faster than its own people can absorb it. That's not abstract for you — every one of those failures is a case study for your Public-Institution Governance Lens and a reason enrollment and brokerage clients need an adoption checklist before they buy. On the enrollment side, a new retention figure — two-thirds of international graduates staying to work in Canada — is a recruitment-marketing argument worth banking. And watch the housing signals quietly flashing south of the border; they tend to arrive in Western Canada a quarter or two later. Nothing here demands action today, but the AI-governance thread is building into exactly the thought-leadership lane you're trying to own in 2027.",
+  "audioUrl": "https://umidya.github.io/daily-news/audio/2026-12-20.mp3",
+  "audioDurationSeconds": 761,
+  "audioScript": "Good morning, Midya. It's Sunday, December twentieth, twenty twenty-six — the quiet Sunday before the holidays, when most of the wire is hockey scores and championship parades. So I've done the heavy filtering for you, and what's left is a short, focused briefing with one real spine running through it: AI governance. Let's get into it.\n\nThe most useful thread for your work this morning is a cluster of AI stories that, read together, tell a single story — capability is sprinting, and the controls are falling behind. This is exactly the territory you've been trying to own, so let me walk you through all three, because each one is a different flavour of the same problem.\n\nStart with the Federal Aviation Administration. A whistleblower — an actual air traffic controller — has gone public saying the FAA's rollout of an AI tool called the SMART system has left his colleagues, and I'm quoting, 'confused and frustrated.' His word for how it was done was 'hasty.' Now, sit with that for a second, because this is the single cleanest case study you could ask for. Here is a public institution — safety-critical, highly regulated, the kind of organization that should be the most careful in the world — and it deployed an AI tool faster than its own workforce could absorb it. The technology may well be fine. The failure is organizational: no readiness runway, no change management, no governance layer between 'we bought the tool' and 'our people are using it under pressure.'\n\nThis is the beating heart of your Public-Institution Governance Lens, and I'd flag it as genuine content fuel. The piece you could write almost writes itself: the adoption-before-readiness failure, and the pre-deployment audit checklist that would have caught it. When a university enrollment office or a provincial agency tells you they've 'rolled out an AI assistant,' the FAA is your cautionary tale — not because AI is dangerous, but because deployment without a readiness framework produces confused, frustrated staff and, eventually, a whistleblower. That's a LinkedIn post, maybe a short framework piece, and it lands because it's concrete, it's current, and it's a public institution failing in exactly the way you warn clients about.\n\nSecond story, and this one has teeth for both your real estate and your institutional clients. Axios got hands-on with OpenAI's new agent, Skydive, and the write-up is titled, bluntly, 'the security nightmare hiding inside.' Here's what it does: in their tests, Skydive navigated an online banking portal, bought products on Amazon, and accessed paywalled New York Times articles — gliding past the exact bot defences those sites have spent years building. And here's the crucial detail. It doesn't show up as a bot asking for access. It shows up as you. It moves through your logged-in apps and websites wearing your identity. The very thing that makes it powerful — that it acts as you — is the thing that makes it a brand-new category of security risk.\n\nThink about what that means for a brokerage or an admissions office where staff have access to client financial data, student records, FIPPA-protected information. The moment someone points one of these agents at their work systems to 'save time,' the agent is operating with that employee's full permissions, invisibly. There is no governance framework at most organizations for that scenario yet. This is the agent era arriving in the enterprise before anyone's written the rules, and it's a natural companion piece to the FAA angle: one is about readiness, the other is about identity and access. If you wanted a second thought-leadership shot this week, this is the 'before you let agents touch your systems, answer these three questions' post.\n\nAnd the third story gives you the macro backdrop for both. Axios reports that roughly two dozen senior safety researchers, engineers and ethics leaders have left the top US AI labs — OpenAI, Anthropic, Google — since June. Ten of them cited explicit safety or governance concerns on the way out. One departing Google leader warned of, and this is the phrase that's going to travel, an 'AI Chernobyl.' Now, you and I should be a little sceptical of the drama — 'Chernobyl' is a headline writer's gift, and some of these departures are people leaving to do independent safety work, which is a vote of confidence in the problem, not necessarily a prophecy of doom. But strip the theatrics and the signal is real: the people whose job was to understand and constrain these systems are concluding they can't do it from the inside. For your purposes, this is the context paragraph. When you advise a client to put guardrails on their own AI adoption, the honest framing is: the labs building this technology can't fully control it themselves, which is precisely why you — the institution deploying it — need your own governance layer rather than trusting the vendor's. That's not fear-mongering. That's the defensible, senior-advisor position, and it's the one that ages well.\n\nLet's move to higher education, where there's one number worth banking for your enrollment-marketing work. A new report finds that sixty-six percent of international graduates stay to work in Canada after they finish — compared to forty-four percent in the United States. Two-thirds versus a little under half.\n\nI want you to file that figure, because in the current climate it's a marketing asset, not just a statistic. For two years the story around Canadian international education has been nothing but constraint — caps, permit reductions, the one-hundred-fifty-thousand figure for twenty twenty-seven that we talked about on Friday, the backlog, the political pressure. All of that is real, and it's squeezed the sector hard. But recruitment is ultimately a value proposition, and the strongest value proposition an international student can hear right now is: if you come here and succeed, you're far more likely to actually build a life and a career here than you would be south of the border. Sixty-six to forty-four is a differentiator you can put on a landing page, in a parent-facing brochure, in a recruiter's talking points.\n\nThe nuance to hold, and the reason I'd want to read the full report before you quote it, is that retention is partly a policy artifact — post-graduation work permits, express-entry pathways, the structures that make staying possible. Those structures are exactly what's being tightened. So the honest version of this for a client is: this is a genuine competitive advantage today, and it's an advantage worth marketing hard precisely because it may narrow. Use the strength while it's unambiguous. That's the kind of data-literate, slightly contrarian read that separates a marketing advisor from a brochure writer.\n\nNow real estate, where today's stories are macro signals rather than local events, but they're the kind your husband's brokerage conversations turn on. HousingWire's Logan Mohtashami put out his year-end read on the twenty twenty-six housing market, and his frame is 'a tale of two halves.' His core argument is that the key mortgage-rate level held in the data once again this year — the market behaved around that threshold the way his model predicted, a split year with distinct first and second acts. I won't pretend that's a Canadian number, but the underlying lesson travels: rates are still the master variable, and the market is disciplined around a key level rather than running away in either direction. Going into twenty twenty-seven, that's the sober base case to carry into any brokerage planning conversation — not a boom, not a crash, a market pinned to the rate.\n\nThe second signal is sharper and worth watching. US homebuilder confidence just plunged to a fifteen-year low — sentiment levels we haven't seen since the aftermath of the last major housing downturn. Builder confidence is a leading indicator; it reflects what the people putting up houses expect demand and financing to do next, and right now they're deeply pessimistic. Here's why it matters for you specifically: these US signals have a way of arriving in Western Canadian markets a quarter or two later. A collapse in builder sentiment feeds through to starts, to supply, and eventually to pricing dynamics. It's not a reason to do anything today, but it's the kind of thing you'd want on the radar if you're advising on the commercial-investment or new-development side, where the lead times are long and the cost of being surprised is high. I'd keep an eye on whether Canadian builder sentiment and CMHC's next read move in the same direction.\n\nClose to home now, and it's a good-news weekend on the hill. First, an update on the Sun Peaks story we touched on Friday, when the resort outlined its future growth plans. Castanet has followed up with the detail — the resort's investment program, its innovation push, and the infrastructure upgrades it's making heading into the holiday rush. Taken together with Friday's piece, the picture is a resort in genuine expansion mode, which is relevant to you not just as someone who lives there and owns property there, but because resort-town real estate values track directly to that kind of capital commitment. When a resort invests in itself, it's underwriting the long-term value of everything around it.\n\nAnd second, the racing has arrived. The Capital Power Nor-Am Cup — Alpine Canada's circuit — opened its season right there on the Sun Peaks hill this week. That's a nice shot of national visibility for the resort just as the holiday crowd rolls in, and with all thirteen lifts open well ahead of schedule thanks to that early snow, Sun Peaks is heading into the busiest stretch of the year in strong shape. A small thing, but a cheerful one, and a reminder that the place you call home is having a very good December.\n\nTwo global items to keep you current as a senior leader, and then I'll let you go.\n\nFirst, a Canadian economic story with real strategic weight. Non-US exports are soaring as Canada works deliberately to diversify its trade. Prime Minister Carney has spent his time in office circling the globe, shaking hands and promoting economic ties, and the data is starting to show the effect — Canadian goods finding more markets outside the United States. The why-it-matters here is bigger than one quarter's numbers. For your entire professional life, the default assumption of Canadian business has been that the US is the market. A structural pivot away from that dependence reshapes everything downstream — which sectors grow, where investment flows, and, relevant to you, which international markets Canadian universities should be prioritizing for recruitment and which regions Western Canadian commercial real estate should be watching for inbound capital. Trade diversification isn't an abstraction; it redraws the map your clients operate on. Worth tracking through twenty twenty-seven.\n\nSecond, briefly, on the geopolitical front: Trump is preparing for his first meeting with Israel's new prime minister, Gadi Eisenkot, with a wide-ranging agenda aimed at drafting a joint Middle East playbook. The subtext is frustration — two years of working with Netanyahu's government left many of the region's conflicts still festering, and both the US team and the new Israeli leadership feel it. Nothing actionable for you here, but it's the kind of development that moves energy markets and shipping routes, so it's worth being aware the conversation has reset with new players at the table.\n\nThat's your Sunday, Midya — short by design, because the news was thin and padding it with hockey scores wouldn't serve you. The one thread I'd pull on this week is the AI-governance cluster: the FAA rollout and the Skydive agent story are, between them, a ready-made two-part series on why institutions need their own guardrails rather than trusting the vendors who, as that safety exodus shows, can't fully control these systems themselves. That's your lane, it's timely, and the holiday lull is actually a good window to write while everyone else is offline. Bank the sixty-six-percent retention figure for your enrollment clients while it's still an unambiguous advantage. And enjoy the hill — it's having a very good December. I'll be back tomorrow.",
+  "topStories": [
+    {
+      "id": "story-ai-0",
+      "category": "AI & Tech",
+      "headline": "FAA whistleblower says AI rollout left air traffic controllers 'confused and frustrated'",
+      "summary": "A controller says the 'hasty integration' of an AI tool called SMART confused colleagues, a textbook case of a public institution deploying AI faster than its workforce could absorb it.",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
+      "contentAngle": "Public-institution AI governance: the 'adoption-before-readiness' failure as the core of your pre-deployment audit checklist for public-sector clients."
+    },
+    {
+      "id": "story-ai-1",
+      "category": "AI & Tech",
+      "headline": "The security nightmare hiding inside OpenAI's Skydive",
+      "summary": "OpenAI's agent navigates banking portals, buys on Amazon and slips past bot defences by showing up not as a bot but as you — handing security teams a brand-new category of risk.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://images.axios.com/p2BdanrUAdTlY1g6d6LlO2qzwlY=/393x0:1473x1080/320x320/2026/10/21/1792610587634.jpeg",
+      "contentAngle": "AI governance: agents that impersonate the user — the question every brokerage and institution should answer before letting staff point agents at their systems."
+    },
+    {
+      "id": "story-ai-2",
+      "category": "AI & Tech",
+      "headline": "'AI Chernobyl': inside the safety brain drain hitting OpenAI, Anthropic and Google",
+      "summary": "About two dozen senior safety and ethics leaders have left top labs since June, ten citing explicit governance concerns — a signal that frontier capability is outrunning the industry's ability to control it.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://images.axios.com/fNuL-SRmOeHEdBCz9dLefTZo-GQ=/128x128/smart/2026/12/19/1797647545802.jpg"
+    }
+  ],
+  "digestStories": [
+    {
+      "id": "story-ai-0",
+      "category": "AI & Tech",
+      "headline": "FAA whistleblower says AI rollout left air traffic controllers 'confused and frustrated'",
+      "summary": "A controller says the 'hasty integration' of an AI tool called SMART confused colleagues, a textbook case of a public institution deploying AI faster than its workforce could absorb it.",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
+      "contentAngle": "Public-institution AI governance: the 'adoption-before-readiness' failure as the core of your pre-deployment audit checklist for public-sector clients."
+    },
+    {
+      "id": "story-ai-1",
+      "category": "AI & Tech",
+      "headline": "The security nightmare hiding inside OpenAI's Skydive",
+      "summary": "OpenAI's agent navigates banking portals, buys on Amazon and slips past bot defences by showing up not as a bot but as you — handing security teams a brand-new category of risk.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://images.axios.com/p2BdanrUAdTlY1g6d6LlO2qzwlY=/393x0:1473x1080/320x320/2026/10/21/1792610587634.jpeg",
+      "contentAngle": "AI governance: agents that impersonate the user — the question every brokerage and institution should answer before letting staff point agents at their systems."
+    },
+    {
+      "id": "story-ai-2",
+      "category": "AI & Tech",
+      "headline": "'AI Chernobyl': inside the safety brain drain hitting OpenAI, Anthropic and Google",
+      "summary": "About two dozen senior safety and ethics leaders have left top labs since June, ten citing explicit governance concerns — a signal that frontier capability is outrunning the industry's ability to control it.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://images.axios.com/fNuL-SRmOeHEdBCz9dLefTZo-GQ=/128x128/smart/2026/12/19/1797647545802.jpg"
+    },
+    {
+      "id": "story-intl_students_canada-0",
+      "category": "Higher Ed",
+      "headline": "66% of international graduates stay to work in Canada, versus 44% in the US",
+      "summary": "A new report finds two-thirds of international graduates remain to work in Canada, far above the US figure — a retention story that's a direct recruitment-marketing asset amid the study-permit squeeze.",
+      "source": "VnExpress International",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUTdoSG5zTUpQb1NLZmt5V0RWS0JSN185S2R4VTNQT3VWZjNPZVF4ZFdKUEdrTDdrWkxtSFQ5clpKZ2JMY3g5WlpLSGZKRmdfeG51Tm5LX25HY21hYzFwN2NlWWs1QzI5UGhlNWZvMDFpVl9MNVFsS3FObFBKdWFZR2oxeHZmekYtU0ZGQlU2VjdGTENtUEt5R1NILW9EWUxsMTJxckp0eHB0QmlXMDZUNjZzOHdyZV9xQ294VW95Umg1TGtuZHhqeWNEaFJpSDlyLS1v?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university"
+    },
+    {
+      "id": "story-canadian_real_estate-0",
+      "category": "Real Estate",
+      "headline": "The housing market in 2026: a tale of two halves",
+      "summary": "HousingWire's year-end read argues the key mortgage-rate level held once again in the data, framing a split year that sets up 2027 expectations for both residential and the rate-sensitive commercial side.",
+      "source": "HousingWire",
+      "url": "https://www.housingwire.com/articles/2026-10-year-yield/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "house",
+      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/HousingWire_editorial_p_0dda4c.png"
+    },
+    {
+      "id": "story-canadian_real_estate-1",
+      "category": "Real Estate",
+      "headline": "US homebuilder confidence plunges to a 15-year low",
+      "summary": "Builder sentiment has cratered to levels unseen since the last major downturn, a warning for the broader economy — and the kind of US signal that tends to reach Western Canadian markets a quarter or two later.",
+      "source": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdGZrQno2UU8wVjZXMVdGblhZb3E3bVc5RTRfa2lZbm9kd2ZMdy1nTDM0ajNEbnhJRWxFT09MRmFaRzlWeVJrbmoyeUVuYkowVGJUeHlnQURxQ21leVF3c1dKR2Y4UmdRdlRROEhnUzRudHNwWGRIV20xU1N6d1hMVHNLV0FIWS1KMEJRODFFX1ZTT3JRenE3M3VfQUJaQ3lTNEl0WHVKZU5jdU9iNS1kel8wNGp1NTM3a2dWLUdjelZidS1DZUxMNmlGa3dwa3JqZ2ZadDIyX1hFeWtfWHpIVXU0NEJvclNlbUE2Mm14cw?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "house"
+    },
+    {
+      "id": "story-kamloops_sun_peaks-0",
+      "category": "Local News",
+      "headline": "An update: Sun Peaks details investment and infrastructure upgrades",
+      "summary": "Following Friday's growth-plans story, Castanet lays out the resort's investment, innovation and infrastructure upgrade program heading into the holiday season.",
+      "source": "Castanet",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdnRlazFGcXVkMm4yU1loWkl6b01JdHAzM0NILUNlaVM4cjBPbThOUG9WY0JJYkljYmExZWt3UXVNLV9ueF9vc1FDSEQ2Z0d5STc2UXowTTlXYjNLOWpmSUxQYTVxWERQZmdNYkhMVm9GV2NTTGNRZzVsSXFnbk5xMVc0Nm5iQ2gweXVsdkxXREoyV2NXNUtBSzBvYk5hWFVidmZlSzAtblNVZ2xWMTNZMkRwRGhmV00?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "mountains"
+    },
+    {
+      "id": "story-kamloops_sun_peaks-1",
+      "category": "Local News",
+      "headline": "Capital Power Nor-Am Cup opens its season at Sun Peaks Resort",
+      "summary": "Alpine Canada's Nor-Am Cup kicks off the racing season on the Sun Peaks hill, a visibility win for the resort ahead of the holiday rush.",
+      "source": "Alpine Canada",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ2ZJeEVCRFdwa2pTYkNIb0R3QzEycmpiRWcyZGdfdEY0VDh5dGxKcWdHUUJoNkJ4d1h3REgxN3FWNXE2OXdqZFdqOXlEb0dtVmRGcjRuakVYX3p3elZzTjVKZnZ1U1lYZ3Q3WGxsN0RYRmNVekdxcnVTeFZZSXduMndyY1VXa3oyWXBlTzVNaXE?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "mountains"
+    },
+    {
+      "id": "story-global_business_tech-0",
+      "category": "Global",
+      "headline": "Non-US exports soar as Canada works to diversify its trade",
+      "summary": "Non-US exports are climbing as Carney circles the globe promoting economic ties, part of a deliberate push to reduce Canada's dependence on the American market.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://cfjctoday.com/2026/12/20/non-u-s-exports-soar-as-canada-works-to-diversify-its-global-trade-tries/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "globe",
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2Fef00669e-e468-496b-a1e9-10715b264af4%2F6cba7475e2f85c0c4c2d437dc2bd1980cd694e49575576dd1b8bd67dd52701a3.jpg"
+    },
+    {
+      "id": "story-global_business_tech-1",
+      "category": "Global",
+      "headline": "Trump looks to chart a post-Netanyahu course in first meeting with Eisenkot",
+      "summary": "Trump and his national security team plan a wide-ranging agenda with new Israeli PM Gadi Eisenkot, aiming to draft a joint Middle East playbook as border conflicts keep festering.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/19/trump-eisenkot-meeting-agenda",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "globe",
+      "imageUrl": "https://images.axios.com/TkqekohuDyd5uMsO4FbUg2iCcqQ=/512x0:1592x1080/320x320/2026/12/18/1797628135859.jpeg"
+    }
+  ],
+  "audioChapters": [
+    {
+      "id": "c1",
+      "title": "AI & Tech",
+      "category": "AI & Tech",
+      "duration": "4:50",
+      "startSeconds": 21
+    },
+    {
+      "id": "c2",
+      "title": "Higher Education",
+      "category": "Higher Ed",
+      "duration": "1:49",
+      "startSeconds": 310
+    },
+    {
+      "id": "c3",
+      "title": "Real Estate & AirBnB",
+      "category": "Real Estate",
+      "duration": "1:54",
+      "startSeconds": 420
+    },
+    {
+      "id": "c4",
+      "title": "Local News",
+      "category": "Local News",
+      "duration": "1:16",
+      "startSeconds": 533
+    },
+    {
+      "id": "c5",
+      "title": "Global News",
+      "category": "Global",
+      "duration": "1:45",
+      "startSeconds": 609
+    }
+  ],
+  "upNext": {
+    "id": "story-ai-1",
+    "category": "AI & Tech",
+    "headline": "The security nightmare hiding inside OpenAI's Skydive",
+    "summary": "OpenAI's agent navigates banking portals, buys on Amazon and slips past bot defences by showing up not as a bot but as you — handing security teams a brand-new category of risk.",
+    "source": "Axios",
+    "url": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
+    "readingTime": "2 min read",
+    "audioSegmentLength": "—",
+    "thumbnailKind": "chip",
+    "imageUrl": "https://images.axios.com/p2BdanrUAdTlY1g6d6LlO2qzwlY=/393x0:1473x1080/320x320/2026/10/21/1792610587634.jpeg",
+    "contentAngle": "AI governance: agents that impersonate the user — the question every brokerage and institution should answer before letting staff point agents at their systems."
+  },
+  "mainStory": {
+    "id": "story-ai-0",
+    "category": "AI & Tech",
+    "headline": "FAA whistleblower says AI rollout left air traffic controllers 'confused and frustrated'",
+    "summary": "A controller says the 'hasty integration' of an AI tool called SMART confused colleagues, a textbook case of a public institution deploying AI faster than its workforce could absorb it.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "readingTime": "2 min read",
+    "audioSegmentLength": "—",
+    "thumbnailKind": "chip",
+    "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
+    "contentAngle": "Public-institution AI governance: the 'adoption-before-readiness' failure as the core of your pre-deployment audit checklist for public-sector clients."
+  },
+  "heroImageUrl": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024"
+}
