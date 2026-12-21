@@ -12,19 +12,19 @@
       <link>https://umidya.github.io/daily-news</link>
     </image>
     <language>en-CA</language>
-    <lastBuildDate>Sun, 20 Dec 2026 11:35:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:36:15 +0000</lastBuildDate>
     <itunes:author>Daily News</itunes:author>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <item>
-      <title>Daily News for Sunday, December 20, 2026</title>
-      <link>https://umidya.github.io/daily-news/digests/2026-12-20.html</link>
-      <description>It's a quiet pre-holiday Sunday, so the signal-to-noise job matters more than usual — most of today's wire is hockey and championship parades. The through-line worth your attention is AI governance: a run of stories this week shows frontier labs shedding safety leaders, agent too...</description>
-      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-20.mp3</guid>
-      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-20.mp3" length="12183552" type="audio/mpeg"/>
-      <pubDate>Sun, 20 Dec 2026 14:00:00 +0000</pubDate>
+      <title>Daily News for Monday, December 21, 2026</title>
+      <link>https://umidya.github.io/daily-news/digests/2026-12-21.html</link>
+      <description>Today is a year-end-reflection day across your sector feeds, and that's actually useful: the think-pieces landing this week are the raw material for the 2027 point-of-view content you want to be publishing in January, not just reading. The dominant thread is AI's transition from ...</description>
+      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-21.mp3</guid>
+      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-21.mp3" length="12552960" type="audio/mpeg"/>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
