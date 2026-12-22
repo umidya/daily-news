@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 2,
+  "date": "Tuesday, December 22, 2026",
+  "dateIso": "2026-12-22",
+  "greeting": "Good morning, Midya",
+  "totalDuration": "16:22",
+  "currentTime": "0:00",
+  "remaining": "16 min total",
+  "hookCopy": "Good morning, Midya.",
+  "digestIntro": "Today's through-line is AI governance meeting the ground truth of how institutions actually operate — and that's squarely your territory. A Kamloops post-secondary IT leader going public about AI-fuelled cyberattacks, Anthropic's safety pledge looking hollow under scrutiny, and an 8.5-million-record UK tax-authority breach all point to the same advisory message you can own: AI capability is outrunning the governance scaffolding, and public institutions are the most exposed. On the enrolment side, Australia's self-inflicted 2027 warning and the rising real cost of a single study-permit refusal give you fresh, data-grounded material for the higher-ed recruitment conversation heading into the new year.",
+  "digestReadingTime": "7 min read",
+  "whyItMatters": "Today's through-line is AI governance meeting the ground truth of how institutions actually operate — and that's squarely your territory. A Kamloops post-secondary IT leader going public about AI-fuelled cyberattacks, Anthropic's safety pledge looking hollow under scrutiny, and an 8.5-million-record UK tax-authority breach all point to the same advisory message you can own: AI capability is outrunning the governance scaffolding, and public institutions are the most exposed. On the enrolment side, Australia's self-inflicted 2027 warning and the rising real cost of a single study-permit refusal give you fresh, data-grounded material for the higher-ed recruitment conversation heading into the new year. And in real estate, the review-response gap is a tidy, practical hook for the AI-in-brokerage-operations lane your husband's firm lives in. Watch the governance thread especially — it's the cleanest bridge between client work and the thought-leadership platform you're building for 2027.",
+  "audioUrl": "https://umidya.github.io/daily-news/audio/2026-12-22.mp3",
+  "audioDurationSeconds": 982,
+  "audioScript": "Good morning, Midya. It's Tuesday, December twenty-second, twenty twenty-six — three days from Christmas, and the news cycle is quieter on volume but unusually sharp on the one theme that sits right at the centre of your practice: AI capability is sprinting ahead of the governance built to contain it. Let's get into it.\n\nWe'll start close to home, in Kamloops. Castanet is reporting that the information-technology chief at Thompson Rivers University has gone on the record warning that artificial intelligence is fuelling a measurable surge in cyberattacks against the institution. The specific concern is that generative AI has lowered the cost and raised the quality of phishing and social-engineering campaigns — the fake emails, the convincing impersonations, the targeted messages that used to be easy to spot and now aren't. When a senior public-institution technology leader says this out loud, in public, it's worth paying attention, because it reframes the AI conversation on campus. For the last two years the dominant story at colleges and universities has been AI as opportunity — chatbots for enrolment, AI for marketing, AI for student services. This is the other half of the ledger finally getting airtime: AI as attack surface.\n\nHere's why this matters so much for the work you do. Every time you advise a Canadian post-secondary client to adopt an AI tool — whether it's a recruitment chatbot, an AI-assisted content engine, or a generative-search visibility play — you are, implicitly, expanding that institution's exposure. The lesson from TRU isn't to slow down. It's that governance has to keep pace with capability. That's the phrase I'd anchor a piece of content around. When you bring your public-institution governance lens into a room — FIPPA, BC data residency, vendor-risk review — this story is the proof point. You can tell a prospect: the same AI that makes your enrolment funnel smarter is making the people attacking your enrolment data smarter too, and if your enablement roadmap doesn't have a matching security-and-privacy roadmap riding alongside it, you've built half a bridge. There's a genuine thought-leadership post here — call it the 'governance keeps pace with capability' audit, a checklist any VP of enrolment or CIO could run before signing the next AI contract. That's commentary that's practical, defensible, and distinctly yours.\n\nStaying on that governance thread, the biggest AI story of the day broke from Axios, and it's about Anthropic. You'll remember Anthropic has built its entire brand on being the safety-conscious adult in the room — the lab that pledged to 'pace the frontier,' to deliberately slow down frontier model development in the name of safety. Well, a dozen people close to the company tell Axios that pledge is, in their words, largely hollow. The claim is that while Anthropic publicly delays certain model training, it is quietly continuing the advanced research that will supercharge its next generation of models anyway. So the pause is more of a narrative than a brake.\n\nI want you to sit with why this matters beyond the tech-industry gossip. You advise clients — especially public institutions — on which AI vendors to trust and how to frame that trust to their own stakeholders. 'We chose the safety-first vendor' is a sentence a lot of procurement teams want to be able to say. This story complicates that sentence. It's a reminder that a vendor's safety marketing and a vendor's actual behaviour can diverge, and that your governance recommendations shouldn't rest on a logo or a press release — they should rest on contractual terms, data-handling commitments, and auditable controls. When you're sitting across from a risk-averse Canadian institution, the takeaway is: don't outsource your safety judgment to the vendor's brand. That's a mature, credible position, and it's exactly the kind of nuance that separates a consultant from a cheerleader.\n\nSecond AI item, and this one points toward where marketing is heading. The Verge reports Meta has given its Muse AI agents the ability to talk to each other. The new Muse Network lets your personal agent connect with the agents owned by your family, friends, and colleagues, so they can coordinate in the background and swap information to keep everyone on the same page. Now, strip away the consumer framing and look at what's actually being built: agent-to-agent interoperability. We are moving from a world where one person queries one AI, toward a world where AI agents negotiate and transact with other AI agents on our behalf. For a marketer, that's a profound shift. If a consumer's agent is the one gathering information, comparing options, and shortlisting before a human ever sees anything, then the question 'is my brand visible to AI?' becomes 'is my brand legible to the agents doing the shortlisting?' That's your AI Search Readiness thesis, extended one level deeper. Today you audit how brands show up in AI Overviews and ChatGPT. Tomorrow the audit includes whether your content is structured for an agent to parse and recommend. Keep this one in your back pocket — it's a trend-line story, not an urgent one, but it's directionally important for the platform you're building.\n\nAnd a lighter third item to round out the AI section, from MIT Technology Review: a piece answering five existential questions about AI in science — how far autonomous 'AI scientists' can actually push discovery, and where the hype outruns the evidence. I flag it mostly as a useful corrective. We're in the season of breathless year-end AI retrospectives, and this one does the opposite — it asks sober questions about what AI genuinely can and cannot do in a rigorous domain. That skeptical, evidence-first posture is a good tone to borrow when you're writing for institutional audiences who are tired of being sold.\n\nOn the marketing and business front, there's a signal worth noting from Nike. Marketing Dive reports Nike is slashing its brand-marketing investment and shifting that spend down to the local level, as part of its 'Full Stride Ahead' turnaround plan. This comes with revenue down eleven percent in the most recent quarter, so it's a company under real pressure reallocating resources. The interesting part isn't the cut — struggling companies cut marketing all the time. It's the direction: away from big, top-of-funnel brand spend and toward local activation. That's a thesis a lot of CMOs are testing right now — that in a fragmented, AI-mediated media environment, broad brand advertising delivers less measurable return than tightly-targeted local engagement. Whether Nike is right or simply retreating is the open question. But for your consulting lane, it's a useful data point: even one of the most iconic brand-builders on earth is questioning the ROI of classic brand marketing. When you talk to higher-ed clients about where to put limited marketing dollars, the national-versus-local, brand-versus-performance tension is live, and now you've got a marquee example to cite.\n\nNow to higher education and international students, where there are three threads worth connecting. The anchor is a piece from The PIE News headlined, memorably, 'Far easier to demolish than it is to rebuild' — a warning out of Australia for twenty twenty-seven. Australian sector leaders are describing what they call a self-inflicted crisis: the enrolment caps and visa tightening that cooled their international market have done damage that will be slow and expensive to reverse. Interestingly, not everyone agrees it's all downside — some point to a more discerning student population and a growing role for transnational education as a silver lining. But the headline sentiment is the one to hold onto: it is far easier to demolish an international-education pipeline than to rebuild it.\n\nI don't need to draw the Canadian parallel too hard for you — you live it. Canada has been through its own cap era, its own study-permit tightening, its own softening demand. Australia is effectively a time machine showing one possible version of our next two years. The strategic read for your clients is that the institutions who treat this as a permanent contraction and gut their recruitment capability will be the slowest to recover when the cycle turns. The ones who hold their nerve, protect their brand, and get smarter about which markets and which students they pursue will rebuild faster. That's a genuinely useful framing for a college planning its twenty twenty-seven recruitment budget right now.\n\nThe second thread puts a number on the student side of that equation. The Tribune reports, via an advisory firm, that a single Canada study-permit refusal can now cost an Indian family over one lakh rupees plus a lost academic year. Think about what that does to decision-making in Canada's single largest source market. When the downside risk of applying to Canada rises — real money, real time, real uncertainty — families get more cautious and more comparison-driven. They don't just ask 'can I get into a Canadian school,' they ask 'what's my probability of actually getting the permit, and is another country a safer bet?' For institutions, that means the quality of your offer, the clarity of your communication, and the perceived reliability of the pathway matter more than ever. Reassurance and transparency become part of the marketing, not just an afterthought.\n\nAnd the third thread shows where the displaced demand goes. Bloomberg reports foreign business schools are bringing their MBA programs directly to India — planting campuses on the ground rather than importing students — explicitly because the US and UK are tightening student-visa rules. This is the transnational-education shift made concrete. Instead of the student coming to the institution, the institution goes to the student. For Canada, that's a structural challenge: if a prospective student can get a respected foreign credential without leaving home, the whole value proposition of 'come study in Canada' has to work harder to justify the move, the cost, and the permit risk. I'd put these three stories together in your mind as a single narrative — demand is becoming more discerning, more risk-aware, and more reachable at home — and I think there's a strong end-of-year reflection piece in it for a higher-ed audience.\n\nOn to real estate, and a practical one that lands right in your AI-in-brokerage-operations lane. HousingWire, citing BrightLocal's twenty twenty-six data, reports that eighty-nine percent of consumers now expect a business to respond to reviews — but only fifty-one percent of owners actually reply. That's a yawning gap, and in real estate it's a costly one, because reviews are a direct input into whether a prospect picks up the phone. Here's the angle I'd want you to own: this is a textbook AI operations use case. An AI-assisted workflow can monitor review platforms in real time, flag negatives instantly, and draft on-brand, human-reviewable responses so a busy brokerage never leaves a review sitting for days. And there's a second layer that ties back to your search-readiness thesis — review signals and local reputation now feed generative search. When someone asks an AI assistant for a good agent in Langley or a brokerage in Edmonton, the volume, recency, and sentiment of reviews shape what gets surfaced. So responding to reviews isn't just customer service anymore; it's AI-visibility hygiene. That's a crisp, useful post for the real-estate side of your practice, and a concrete thing your husband's brokerage teams could implement tomorrow.\n\nInternationally, one story earns a mention because it rhymes with the governance theme running through today's briefing. The BBC reports HMRC — the UK's tax authority — is denying accusations it tried to cover up a hack that exposed the data of eight and a half million people. A member of parliament is demanding the agency explain why it chose to hide the breach from the public. Set aside the UK politics; the lesson is universal and it's one you can carry into every public-institution conversation. The reputational damage from a breach is bad. The reputational damage from being seen to conceal a breach is far worse, and it compounds. When you advise institutions on AI and data governance, breach-disclosure posture belongs in the conversation — not as a legal afterthought, but as a trust asset. The organizations that have decided in advance how they'll communicate when something goes wrong are the ones that survive the something going wrong. That's a defensible, grown-up position, and it pairs neatly with the TRU cyberattack story we opened with.\n\nNow to health, where STAT News — which clears our evidence bar — has a cluster of items worth your attention, two of them directly relevant to you and your family. First, a sharp opinion piece from two pharmacology researchers on the influencer-driven push to prescribe testosterone for women. Their argument is blunt: there is no FDA-approved testosterone product for women, the clinical-trial evidence is thin, and social-media echo chambers are racing ahead of the actual data. This is a women's-health story that's easy to get wrong because the marketing is so confident and the science is so cautious. Their line — an echo chamber is not a substitute for clinical evidence — is a good one to remember any time a wellness trend arrives fully formed with testimonials but no trials behind it.\n\nSecond, a lung-cancer screening piece, also in STAT, arguing that expanding screening could drive one of the largest reductions in cancer mortality of the coming decade — but that uptake is dismally low, and crucially, it's not patients' fault. The barriers are structural: how screening is offered, how it's incentivized, how the system reaches eligible people. The practical takeaway for any of us is that these high-value screenings exist and work, and it's worth being proactive rather than waiting for the system to come to you.\n\nAnd third, a STAT piece on a new conversation parents and physicians are increasingly having with teenagers — about unregulated peptides. There's a growing interest in these compounds among young adults and teens, often sourced outside any regulatory oversight, and parents and doctors are navigating genuinely unfamiliar territory around safety and off-label use. If there are teenagers anywhere in your orbit, it's simply useful to know this is now part of the landscape.\n\nFinally, one item for general awareness. CFJC reports that Canada's new chief public health officer, Dr. Joss Reimer, just weeks into the role, has named mental health, climate change, and measles as the issues most on her mind. The measles mention connects to guidance we touched on recently about some adults needing additional protection. I flag it lightly — nothing alarming, nothing BC-specific — but as the person in your family who tracks this, it's worth noting that measles is squarely back on the national public-health radar heading into the new year, and a quick check of your family's vaccination status is a reasonable holiday to-do.\n\nThat's your briefing for the twenty-second, Midya. If there's one thread to pull through the holiday break, it's the governance one — the TRU warning, the Anthropic reality-check, the HMRC breach all telling the same story: the institutions you serve are adopting AI faster than they're protecting themselves, and that gap is exactly where your public-institution governance lens earns its keep. There's a strong piece of thought leadership waiting in that, and the quiet week between now and the new year is a good time to draft it. Enjoy the slower days, keep an eye on the Coquihalla if you're moving between Sun Peaks and the city, and I'll be back with the next one. Talk soon.",
+  "topStories": [
+    {
+      "id": "story-watchlist-0",
+      "category": "Watchlist",
+      "headline": "Thompson Rivers University IT chief warns AI is fuelling a surge in cyberattacks",
+      "summary": "TRU's technology leader says generative AI is accelerating the volume and sophistication of attacks on the institution, as phishing and social-engineering campaigns grow harder to detect.",
+      "source": "Castanet Kamloops",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb3RMSTBrUjV6cXJPT3R0bXlhT0hwT3BxbGhXRkxfbVkycTBYRjJwUEROSXliSkxOSDg4U0Uyc1FSRERCVkplb1BpNGlUVkRLWms3RU9LNDBJRXpQbmhIQnpVczhLdjZGUUotQ2JqVF9PcjdjVUVienEwaXVyLXM1dUkydUV0aFcwSFlOLVFzbTZfOXg0RTFqUWZGOUc0N2Q4UjZYc2hJWUxVOHJZb25JQmV0NmxUOWhYbzZOQ1NEUjU1M29MaWZPVEI2djY?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "bars",
+      "contentAngle": "Public-institution AI governance: the case for pairing any AI-enablement rollout at a Canadian college with a hardened security-and-FIPPA posture — the 'governance keeps pace with capability' audit angle."
+    },
+    {
+      "id": "story-ai-0",
+      "category": "AI & Tech",
+      "headline": "Anthropic's much-touted AI 'pause' isn't actually slowing it down",
+      "summary": "A dozen industry insiders tell Axios Anthropic's pledge to 'pace the frontier' is largely hollow, as the company keeps advancing the research feeding its next models — undercutting its safety-first positioning.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://images.axios.com/iCR68kZc2_sMsjQmVFkrt6PfScY=/0x0:1080x1080/320x320/2026/12/21/1797886806980.jpeg"
+    },
+    {
+      "id": "story-ai-1",
+      "category": "AI & Tech",
+      "headline": "Meta's Muse agents can now talk to each other",
+      "summary": "Meta's new Muse Network lets personal AI agents coordinate across family, friends and colleagues, exchanging information in the background — an early look at consumer agent-to-agent interoperability.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200"
+    }
+  ],
+  "digestStories": [
+    {
+      "id": "story-watchlist-0",
+      "category": "Watchlist",
+      "headline": "Thompson Rivers University IT chief warns AI is fuelling a surge in cyberattacks",
+      "summary": "TRU's technology leader says generative AI is accelerating the volume and sophistication of attacks on the institution, as phishing and social-engineering campaigns grow harder to detect.",
+      "source": "Castanet Kamloops",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb3RMSTBrUjV6cXJPT3R0bXlhT0hwT3BxbGhXRkxfbVkycTBYRjJwUEROSXliSkxOSDg4U0Uyc1FSRERCVkplb1BpNGlUVkRLWms3RU9LNDBJRXpQbmhIQnpVczhLdjZGUUotQ2JqVF9PcjdjVUVienEwaXVyLXM1dUkydUV0aFcwSFlOLVFzbTZfOXg0RTFqUWZGOUc0N2Q4UjZYc2hJWUxVOHJZb25JQmV0NmxUOWhYbzZOQ1NEUjU1M29MaWZPVEI2djY?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "bars",
+      "contentAngle": "Public-institution AI governance: the case for pairing any AI-enablement rollout at a Canadian college with a hardened security-and-FIPPA posture — the 'governance keeps pace with capability' audit angle."
+    },
+    {
+      "id": "story-ai-0",
+      "category": "AI & Tech",
+      "headline": "Anthropic's much-touted AI 'pause' isn't actually slowing it down",
+      "summary": "A dozen industry insiders tell Axios Anthropic's pledge to 'pace the frontier' is largely hollow, as the company keeps advancing the research feeding its next models — undercutting its safety-first positioning.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://images.axios.com/iCR68kZc2_sMsjQmVFkrt6PfScY=/0x0:1080x1080/320x320/2026/12/21/1797886806980.jpeg"
+    },
+    {
+      "id": "story-ai-1",
+      "category": "AI & Tech",
+      "headline": "Meta's Muse agents can now talk to each other",
+      "summary": "Meta's new Muse Network lets personal AI agents coordinate across family, friends and colleagues, exchanging information in the background — an early look at consumer agent-to-agent interoperability.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200"
+    },
+    {
+      "id": "story-ai-2",
+      "category": "AI & Tech",
+      "headline": "AI in science: five existential questions, answered",
+      "summary": "MIT Technology Review tackles how far autonomous AI 'scientists' can actually push discovery, and where the hype outruns the evidence — a useful counterweight to end-of-year AI triumphalism.",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AI-2-_Full-1a.jpg?resize=1200,600"
+    },
+    {
+      "id": "story-marketing-0",
+      "category": "Marketing",
+      "headline": "Nike slashes brand-marketing investment, shifts spend to local level",
+      "summary": "With revenue down 11% last quarter, Nike is reallocating brand dollars toward local activation under its 'Full Stride Ahead' plan — a notable signal on where a storied brand sees marketing ROI now.",
+      "source": "Marketing Dive",
+      "url": "https://www.marketingdive.com/news/nike-slashes-brand-marketing-investment-shifts-spend-to-local-level/886411/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "megaphone"
+    },
+    {
+      "id": "story-intl_students_canada-0",
+      "category": "Higher Ed",
+      "headline": "'Far easier to demolish than to rebuild': Australia's 2027 warning to international education",
+      "summary": "Sector leaders warn Australia's enrolment caps have triggered a self-inflicted crisis, even as others point to more discerning students and a bigger role for transnational education — a cautionary parallel for Canada's own cap era.",
+      "source": "The PIE News",
+      "url": "https://thepienews.com/far-easier-to-demolish-than-it-is-to-rebuild-australias-2027-warning/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university",
+      "imageUrl": "https://thepienews.com/wp-content/uploads/2026/12/iStock-2296326610.jpg"
+    },
+    {
+      "id": "story-intl_students_canada-1",
+      "category": "Higher Ed",
+      "headline": "A single Canada study-permit refusal can cost Indian families over ₹1 lakh and a lost academic year",
+      "summary": "An advisory firm quantifies the stakes of rising refusal rates for Indian applicants, underscoring how affordability and risk perception are reshaping Canada's largest source market.",
+      "source": "The Tribune",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOS3F3S2V3Tk9PYUh5QmR3cEJQQ3A0OGVpU3dWeWZtOURoLTBrWElRWTRUZlpwN09aanJVc0VtYnEzbGJ1bXYxWVZ3a1o1MzVuQUxyUnQ5LTFDNjZsZGVuWkx2N3Z0aFV1N3VKR3BFWTloSEpFV3pZRUFDWDMwUVBHbG9XeFJKUzh2QUt0VkJGY01lb3MwY052WFFXcmt2czRqMmQ0a1RTS0hDajAxekNzcG4yekpDTVZqMXpZWVVub2tnSmt2ck5OX1E3V1h3Q3hoWDhPWkQwZzNZSmh0QVFGejhwNGhhaVJrYjdfRWo2ZmlfSjctbWYxMUk2Uk13WUczREVzQno4MTFoT0hoQ3hiNDgzeFjSAZQCQVVfeXFMTktxd0tld05PT2FIeUJkd3BCUENwNDhlaVN3VnlmbTlEaC0wa1hJUVk0VGZacDdPWmpyVXNFbWJxM2xidW12MVlWd2taNTM1bkFMclJ0OS0xQzY2bGRlblpMdjd2dGhVdTd1SkdwRVk5aEhKRVd6WUVBQ1gzMFFQR2xvV3hSSlM4dkFLdFZCRmNNZW9zMGNOdlhRV3JrdnM0ajJkNGtUU0tIQ2owMXpDc3BuMnpKQ01WajF6WVlVbm9rZ0prdnJOTl9RN1dYd0N4aFg4T1pEMGczWUpodEFRRno4cDRoYWlSa2I3X0VqNmZpX0o3LW1mMTFJNlJNd1lHM0RFc0J6ODExaE9IaEN4YjQ4M3hY?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university"
+    },
+    {
+      "id": "story-intl_students_canada-2",
+      "category": "Higher Ed",
+      "headline": "Foreign business schools are bringing their MBA programs to India",
+      "summary": "As the US and UK tighten student-visa rules, overseas business schools are planting campuses in India rather than importing students — a structural shift toward transnational delivery that pressures Canada's recruitment model.",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQakk0TEwxSHpwZlJRZEhNS3hpQmUxUnc1NDZwQzhONHN5VEVVNi1tTUxtRHN4WTA1a2FlYllDVy15Z0N1a1ZjQWZ5am93eHBLU0dHUkdyNmVQdko1S2QtWXcwcXVtNWpybW40MC04dk1CZGd6dlVfNUpzRHZxRWNDR2dsZUJoSTZkU3RXQlkwbnJpVjQ1aE1IWG1wT1phT3lpQjBWSy0zMlNjVmlIZDVvbWV0T1lHNlI4UWxSenJOd2tDUzA4eTgw?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university"
+    },
+    {
+      "id": "story-canadian_real_estate-0",
+      "category": "Real Estate",
+      "headline": "How brokerages should respond quickly to negative Google reviews",
+      "summary": "BrightLocal's 2026 data finds 89% of consumers expect a response to reviews, yet only 51% of business owners reply — a reputation gap with direct lead-conversion consequences for real estate teams.",
+      "source": "HousingWire",
+      "url": "https://www.housingwire.com/articles/respond-negative-google-reviews-real-estate/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "house",
+      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/Featured-image-respond-negative-google-reviews-real-estate.png",
+      "contentAngle": "AI in real estate operations / AI Search Readiness: how brokerages can use AI to monitor and draft on-brand review responses at scale — and why review signals now feed generative-search visibility."
+    },
+    {
+      "id": "story-global_business_tech-0",
+      "category": "Global",
+      "headline": "HMRC denies 'covering up' a hack exposing 8.5 million people's data",
+      "summary": "The UK tax authority is under fire for not disclosing a breach affecting 8.5 million records sooner — a reminder of how reputational damage compounds when institutions mishandle breach transparency.",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "globe",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b3c/live/a3590c60-fdeb-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "id": "story-longevity-0",
+      "category": "Longevity",
+      "headline": "Influencers push testosterone for women — the science says otherwise",
+      "summary": "STAT opinion from pharmacology researchers: there is no FDA-approved testosterone product for women and the trial evidence is thin, warning that social-media 'echo chambers' are outpacing clinical data on women's hormone therapy.",
+      "source": "STAT News",
+      "url": "https://www.statnews.com/2026/12/22/testosterone-for-women-data-research-fda-approval-trials-safety-efficacy/?utm_campaign=rss",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "leaf",
+      "imageUrl": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_1199867-645x645.jpeg"
+    },
+    {
+      "id": "story-longevity-1",
+      "category": "Longevity",
+      "headline": "Smokers barely get lung-cancer screening — and it's not their fault",
+      "summary": "STAT opinion: expanding lung-cancer screening could drive one of the largest cancer-mortality reductions of the next decade, but structural barriers and incentives — not patient reluctance — keep uptake low.",
+      "source": "STAT News",
+      "url": "https://www.statnews.com/2026/12/22/lung-cancer-screening-smokers-policy-research-efficacy-incentives/?utm_campaign=rss",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "leaf",
+      "imageUrl": "https://www.statnews.com/wp-content/uploads/2026/12/F0460354-Lung_cancer_CT_scan-645x645.jpg"
+    },
+    {
+      "id": "story-longevity-2",
+      "category": "Longevity",
+      "headline": "The new drug talk parents — and physicians — are having with teens",
+      "summary": "STAT reports a rising interest in unregulated peptides among young adults and teenagers, pushing parents and doctors into unfamiliar territory around supplement safety and off-label use.",
+      "source": "STAT News",
+      "url": "https://www.statnews.com/2026/12/22/peptides-now-included-parent-teen-drug-talk/?utm_campaign=rss",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "leaf",
+      "imageUrl": "https://www.statnews.com/wp-content/uploads/2026/12/Stat_12_18_2026-645x645.jpg"
+    },
+    {
+      "id": "story-misc-0",
+      "category": "Misc",
+      "headline": "Mental health, climate change and measles top Canada's chief public health officer's agenda",
+      "summary": "Weeks into the job, Dr. Joss Reimer flags measles resurgence, climate-driven health risks and mental health as her priorities — worth noting given recent measles-protection guidance for adults.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://cfjctoday.com/2026/12/22/mental-health-climate-change-measles-on-the-mind-of-canadas-top-doctor/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "bars",
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2Fdb7443f8-dbbb-444d-99e6-9a8ebf8ade74%2Fa88d1a51cb5d0c56742cb6d186f8e5e35471bd40d4f0d7cd9e6baa42525dcbd3.jpg"
+    }
+  ],
+  "audioChapters": [
+    {
+      "id": "c1",
+      "title": "Watchlist",
+      "category": "Watchlist",
+      "duration": "2:08",
+      "startSeconds": 20
+    },
+    {
+      "id": "c2",
+      "title": "AI & Tech",
+      "category": "AI & Tech",
+      "duration": "3:36",
+      "startSeconds": 147
+    },
+    {
+      "id": "c3",
+      "title": "Marketing & Business",
+      "category": "Marketing",
+      "duration": "1:13",
+      "startSeconds": 363
+    },
+    {
+      "id": "c4",
+      "title": "Higher Education",
+      "category": "Higher Ed",
+      "duration": "3:26",
+      "startSeconds": 436
+    },
+    {
+      "id": "c5",
+      "title": "Real Estate & AirBnB",
+      "category": "Real Estate",
+      "duration": "1:19",
+      "startSeconds": 642
+    },
+    {
+      "id": "c6",
+      "title": "Global News",
+      "category": "Global",
+      "duration": "1:06",
+      "startSeconds": 721
+    },
+    {
+      "id": "c7",
+      "title": "Longevity",
+      "category": "Longevity",
+      "duration": "1:52",
+      "startSeconds": 787
+    },
+    {
+      "id": "c8",
+      "title": "Misc",
+      "category": "Misc",
+      "duration": "0:40",
+      "startSeconds": 899
+    }
+  ],
+  "upNext": {
+    "id": "story-ai-0",
+    "category": "AI & Tech",
+    "headline": "Anthropic's much-touted AI 'pause' isn't actually slowing it down",
+    "summary": "A dozen industry insiders tell Axios Anthropic's pledge to 'pace the frontier' is largely hollow, as the company keeps advancing the research feeding its next models — undercutting its safety-first positioning.",
+    "source": "Axios",
+    "url": "https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research",
+    "readingTime": "2 min read",
+    "audioSegmentLength": "—",
+    "thumbnailKind": "chip",
+    "imageUrl": "https://images.axios.com/iCR68kZc2_sMsjQmVFkrt6PfScY=/0x0:1080x1080/320x320/2026/12/21/1797886806980.jpeg"
+  },
+  "mainStory": {
+    "id": "story-watchlist-0",
+    "category": "Watchlist",
+    "headline": "Thompson Rivers University IT chief warns AI is fuelling a surge in cyberattacks",
+    "summary": "TRU's technology leader says generative AI is accelerating the volume and sophistication of attacks on the institution, as phishing and social-engineering campaigns grow harder to detect.",
+    "source": "Castanet Kamloops",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb3RMSTBrUjV6cXJPT3R0bXlhT0hwT3BxbGhXRkxfbVkycTBYRjJwUEROSXliSkxOSDg4U0Uyc1FSRERCVkplb1BpNGlUVkRLWms3RU9LNDBJRXpQbmhIQnpVczhLdjZGUUotQ2JqVF9PcjdjVUVienEwaXVyLXM1dUkydUV0aFcwSFlOLVFzbTZfOXg0RTFqUWZGOUc0N2Q4UjZYc2hJWUxVOHJZb25JQmV0NmxUOWhYbzZOQ1NEUjU1M29MaWZPVEI2djY?oc=5",
+    "readingTime": "2 min read",
+    "audioSegmentLength": "—",
+    "thumbnailKind": "bars",
+    "contentAngle": "Public-institution AI governance: the case for pairing any AI-enablement rollout at a Canadian college with a hardened security-and-FIPPA posture — the 'governance keeps pace with capability' audit angle."
+  },
+  "heroImageUrl": "https://images.axios.com/iCR68kZc2_sMsjQmVFkrt6PfScY=/0x0:1080x1080/320x320/2026/12/21/1797886806980.jpeg"
+}
