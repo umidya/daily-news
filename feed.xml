@@ -12,19 +12,19 @@
       <link>https://umidya.github.io/daily-news</link>
     </image>
     <language>en-CA</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:36:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:35:42 +0000</lastBuildDate>
     <itunes:author>Daily News</itunes:author>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <item>
-      <title>Daily News for Tuesday, December 22, 2026</title>
-      <link>https://umidya.github.io/daily-news/digests/2026-12-22.html</link>
-      <description>Today's through-line is AI governance meeting the ground truth of how institutions actually operate — and that's squarely your territory. A Kamloops post-secondary IT leader going public about AI-fuelled cyberattacks, Anthropic's safety pledge looking hollow under scrutiny, and a...</description>
-      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-22.mp3</guid>
-      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-22.mp3" length="15714432" type="audio/mpeg"/>
-      <pubDate>Tue, 22 Dec 2026 14:00:00 +0000</pubDate>
+      <title>Daily News for Wednesday, December 23, 2026</title>
+      <link>https://umidya.github.io/daily-news/digests/2026-12-23.html</link>
+      <description>It's the quiet end-of-year stretch, and most of today's signal lives in the retrospectives — which is exactly when a thought-leader can get ahead of January. Two threads deserve your attention: the hardening of generative-search as a paid-and-earned battleground (Adweek's AI-answ...</description>
+      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-23.mp3</guid>
+      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-23.mp3" length="12574848" type="audio/mpeg"/>
+      <pubDate>Wed, 23 Dec 2026 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
