@@ -12,19 +12,19 @@
       <link>https://umidya.github.io/daily-news</link>
     </image>
     <language>en-CA</language>
-    <lastBuildDate>Wed, 23 Dec 2026 11:35:42 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:35:18 +0000</lastBuildDate>
     <itunes:author>Daily News</itunes:author>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <item>
-      <title>Daily News for Wednesday, December 23, 2026</title>
-      <link>https://umidya.github.io/daily-news/digests/2026-12-23.html</link>
-      <description>It's the quiet end-of-year stretch, and most of today's signal lives in the retrospectives — which is exactly when a thought-leader can get ahead of January. Two threads deserve your attention: the hardening of generative-search as a paid-and-earned battleground (Adweek's AI-answ...</description>
-      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-23.mp3</guid>
-      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-23.mp3" length="12574848" type="audio/mpeg"/>
-      <pubDate>Wed, 23 Dec 2026 14:00:00 +0000</pubDate>
+      <title>Daily News for Thursday, December 24, 2026</title>
+      <link>https://umidya.github.io/daily-news/digests/2026-12-24.html</link>
+      <description>It's Christmas Eve, the news cycle is thin, and that's exactly the day to read slowly rather than skim. Two threads actually deserve your attention: the AI capability-versus-control gap is being framed in starker terms as the year closes, which is the governance conversation your...</description>
+      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-24.mp3</guid>
+      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-24.mp3" length="11675904" type="audio/mpeg"/>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
