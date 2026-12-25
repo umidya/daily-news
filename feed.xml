@@ -12,19 +12,19 @@
       <link>https://umidya.github.io/daily-news</link>
     </image>
     <language>en-CA</language>
-    <lastBuildDate>Thu, 24 Dec 2026 11:35:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:37:01 +0000</lastBuildDate>
     <itunes:author>Daily News</itunes:author>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <item>
-      <title>Daily News for Thursday, December 24, 2026</title>
-      <link>https://umidya.github.io/daily-news/digests/2026-12-24.html</link>
-      <description>It's Christmas Eve, the news cycle is thin, and that's exactly the day to read slowly rather than skim. Two threads actually deserve your attention: the AI capability-versus-control gap is being framed in starker terms as the year closes, which is the governance conversation your...</description>
-      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-24.mp3</guid>
-      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-24.mp3" length="11675904" type="audio/mpeg"/>
-      <pubDate>Thu, 24 Dec 2026 14:00:00 +0000</pubDate>
+      <title>Daily News for Friday, December 25, 2026</title>
+      <link>https://umidya.github.io/daily-news/digests/2026-12-25.html</link>
+      <description>It's Christmas morning and the wire is thin, so today is about signal over volume. Two threads deserve your attention as an advisor: the generative-search story keeps compounding — an unredacted Meta filing has employees admitting their AI answers siphon traffic from the publishe...</description>
+      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-25.mp3</guid>
+      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-25.mp3" length="11642880" type="audio/mpeg"/>
+      <pubDate>Fri, 25 Dec 2026 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
