@@ -12,19 +12,19 @@
       <link>https://umidya.github.io/daily-news</link>
     </image>
     <language>en-CA</language>
-    <lastBuildDate>Sat, 26 Dec 2026 11:37:48 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:36:19 +0000</lastBuildDate>
     <itunes:author>Daily News</itunes:author>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <item>
-      <title>Daily News for Saturday, December 26, 2026</title>
-      <link>https://umidya.github.io/daily-news/digests/2026-12-26.html</link>
-      <description>It's Boxing Day, Midya, and the wire is thin — but a quiet news day is exactly when the second-order signals show up. The sharpest thread today is accountability: fresh data shows white-collar workers have stopped fearing replacement and started fearing blame when an AI agent fai...</description>
-      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-26.mp3</guid>
-      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-26.mp3" length="12234624" type="audio/mpeg"/>
-      <pubDate>Sat, 26 Dec 2026 14:00:00 +0000</pubDate>
+      <title>Daily News for Sunday, December 27, 2026</title>
+      <link>https://umidya.github.io/daily-news/digests/2026-12-27.html</link>
+      <description>Today's thread is money pressure on Canadian post-secondary and the governance questions riding alongside the AI build-out — both squarely in your lanes. Thompson Rivers University floating a for-profit business arm to plug a tuition hole is the clearest local signal yet that the...</description>
+      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-27.mp3</guid>
+      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-27.mp3" length="11641344" type="audio/mpeg"/>
+      <pubDate>Sun, 27 Dec 2026 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
