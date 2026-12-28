@@ -1,134 +1,141 @@
 {
   "schemaVersion": 2,
-  "date": "Sunday, December 27, 2026",
-  "dateIso": "2026-12-27",
+  "date": "Monday, December 28, 2026",
+  "dateIso": "2026-12-28",
   "greeting": "Good morning, Midya",
-  "totalDuration": "12:07",
+  "totalDuration": "11:33",
   "currentTime": "0:00",
-  "remaining": "12 min total",
+  "remaining": "11 min total",
   "hookCopy": "Good morning, Midya.",
-  "digestIntro": "Today's thread is money pressure on Canadian post-secondary and the governance questions riding alongside the AI build-out — both squarely in your lanes. Thompson Rivers University floating a for-profit business arm to plug a tuition hole is the clearest local signal yet that the enrolment-cap era is now a balance-sheet problem institutions will try to solve commercially, and that reframes the enrolment-marketing conversation from 'fill seats' to 'diversify revenue.' Ottawa's deepening bet on Cohere, meanwhile, puts Canadian sovereign AI and public-institution procurement back in the spotlight — your public-institution governance lens has a live news hook. Reported 2027 study-permit cap figures are worth watching, though the source is thin, so read them at the official release before you quote.",
-  "digestReadingTime": "7 min read",
-  "whyItMatters": "Today's thread is money pressure on Canadian post-secondary and the governance questions riding alongside the AI build-out — both squarely in your lanes. Thompson Rivers University floating a for-profit business arm to plug a tuition hole is the clearest local signal yet that the enrolment-cap era is now a balance-sheet problem institutions will try to solve commercially, and that reframes the enrolment-marketing conversation from 'fill seats' to 'diversify revenue.' Ottawa's deepening bet on Cohere, meanwhile, puts Canadian sovereign AI and public-institution procurement back in the spotlight — your public-institution governance lens has a live news hook. Reported 2027 study-permit cap figures are worth watching, though the source is thin, so read them at the official release before you quote. Locally, a holiday windstorm and a mall evacuation are worth a glance for family-safety reasons. A quieter news weekend — so this is a day to read for positioning, not reaction.",
-  "audioUrl": "https://umidya.github.io/daily-news/audio/2026-12-27.mp3",
-  "audioDurationSeconds": 727,
-  "audioScript": "Good morning, Midya. It's Sunday, December twenty-seventh, twenty twenty-six — the quiet stretch between Christmas and New Year's, and the news cycle is light, so today we're reading for positioning rather than reacting to a crisis. Let me walk you through what actually matters.\n\nLet's start close to home, because the most consequential story this weekend is sitting right in your backyard. Thompson Rivers University, the Kamloops institution, is reportedly exploring a for-profit business arm to offset falling tuition revenue. Read that sentence again, because it tells you where Canadian post-secondary is heading. For two years now, the story has been about the international-student cap and the enrolment squeeze. What we're watching now is the second act: the balance-sheet consequences of that squeeze becoming so acute that a public university starts talking openly about building a commercial, revenue-generating arm bolted onto its mission.\n\nThis is a signal worth sitting with. When an institution floats a for-profit entity, it's conceding that the traditional levers — domestic tuition, international premiums, provincial grants — are no longer enough to balance the books. And that reframes the entire enrolment-marketing conversation. The brief stops being 'fill the seats' and starts being 'diversify the revenue.' If you're advising institutions in this market, the question you want to be first to ask is: what's the brand risk, and the governance risk, when a public university runs a commercial operation alongside its academic one? Who owns the data that commercial arm generates? How does it sit with FIPPA and public-sector accountability? That's not a side question — that's the question, and it's exactly the intersection you work at.\n\nI'd keep a close eye on how TRU structures this, because if it works, other mid-sized institutions facing the same tuition cliff will copy it fast. This is the kind of early-mover story that, six months from now, everyone will be talking about as a trend. You want to be the person who saw it as a TRU memo in December.\n\nNow to AI, and the Canadian angle is the one to focus on. Ottawa has made a big bet on Cohere, the Canadian AI company, and some observers are starting to raise red flags. Prime Minister Carney is framing Cohere as the thing that gives Canada a 'seat at the table' when international rules for AI get written — a sovereignty argument. Build a national champion, keep the capability and the data inside Canadian borders, don't be wholly dependent on American or Chinese models. There's real merit to that logic, and for your public-institution clients it's genuinely relevant, because a credible Canadian AI vendor with data residency inside the country is exactly what a FIPPA-bound institution wants to hear about.\n\nBut the red flags are worth taking seriously too, and they're the more interesting half of the story for your thought-leadership pipeline. When a government concentrates its backing — its procurement, its political capital, its subsidy — in a single domestic vendor, you create a different kind of risk. You create dependency. You create a situation where the 'safe, sovereign' choice is also the un-competed choice. And for the public institutions downstream — the universities, the colleges, the Crown agencies that will be nudged toward the national champion — that raises a procurement-governance question that nobody's really answering yet. What does defensible due diligence look like when the government has already picked the winner for you? How do you document that you evaluated data residency, security, and vendor lock-in, when the political wind is blowing you toward one door?\n\nThat's your lane precisely. There's a strong piece to be written here: public-institution AI governance in an era of government-anchored national champions. Not a hot take, a framework — a checklist for how a public body stays accountable even when the sovereign option looks easy. I think that's one of the sharpest content angles available to you right now.\n\nRelated, and quicker: Axios reports that the US Congress literally cannot keep up with the volume of AI legislation being introduced. Lawmakers are having to expand their legislative-counsel staffing just to draft the sheer number of bills. The number itself matters less than what it tells you — AI rulemaking is fragmenting fast, and it's fragmenting faster than any institution can build stable compliance frameworks around. For anyone advising clients on AI policy, the lesson is humility about permanence: whatever framework you build this quarter, assume the regulatory ground shifts under it within two. Design for adaptability, not for a fixed rulebook.\n\nOn to higher education, and there's a number circulating this weekend you'll want to handle carefully. Reports are putting Canada's twenty twenty-seven study-permit cap at four hundred three thousand permits, with an application intake ceiling of three hundred nine thousand, six hundred and seventy. Now — the caveat matters, so let me be direct about it. That figure is coming from a secondary outlet, not from an IRCC release I can verify. So treat it as directional, not gospel, and confirm it at the official source before you put it in any client deck or any post. I don't want you quoting a number that turns out to be someone's extrapolation.\n\nThat said, if the figures hold, there's one detail that's genuinely worth your attention, and it's the kind of thing most people skim right past. The application ceiling sits below the permit target. In plain terms: they're not just capping how many students get in, they're capping how many can even apply. That changes the funnel, not just the outcome. For an enrolment team, a sub-target application ceiling means the competition happens earlier — at the point of inquiry and application, not at the point of admission. Your paid-search strategy, your lead-qualification, your early-funnel nurture — all of that gets more important, because there's a hard lid on applications and you want yours to be the qualified ones that count. There's a strong data-led post in that for enrolment and marketing leaders, once the real numbers land. Read it at the source first, then write it.\n\nAnd a companion piece that's more philosophical but worth a read: a feature asking whether a university degree is losing its value in Canada. The argument is credential inflation and shifting employer expectations eroding the payoff of a bachelor's degree. Whatever you make of the thesis, the marketing implication is concrete — institutions can no longer sell the degree as self-evidently valuable. They have to sell outcomes, ROI, the specific career the credential unlocks. That's a messaging shift, and the schools that make it early will recruit better in a skeptical market.\n\nTo real estate now, and the headline is Tiff Macklem telling the Globe and Mail that, in his words, every interest-rate decision is now live. No pre-set path, no glide slope, each meeting decided on its own merits in a volatile global economy. For a central banker, that's as close as you get to saying 'I'm not going to telegraph anything.' And for the brokerage world, that uncertainty is the planning environment for twenty twenty-seven. Buyers can't anchor on a clear rate trajectory, sellers can't either, and that hesitation shows up as thinner volume and longer decision cycles. For a brokerage, the practical response is to compete on service and local market intelligence rather than waiting for a rate tailwind that may not arrive on schedule. It's a 'control what you can control' year, and the agents who thrive will be the ones who stop forecasting the Bank of Canada and start out-executing on the ground.\n\nLocally in Kamloops, a few things. First, a mall was evacuated after an alleged bear-spray robbery — a security guard was sprayed during a shoplifting incident at a grocery store, the suspect fled, and the mall has since reopened. Nobody seriously hurt, but it's part of a pattern of retail-crime incidents downtown that keeps surfacing in the local news, and it's the kind of thing worth being aware of if you're in the city regularly.\n\nBigger picture for the region: Trans Mountain has proposed a four-billion-dollar pipeline project with major regional upgrades. If that advances, it means significant construction activity, employment, and land-use implications through the Kamloops area. That's the sort of infrastructure story that can move a local economy and, over time, a local housing market — worth tracking as it develops.\n\nAnd a bright note to close the local segment: Castanet named the Stanley Cup's return to Kamloops — Logan Stankoven bringing it home after realizing a hometown dream — as the city's sports story of the year. In a year that had plenty of heavier headlines, it's a genuinely nice one to end on.\n\nGlobally, two things you should be aware of. Hezbollah has confirmed that its top military commander, Bilal Abu Issa, was assassinated in an Israeli air strike — the most significant operation Israel has conducted under its new government. That's a potential escalation point in a region that's been tense all year, and it's the kind of development that can ripple into energy markets and broader geopolitical risk, so it's worth keeping half an eye on how it unfolds over the coming days.\n\nCloser to home politically, there's a year-end reckoning on Mark Carney. His frequent foreign travel through twenty twenty-six delivered a string of strategic partnerships but also drew sustained criticism that he's spending too much time abroad and not enough on domestic files. Whatever your read on the substance, it's shaping up to be a defining tension for his leadership heading into the new year — the globalist technocrat versus the home-front demands. Worth understanding the frame, because it'll color a lot of the Ottawa coverage you see in January.\n\nA few practical items to round out. First, and this is the family-safety one: cleanup is continuing across British Columbia after a powerful holiday windstorm and tidal flooding swept the province this weekend, triggering outages and cancellations. If you've got family on the coast, or if the Vancouver or Langley properties are exposed, it's worth a quick check that everything came through fine.\n\nSecond, Ottawa has updated its India travel advisory, warning that foreigners — including Overseas Citizen of India cardholders — who participate in anti-government demonstrations risk deportation. I flag this not for the travel angle but because India is the single largest source market in Canada's international-student pipeline, and anything that raises friction or anxiety in the Canada-India relationship has downstream effects on recruitment sentiment. It's a small item today, but it's part of a pattern worth watching.\n\nAnd finally, a housekeeping note: several government benefits arrive in January, and some are increasing. CPP goes up two-point-seven percent, OAS edges up point-four percent for the first quarter. Minor, but it's the kind of thing worth knowing if it touches family planning.\n\nThat's your Sunday, Midya. The through-line this weekend is financial pressure forcing institutions to get creative — TRU floating a commercial arm, Ottawa concentrating its AI bet, a study-permit market getting tighter at the front of the funnel. None of it is urgent, but all of it is directional, and the directional stuff is where your thought leadership gets built. If you have an hour this week, I'd spend it sketching that public-institution AI governance framework — the Cohere story just handed you the news hook. Enjoy the quiet before the year turns, and I'll have the next one ready for you tomorrow.",
+  "digestIntro": "It's a quiet holiday-week cycle, which means the signal today sits in the year-end retrospectives — and two of them matter directly to your 2027 positioning. Adweek's post-mortem on how AI agents took over ad buying and shopping is, read correctly, an AI Search Readiness story: if autonomous agents are now transacting, brands have to be legible to machines, not just to human buyers, and that's a thesis you can own. On the real estate side, HousingWire's note that agents saw the slowdown first in their software bills is a tell about brokerage belt-tightening — the moment to sell AI that pays for itself, not AI as a line item.",
+  "digestReadingTime": "6 min read",
+  "whyItMatters": "It's a quiet holiday-week cycle, which means the signal today sits in the year-end retrospectives — and two of them matter directly to your 2027 positioning. Adweek's post-mortem on how AI agents took over ad buying and shopping is, read correctly, an AI Search Readiness story: if autonomous agents are now transacting, brands have to be legible to machines, not just to human buyers, and that's a thesis you can own. On the real estate side, HousingWire's note that agents saw the slowdown first in their software bills is a tell about brokerage belt-tightening — the moment to sell AI that pays for itself, not AI as a line item. Geopolitically, the U.S. airstrikes on Cuba and the live chip-export fight over Taiwan both sit upstream of the AI supply chain and global risk you advise around. And close to home, keep an eye on Kamloops: an active missing-person search and continuing questions around the Christmas Day shooting are family-safety relevant. No new enrolment data landed today, so higher ed is quiet — bank the capacity for the next IRCC drop.",
+  "audioUrl": "https://umidya.github.io/daily-news/audio/2026-12-28.mp3",
+  "audioDurationSeconds": 693,
+  "audioScript": "Good morning, Midya. It's Monday, December twenty-eighth, twenty twenty-six — the quiet stretch between the holidays and the new year, which is exactly when the year-end retrospectives tell you what actually changed. Here's what matters today.\n\nLet's start with AI, because today's most useful story is dressed up as a year-in-review but is really a strategy memo for your 2027. Adweek published a look back at how AI agents took over ad buying and shopping over the past year. The headline moments are the ones you'd expect — Amazon opening up its advertising stack to agents, Meta's Muse getting locked out of rival stores, the quiet normalization of software that both buys media and completes purchases without a human in the loop. But I want you to read past the inside-baseball agency framing, because underneath it is the thesis you've been circling all year. If autonomous agents are now doing the buying and the transacting, then the audience a brand has to win over is no longer only the human skimming a results page. It's the agent deciding, on that human's behalf, what to surface, what to compare, and what to buy. That is AI Search Readiness, just extended one logical step. For years your argument has been: is your brand legible to Google's AI Mode, to AI Overviews, to ChatGPT and Perplexity? The 2027 version of that question is sharper — is your brand legible to a shopping agent that never reads your beautiful homepage? This is a genuinely ownable POV for you, and I'd build it into a flagship piece early in the year: an audit framework for whether a brand is machine-readable to the agents that now mediate demand. That reframes everything you already do for higher-ed and real estate clients, because an enrollment inquiry handled by an agent and a listing surfaced by an agent are the same legibility problem wearing different clothes.\n\nThe second AI piece is Jim VandeHei's essay in Axios arguing that to understand where this technology is going, you have to hold five parallel universes in your head at once — the frontier labs, business, politics, China, and ordinary people — because each of them digests every new AI development completely differently. His claim is that the shape of the next eighteen months gets decided by roughly mid-2027, and that leaders who can only see one or two of those universes will keep misreading the whole picture. I like this less for its predictions and more as a framework you can borrow. Think about how often a university board or a brokerage leadership team conflates three of those universes in a single meeting — they'll cite a frontier-lab demo, panic about a political headline, and then make an operational decision, all as if those were the same reality. There's a strong governance piece in translating VandeHei's five-universes idea for public-institution boards: here's the lab reality, here's the regulatory reality, here's what's actually deployable in your shop under FIPPA and BC data residency, and here's what your students or clients actually experience. Keeping those lanes separate is half of what good advice is.\n\nAnd a third item to keep on your radar, more supply chain than strategy. Over the weekend, President Trump said he won't sign the chip-export bill — the Export Controls Modernization Act, which tightens exports of advanced AI chips to China — but he's also not going to veto it, which means it becomes law anyway. The striking part is the reasoning: a message sent on his behalf reportedly warned that the bill could provoke China into attacking Taiwan, where nearly all of the world's advanced AI chips are made, with some language about World War Three. You don't need to follow every twist of this, but file the through-line: the hardware underneath every AI tool you recommend sits on one of the most geopolitically fragile supply chains on earth. When a client asks why their AI roadmap should assume price volatility and vendor concentration risk, this is the answer in a sentence.\n\nOn the marketing and business side, there's one retrospective worth your time. Adweek rounded up the seven agency deals that mattered in 2026 — from Publicis's data play to a scramble for position in the creator economy. On its own it's industry gossip, but as a map it's useful to you as someone building an independent advisory practice. Watch where capability is consolidating. When the holding companies buy data infrastructure and creator networks, they're telling you what they think clients will pay for next, and they're also telling you where they'll be slow and bureaucratic. The independent consultant's advantage is precisely in the gaps those deals create — the mid-market higher-ed and real estate clients who will never be a priority account inside a consolidated giant, but who need exactly the kind of senior, hands-on, governance-aware thinking you sell. Read that list as a competitive intelligence brief, not as news.\n\nNow real estate, and there's a quietly important signal in HousingWire today. Their reporting says real estate agents saw the slowdown before it showed up in the headline data — and they saw it first in their own software bills. Existing-home sales fell to about a three-point-four-nine million annual pace in November, and agent budgets had already tightened ahead of that number. This is the detail I want you to sit with, because it's directly relevant to how you and your husband think about selling into brokerages. When a market cools, the first thing agents cut is discretionary tech spend. That is the exact moment when AI tooling stops being an easy sell as an add-on and only survives if it visibly replaces a cost. So the pitch has to flip. Not 'here's a shiny new AI capability layered on top of your stack' — that's the first thing to get cut — but 'here's AI that lets you consolidate three subscriptions into one, or do the work you were about to hire for.' In a downturn, AI that pays for itself survives and AI that's a nice-to-have dies. That's the whole brokerage-operations pitch for 2027 in one line, and the HousingWire data gives you the evidence to say it out loud.\n\nThe related piece is a reminder about why the market is so frozen in the first place. HousingWire estimates the sub-three-percent mortgage lock-in effect prevented roughly one-point-seven million sales from the second quarter of 2022 through the second quarter of 2024. These are owners sitting on rock-bottom pandemic-era rates who simply won't sell because moving means refinancing into something far higher. It's a U.S. figure, but the dynamic rhymes north of the border, and it's the structural reason transaction volume stays thin even when buyers want to move. For a brokerage, thin volume plus tight budgets is the environment you're selling into — which only reinforces the point about ROI-first tools.\n\nCloser to home, in Kamloops, a few things to be aware of. First, and most important for family safety, Kamloops RCMP have issued a public appeal for a missing twenty-seven-year-old woman last seen on December seventeenth. If you're in local circles or on local channels, this is the kind of thing worth sharing — these searches move on public awareness. Second, an update on the Christmas Day shooting we covered last week. A man died after that downtown shooting on Christmas morning, and now neighbours are telling Castanet they heard no gunfire at all, which adds to the unanswered questions as the investigation continues. It's unsettling for a downtown that's already had a rough stretch, and it's worth keeping an eye on how the city and the detachment respond. And on a lighter note, the newly elected city councillors say the early weeks have been marked by camaraderie and a collaborative tone. That sounds like filler, but the tone a new council sets in its first month tends to carry into how it handles the contentious files — and in Kamloops that means housing, development, and the social-disorder questions that keep surfacing downtown. A council that works well together moves faster on those; one that fractures early stalls. Worth watching.\n\nOn the global front, two developments you should simply be aware of as a senior person reading the room. Overnight, the U.S. launched airstrikes on Cuba — Trump says fighter jets destroyed four facilities in Havana suspected of housing attack drones. It's being described as significant but limited in scope, and it drew sharply divided reaction across the political spectrum at home, with some Cuban-American politicians cheering and some Republicans calling it unauthorized. This is a meaningful escalation of a pressure campaign that's been building for months, and it's the kind of event that can move markets and shift the geopolitical mood going into the new year. And in South Asia, Bangladesh has barred ousted former prime minister Sheikh Hasina from returning — she was turned back at the border while attempting to come home from exile in India, as fresh deadly violence erupted. South Asian instability matters to your world more than it might seem, because it sits upstream of international student source markets and migration flows that shape the Canadian enrollment pipeline you advise around. You don't need to act on either of these today, but they're the backdrop against which 2027 planning happens.\n\nA couple of things from the wider world to close on, both from MIT Technology Review, both genuinely interesting. The first: far-UVC light — an invisible ultraviolet wavelength that appears able to kill airborne viruses like influenza in occupied rooms without harming the people in them. If the safety and deployment questions resolve, this could change how we think about indoor air in schools, offices, and public buildings the way plumbing changed our thinking about water. For someone who spends time in resort and campus environments, it's a trend worth tracking, and it's the kind of forward-looking infrastructure story that makes good dinner conversation. And second, as the space age turns seventy next year, MIT previews what's coming in space in 2027 — the major launches and commercial milestones ahead. Not actionable, just a reminder that even in a world consumed by AI and interest rates, there are long arcs of progress still unfolding above our heads.\n\nSo here's the thread to pull on this week, Midya. The retrospectives are handing you your 2027 narrative for free: agents are now the audience, in advertising and increasingly in search, and 'is your brand legible to a machine that buys on someone's behalf' is a POV you can plant a flag on before anyone else in your lanes does. On real estate, the message is discipline — in a tightening market you sell AI that removes a cost, never AI that adds one. And locally, keep half an eye on Kamloops; the missing-person search and the lingering questions around the Christmas shooting are the kind of thing that matters to family peace of mind more than any market print. Quiet week, clear signal. I'll be back tomorrow.",
   "topStories": [
-    {
-      "id": "story-watchlist-0",
-      "category": "Watchlist",
-      "headline": "TRU weighs a for-profit business arm as tuition revenue slides",
-      "summary": "Thompson Rivers University is exploring a for-profit commercial arm to offset falling tuition revenue, a direct response to the enrolment and international-student squeeze now hitting Canadian post-secondary balance sheets.",
-      "source": "iNFOnews.ca",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX2c2OHdFQkNjUmNKd0RvRkdzcDcwWUlXbHFYRFoyQUNWcEl6NFdnZ2VYUkdRR1FEbTJEakRGUElJUjBIeGt4ZncxN01YTTc1RHVWdEdNanJTM0FjSkt5dWgtRmdUekd0aWVnc1hnNEwyb0pab1JpdlY2QV9SeUlEc1VxR1AxRlo5Q29OQ3FyQkF0R2p6TU1qSkk1YTJIN2h3Nkl5WThHV2RJdXhNZWdOVktFRkJobTdIMkdYUzVrSQ?oc=5",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "bars"
-    },
     {
       "id": "story-ai-0",
       "category": "AI & Tech",
-      "headline": "Ottawa's deepening Cohere bet draws red flags",
-      "summary": "Carney frames Cohere as Canada's 'seat at the table' on international AI rules, but critics question the concentration of public backing in a single domestic AI champion — the sovereign-AI-versus-procurement-risk debate in sharp relief.",
-      "source": "CFJC Today Kamloops",
-      "url": "https://cfjctoday.com/2026/12/27/ottawas-made-a-big-bet-on-cohere-but-some-say-its-raising-red-flags/",
+      "headline": "How AI agents took over ad buying and shopping in 2026",
+      "summary": "Adweek's year-end review traces agentic commerce going mainstream — Amazon opening its ad stack to agents, Meta's Muse being locked out of rival stores — as autonomous software increasingly handles both media buying and purchasing.",
+      "source": "Adweek",
+      "url": "https://www.adweek.com/media/how-ai-agents-took-over-ad-buying-and-shopping/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "chip",
-      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F4571f39f-04a6-431a-b24d-bb14781620d7%2F62951d75e415f8f6c100c4fe3982088cd67df015f16b478cf2b32636b75404e4.jpg",
-      "contentAngle": "Public-institution AI governance: when a government anchors on one domestic AI vendor, what does defensible procurement and data-residency due diligence look like for the public institutions downstream?"
+      "imageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/12/advertising-machines-customer-ai-2025.webp?w=600&h=315&crop=1",
+      "contentAngle": "AI Search Readiness: if agents now buy and transact, brands must be machine-legible — the 'is your brand readable to a shopping agent' audit as your 2027 flagship POV."
     },
     {
       "id": "story-ai-1",
       "category": "AI & Tech",
-      "headline": "Congress 'can't keep up' with the flood of AI bills",
-      "summary": "US lawmakers are drowning in AI legislation, forcing Congress to expand legislative-counsel staffing just to draft the volume — a signal of how fast AI rulemaking is fragmenting and why compliance frameworks keep shifting.",
+      "headline": "VandeHei: master AI's five 'parallel universes' before mid-2027",
+      "summary": "Axios argues AI is being absorbed wildly differently across frontier labs, business, politics, China and ordinary users — and that leaders who can't translate across all five will misjudge the next eighteen months.",
       "source": "Axios",
-      "url": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt",
+      "url": "https://www.axios.com/2026/12/28/ai-labs-politics-public-china",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "chip",
-      "imageUrl": "https://images.axios.com/SfSjvkR66CukqILeDnjcldCpV9c=/128x128/smart/2026/12/26/1798292469179.jpg"
+      "imageUrl": "https://images.axios.com/8OuQzuktrcHebi1-fA-CIM-8cIE=/122x0:1202x1080/320x320/2026/06/29/1782750737059.jpeg",
+      "contentAngle": "Public-institution AI governance: the 'five universes' framing adapted for higher-ed and public-sector boards that keep conflating hype, policy and operational reality."
+    },
+    {
+      "id": "story-ai-2",
+      "category": "AI & Tech",
+      "headline": "Trump won't sign chip-export bill but lets it become law amid Taiwan warning",
+      "summary": "Trump said he won't sign the Export Controls Modernization Act — which tightens AI-chip exports to China — but won't veto it either, so it becomes law; a message on his behalf warned it could push China to attack Taiwan, where nearly all advanced AI chips are made.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://images.axios.com/joXnq7D0W6NuoeEx3K856qSe6r0=/1481x0:6985x5504/320x320/2026/12/27/1798407801729.jpeg"
     }
   ],
   "digestStories": [
     {
-      "id": "story-watchlist-0",
-      "category": "Watchlist",
-      "headline": "TRU weighs a for-profit business arm as tuition revenue slides",
-      "summary": "Thompson Rivers University is exploring a for-profit commercial arm to offset falling tuition revenue, a direct response to the enrolment and international-student squeeze now hitting Canadian post-secondary balance sheets.",
-      "source": "iNFOnews.ca",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX2c2OHdFQkNjUmNKd0RvRkdzcDcwWUlXbHFYRFoyQUNWcEl6NFdnZ2VYUkdRR1FEbTJEakRGUElJUjBIeGt4ZncxN01YTTc1RHVWdEdNanJTM0FjSkt5dWgtRmdUekd0aWVnc1hnNEwyb0pab1JpdlY2QV9SeUlEc1VxR1AxRlo5Q29OQ3FyQkF0R2p6TU1qSkk1YTJIN2h3Nkl5WThHV2RJdXhNZWdOVktFRkJobTdIMkdYUzVrSQ?oc=5",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "bars"
-    },
-    {
       "id": "story-ai-0",
       "category": "AI & Tech",
-      "headline": "Ottawa's deepening Cohere bet draws red flags",
-      "summary": "Carney frames Cohere as Canada's 'seat at the table' on international AI rules, but critics question the concentration of public backing in a single domestic AI champion — the sovereign-AI-versus-procurement-risk debate in sharp relief.",
-      "source": "CFJC Today Kamloops",
-      "url": "https://cfjctoday.com/2026/12/27/ottawas-made-a-big-bet-on-cohere-but-some-say-its-raising-red-flags/",
+      "headline": "How AI agents took over ad buying and shopping in 2026",
+      "summary": "Adweek's year-end review traces agentic commerce going mainstream — Amazon opening its ad stack to agents, Meta's Muse being locked out of rival stores — as autonomous software increasingly handles both media buying and purchasing.",
+      "source": "Adweek",
+      "url": "https://www.adweek.com/media/how-ai-agents-took-over-ad-buying-and-shopping/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "chip",
-      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F4571f39f-04a6-431a-b24d-bb14781620d7%2F62951d75e415f8f6c100c4fe3982088cd67df015f16b478cf2b32636b75404e4.jpg",
-      "contentAngle": "Public-institution AI governance: when a government anchors on one domestic AI vendor, what does defensible procurement and data-residency due diligence look like for the public institutions downstream?"
+      "imageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/12/advertising-machines-customer-ai-2025.webp?w=600&h=315&crop=1",
+      "contentAngle": "AI Search Readiness: if agents now buy and transact, brands must be machine-legible — the 'is your brand readable to a shopping agent' audit as your 2027 flagship POV."
     },
     {
       "id": "story-ai-1",
       "category": "AI & Tech",
-      "headline": "Congress 'can't keep up' with the flood of AI bills",
-      "summary": "US lawmakers are drowning in AI legislation, forcing Congress to expand legislative-counsel staffing just to draft the volume — a signal of how fast AI rulemaking is fragmenting and why compliance frameworks keep shifting.",
+      "headline": "VandeHei: master AI's five 'parallel universes' before mid-2027",
+      "summary": "Axios argues AI is being absorbed wildly differently across frontier labs, business, politics, China and ordinary users — and that leaders who can't translate across all five will misjudge the next eighteen months.",
       "source": "Axios",
-      "url": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt",
+      "url": "https://www.axios.com/2026/12/28/ai-labs-politics-public-china",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "chip",
-      "imageUrl": "https://images.axios.com/SfSjvkR66CukqILeDnjcldCpV9c=/128x128/smart/2026/12/26/1798292469179.jpg"
+      "imageUrl": "https://images.axios.com/8OuQzuktrcHebi1-fA-CIM-8cIE=/122x0:1202x1080/320x320/2026/06/29/1782750737059.jpeg",
+      "contentAngle": "Public-institution AI governance: the 'five universes' framing adapted for higher-ed and public-sector boards that keep conflating hype, policy and operational reality."
     },
     {
-      "id": "story-intl_students_canada-0",
-      "category": "Higher Ed",
-      "headline": "Reported 2027 study-permit cap: 403,000 permits, 309,670 application ceiling",
-      "summary": "Reports circulating this weekend put Canada's 2027 study-permit cap at 403,000 permits with an application intake ceiling of 309,670. These figures come from a secondary outlet, not an IRCC release, so treat them as directional and confirm at the official source before quoting. If accurate, the application ceiling below the permit target is the detail recruiters should note — it caps the funnel, not just the outcome. For enrolment leaders, the planning takeaway is that 2027 remains a managed-scarcity market and differentiation, not volume, wins.",
-      "source": "stupidDOPE",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM045V2V4aFBldzhibkZ0amFkRXp5Sm51WEdXOGNqQkRDeW90amc2ZFJrS29HTkI3QndZYU5uOW4tTTN5T2hMSWxXcW1vR1p6N1V1a2E4UnVKX0Zsd0ctYjFTVUFVQ3FaU1hWZzQwM0kwM3BtRjFNSTJOaUQ5VVRrUVB4QmVhWjVCNWQzZkJBWVFwOUVmakFnVHNzbkNvVFFpdmhYOW9leGFNejJLREVlYQ?oc=5",
+      "id": "story-ai-2",
+      "category": "AI & Tech",
+      "headline": "Trump won't sign chip-export bill but lets it become law amid Taiwan warning",
+      "summary": "Trump said he won't sign the Export Controls Modernization Act — which tightens AI-chip exports to China — but won't veto it either, so it becomes law; a message on his behalf warned it could push China to attack Taiwan, where nearly all advanced AI chips are made.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
-      "thumbnailKind": "university",
-      "contentAngle": "AI in higher-ed enrollment: a data-led post reading the 2027 cap for marketing leaders — why a sub-target application ceiling changes paid-search and lead-qualification strategy."
+      "thumbnailKind": "chip",
+      "imageUrl": "https://images.axios.com/joXnq7D0W6NuoeEx3K856qSe6r0=/1481x0:6985x5504/320x320/2026/12/27/1798407801729.jpeg"
     },
     {
-      "id": "story-intl_students_canada-1",
-      "category": "Higher Ed",
-      "headline": "Is a university degree losing its value in Canada?",
-      "summary": "A feature argues shifting employer expectations and credential inflation are eroding the Canadian bachelor's degree's payoff, raising the stakes for how institutions market outcomes and ROI to prospective students.",
-      "source": "Digital Journal",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMmZpRWZsNTBEVVJfS0dRZzU0NzJJVXkzV1haMkhtX1RwTzd4NXQ3R2RvbThpbEtMYjlJMjZXa1kta25zem50Y3pia2lxcUpVaU9fYjFuZUZhZlBmbnRFVUdGcGR5MkxsNy1JcDdNU29FX19NOXpGZEdZdkN4Z2tRUll2UUd5VlFvUHJWSHhOUjIwM21kLXNOZzhSU01CaVR2dE1aNUQyeUFMWDZEVGJqTk14QjlQVXNvU0dVVklESQ?oc=5",
+      "id": "story-marketing-0",
+      "category": "Marketing",
+      "headline": "The 7 agency deals that reshaped the industry in 2026",
+      "summary": "Adweek's roundup of the year's consequential M&A — from Publicis's data play to a creator-economy land grab — maps where capability and leverage are consolidating across the agency landscape.",
+      "source": "Adweek",
+      "url": "https://www.adweek.com/agencies/7-agency-deals-that-mattered-in-2026/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
-      "thumbnailKind": "university"
+      "thumbnailKind": "megaphone",
+      "imageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/12/2026-ma-1.png?w=600&h=315&crop=1"
     },
     {
       "id": "story-canadian_real_estate-0",
       "category": "Real Estate",
-      "headline": "Macklem: 'Every interest-rate decision is live'",
-      "summary": "Bank of Canada governor Tiff Macklem signals no pre-set path on rates in a volatile global economy, keeping mortgage-rate direction uncertain heading into 2027 — the backdrop every brokerage is planning around.",
-      "source": "The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaWxSazJVVG9KV0MyUGlLN1BVYUVybzU2UlE1LWFOem1na0t6SXgwSDZmRjhKUFk5SmEzajUyOGZGVlJGNk8tSjhrZjVaMU5FT1Q3WGs5VnUyOHlfQUNjbjdhNmFlMlQxMVdST2huWjR2RUFIZy11ZGRQZlQ2ajJrVENRMWZMMnFfazZaM1JoV3BxZEJRaTF3VDI1T01zSkpSdzNqRl8tME1QZV9xS3FUOTZSdw?oc=5",
+      "headline": "Agents saw the slowdown first — in their software bills",
+      "summary": "HousingWire reports agents began cutting tech spend ahead of the data, as existing-home sales slid to a 3.49-million annual pace in November — an early signal of brokerage belt-tightening heading into 2027.",
+      "source": "HousingWire",
+      "url": "https://www.housingwire.com/articles/agents-cut-software-spend/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
-      "thumbnailKind": "house"
+      "thumbnailKind": "house",
+      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/Featured-image-agents-cut-software-spend.png",
+      "contentAngle": "AI in real estate operations: in a downturn, brokerages buy AI that replaces a line item, not adds one — the ROI-first agent-productivity stack pitch."
+    },
+    {
+      "id": "story-canadian_real_estate-1",
+      "category": "Real Estate",
+      "headline": "The sub-3% mortgage 'lock-in' is still freezing the market",
+      "summary": "HousingWire estimates the lock-in effect prevented roughly 1.7 million sales from Q2 2022 through Q2 2024, and the wall of cheap-rate borrowers who won't sell remains a structural drag on turnover into 2027.",
+      "source": "HousingWire",
+      "url": "https://www.housingwire.com/articles/sub-3-mortgage-lock-in-2027/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "house",
+      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/Featured-Image-sub-3-mortgage-lock-in-2027.png"
     },
     {
       "id": "story-kamloops_sun_peaks-0",
       "category": "Local News",
-      "headline": "Kamloops mall evacuated after alleged bear-spray robbery",
-      "summary": "RCMP evacuated a Kamloops mall after a security guard was bear-sprayed during an alleged shoplifting incident at a grocery store; the suspect fled and the mall has since reopened.",
-      "source": "Castanet Kamloops",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPelYwS2d6NWZXSWJhR0xVMEp4ekI3N0hqMVFPMmNWbGFocDcyV3BVZGZ5TV9Qc1dtV1luOXdXTloxZndXR1JLM0J6LUdnRzRaZENPSE5uZGplbUNJNGxmanl4TkktdGpMUXZlb1U1NkJpdGZHUFJJRmdoUWxnQ2Zsa1JsYzl1bXhERFRlLXRoTDdQRFVnb0QwZVJndzVuYW5UUmp2ejJEMmJNTE1Yd1FTVTRmT0RqcnEtMHJ4Ql9sRTJubG9yTDROZUdadk5QNjlZS1Nnc094enJ6UVd1QTRfWnYwQ3VkTkdGalN6enBEaw?oc=5",
+      "headline": "Kamloops RCMP searching for missing 27-year-old woman last seen Dec. 17",
+      "summary": "Kamloops RCMP have issued a public appeal for a 27-year-old woman last seen on December 17, asking anyone with information to come forward.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeVhHNF9ZaEpXeFVZbmtSSTJydlIwTE5SdFNMWmZBTzc3YWphZTdmeW1OWnBocEFUTC1mV1pWanhKUnhjajlSMWgzVGkzMzU3ZUZaekd6cGhPMUJxV25KaEVDWEsxMlBfSDdaem5sLVlSTzhaSlFJYTk3bmJPWk1LT2oxNGZwRHVjUzhIMUlCMlNQOHVOY1lMbjJZb3BrTG52VmJBdHE4aHRXaVE?oc=5",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "mountains"
@@ -136,10 +143,10 @@
     {
       "id": "story-kamloops_sun_peaks-1",
       "category": "Local News",
-      "headline": "Trans Mountain proposes $4-billion pipeline project with regional upgrades",
-      "summary": "Trans Mountain floated a $4-billion expansion including major upgrades through the region — a project with direct implications for Kamloops-area construction, employment and land use if it advances.",
+      "headline": "Update: neighbours say they heard no gunfire in deadly Kamloops Christmas Day shooting",
+      "summary": "Following the Christmas Day downtown shooting that killed a man, nearby residents tell Castanet they heard no gunfire — adding to unanswered questions as the investigation continues.",
       "source": "Castanet Kamloops",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeFJSN3RHMjhlMmNDcnVnWEdpNWptekRlbWl5aUVvaTZSVFM1UVR5ZldiaS10MVNLdlE1amJ0cE5sWERZaUk4UElKLW1keW9sb0VpdjJxdlhNR2l5ZWw3NFlEZldIT2NsWVBrcUNxdXRHRE9xTXZqVXNMU2VYMGxmOXdBbnFiSzNlQ0R1Y1RIb1FlTzRIOU5tVGgyV1k2RzNTd3NkQTJJZFAySHBSU1YwRHZvakZRRWQ3UWZhZmwzX0FYaHJnbzFRQThNeDVDUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ1dKZ1phbWVqLURNSHRjTzZxelkxRjg4TGswR2tzTmxRMTM4b3UycTViOWQ1NkpEUEp3QkRZZWktYmdlR2oyWEdteURlVmdxMnV3WmZadDI0U2FOS094TTFRd0VvWjV1TTdObFJ2aXFkZG9uXzJkSlFrMG8wYkI4VnJBSnBqdmZhbWFtQm5jblA5bGVNaVB2ODhfbHdOQXozZFZpdXhsR0ktWV85czNScWR3WkFvc293QUY4ajI3aHJvcGM4XzFxNjRqZzQ?oc=5",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "mountains"
@@ -147,10 +154,10 @@
     {
       "id": "story-kamloops_sun_peaks-2",
       "category": "Local News",
-      "headline": "Stankoven brings the Stanley Cup home to Kamloops",
-      "summary": "Castanet names the Cup's return — Logan Stankoven realizing a hometown dream — as Kamloops's sports story of 2026, a bright note to close the year locally.",
-      "source": "Castanet Kamloops",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRnQxN0w4SHUzYXdxVWwtOU02YmZOeC1QRHhmVDdnU29YNkN6c0poWVpyM1JxUHg1ZmN5aExTZ2hzeWhVM3h0N3NwdHlOVENWTUVvV2F3dHdfN2NBeUd4WHpnMU5IWGNnX0FVZEEwUWVaR0xyck1rUHBrclBHYW1WOHEzODFRQ01vVVRQVHpWbm12d0JwZEZLUjV3LThIMFZPRmZEYXBEbkFuMkEwa01XVTBEcWQySXRpeTBGUFRlajEtWUI2WGtKRXk5eFA?oc=5",
+      "headline": "New Kamloops councillors say camaraderie has been an early highlight",
+      "summary": "The city's newly elected councillors describe their first weeks as collegial and collaborative — an early tone-setter for the council that will shape local housing and development files.",
+      "source": "Castanet",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbXljcTVwYTJ3VWhNTEY5azlYUDZwQUZiQXRSN05ZOEVOc0ZzaWwtcW1ISW1XeGJ2TWRXQWZ6OUpVZU4teUw0Zzcwa2dOazc0YlpmQVhZZ21 Za0Q2dmdnMWRZTWFja0dyb2dBQ2xheXRveEROVk5pNlJfaG1RMERCRmtQNVZkaFRyV2xuR0pTVjROTUp3bDhDRlpPb1U3S0VRaEI4cS1zSDBkck1KZXVIMWRUOGJQMG8yUXVkbE1wSU5DbGV0MWc?oc=5",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "mountains"
@@ -158,138 +165,121 @@
     {
       "id": "story-global_business_tech-0",
       "category": "Global",
-      "headline": "Hezbollah confirms top military commander assassinated by Israel",
-      "summary": "Hezbollah confirmed its top military commander, Bilal Abu Issa, was assassinated in an Israeli strike — the most significant operation under Israel's new government and a potential escalation point in the region.",
-      "source": "Axios",
-      "url": "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander",
+      "headline": "U.S. launches airstrikes on Cuba in major escalation",
+      "summary": "Trump said U.S. fighter jets destroyed four facilities in Havana suspected of housing attack drones, a significant but so-far limited escalation of the pressure campaign against Cuba's government that drew bipartisan reaction at home.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://cfjctoday.com/2026/12/28/trump-says-us-has-launched-strikes-on-cubas-drone-and-missile-program/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "globe",
-      "imageUrl": "https://images.axios.com/u8nEqwbAgajRj0HekVun3zh9cTY=/1790x0:6724x4934/320x320/2026/12/26/1798317930356.jpeg"
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2Fc4223fee-9f60-4140-8fbc-c232da851a7f%2F041d9b14058b5990172ee71f33ad0b70da778bb300219d4e3358b9cd9f946cab.jpg"
     },
     {
       "id": "story-global_business_tech-1",
       "category": "Global",
-      "headline": "Carney's heavy foreign travel became a 2026 flashpoint",
-      "summary": "Mark Carney's frequent trips abroad delivered strategic partnerships but drew sustained political criticism — a year-end reckoning on the PM's leadership style heading into 2027.",
+      "headline": "Bangladesh bars Sheikh Hasina's return as deadly violence erupts",
+      "summary": "Ousted former PM Sheikh Hasina was turned back at the border attempting to return from exile in India, as fresh deadly unrest broke out — a renewed flashpoint in South Asian instability.",
       "source": "CFJC Today Kamloops",
-      "url": "https://cfjctoday.com/2026/12/27/how-prime-minister-carneys-frequent-foreign-travel-became-a-political-issue-in-2026/",
+      "url": "https://cfjctoday.com/2026/12/28/ousted-bangladesh-prime-minister-sheikh-hasina-says-she-was-turned-back-from-border-crossing/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "globe",
-      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F71b332da-b06e-4bdc-9baf-f6eca202df9c%2F277cecdc9c06ed573073d2217cb62f68e24d05d00f983aa003498cfbaae1dc71.jpg"
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F8c6d0acd-50b3-4dc4-91cb-fd4c8ccc30b8%2F3fdd3cf05d4ca4e5ca81959e2ead957f0d13320e88f532e446aad050fd77d077.jpg"
     },
     {
       "id": "story-misc-0",
       "category": "Misc",
-      "headline": "Cleanup continues across B.C. after holiday windstorm",
-      "summary": "A powerful windstorm and tidal flooding over the holiday weekend triggered outages and cancellations across B.C.; cleanup is ongoing — worth a check if family or properties in Vancouver, Langley or the coast were affected.",
-      "source": "CFJC Today Kamloops",
-      "url": "https://cfjctoday.com/2026/12/27/cleanup-continues-across-b-c-after-holiday-storm-triggers-outages-and-cancellations/",
+      "headline": "Invisible far-UVC light could make indoor air meaningfully safer",
+      "summary": "MIT Technology Review profiles far-UVC lamps that can kill airborne viruses like influenza in occupied rooms — a potential shift for indoor spaces from schools to offices if deployment and safety questions resolve.",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "bars",
-      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2Fc51f987f-1bba-4cd7-b511-6166ece2c462%2Ffb508ff41c82e4a1f48c02db2dd803c44d627ae20a8a249379e8e9a76760f26b.jpg"
+      "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/jinhwajang_f1.jpg?resize=1200,600"
     },
     {
       "id": "story-misc-1",
       "category": "Misc",
-      "headline": "Canada warns travellers of deportation risk under new India advisory",
-      "summary": "Ottawa updated its India travel advisory warning that foreigners, including OCI cardholders, participating in anti-government demonstrations risk deportation — relevant given India's weight in Canada's international-student pipeline.",
-      "source": "Daily Hive Vancouver",
-      "url": "https://dailyhive.com/vancouver/canada-india-deportation-india-travel-advisory",
+      "headline": "What's next in space for 2027",
+      "summary": "As the space age turns 70, MIT Technology Review previews the year's major launches, missions and commercial milestones worth tracking.",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "bars",
-      "imageUrl": "https://images-dh-production-baselayer.dailyhive.com/uploads/2026/12/india-travel-advisory.png?format=auto"
-    },
-    {
-      "id": "story-misc-2",
-      "category": "Misc",
-      "headline": "Several government benefits arrive — and increase — in January",
-      "summary": "CPP rises 2.7% and OAS edges up 0.4% in the first quarter of 2027, with the usual January benefit payments rolling out on scheduled dates.",
-      "source": "Daily Hive Vancouver",
-      "url": "https://dailyhive.com/vancouver/government-benefits-january-2027",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "bars",
-      "imageUrl": "https://images-dh-production-baselayer.dailyhive.com/uploads/2026/12/benefits-3.jpg?format=auto"
+      "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Artemis_III_SLS_Core_Stage_Integration_KSC-20261026-PH-FMX01_0024.jpg?resize=1200,600"
     }
   ],
   "audioChapters": [
     {
       "id": "c1",
-      "title": "Watchlist",
-      "category": "Watchlist",
-      "duration": "1:51",
-      "startSeconds": 17
+      "title": "AI & Tech",
+      "category": "AI & Tech",
+      "duration": "3:56",
+      "startSeconds": 15
     },
     {
       "id": "c2",
-      "title": "AI & Tech",
-      "category": "AI & Tech",
-      "duration": "2:44",
-      "startSeconds": 128
+      "title": "Marketing & Business",
+      "category": "Marketing",
+      "duration": "0:59",
+      "startSeconds": 251
     },
     {
       "id": "c3",
-      "title": "Higher Education",
-      "category": "Higher Ed",
-      "duration": "2:10",
-      "startSeconds": 291
+      "title": "Real Estate & AirBnB",
+      "category": "Real Estate",
+      "duration": "2:01",
+      "startSeconds": 310
     },
     {
       "id": "c4",
-      "title": "Real Estate & AirBnB",
-      "category": "Real Estate",
-      "duration": "0:57",
-      "startSeconds": 422
+      "title": "Local News",
+      "category": "Local News",
+      "duration": "1:19",
+      "startSeconds": 432
     },
     {
       "id": "c5",
-      "title": "Local News",
-      "category": "Local News",
-      "duration": "1:10",
-      "startSeconds": 479
+      "title": "Global News",
+      "category": "Global",
+      "duration": "1:17",
+      "startSeconds": 510
     },
     {
       "id": "c6",
-      "title": "Global News",
-      "category": "Global",
-      "duration": "1:06",
-      "startSeconds": 549
-    },
-    {
-      "id": "c7",
       "title": "Misc",
       "category": "Misc",
-      "duration": "1:15",
-      "startSeconds": 615
+      "duration": "1:01",
+      "startSeconds": 587
     }
   ],
   "upNext": {
-    "id": "story-ai-0",
+    "id": "story-ai-1",
     "category": "AI & Tech",
-    "headline": "Ottawa's deepening Cohere bet draws red flags",
-    "summary": "Carney frames Cohere as Canada's 'seat at the table' on international AI rules, but critics question the concentration of public backing in a single domestic AI champion — the sovereign-AI-versus-procurement-risk debate in sharp relief.",
-    "source": "CFJC Today Kamloops",
-    "url": "https://cfjctoday.com/2026/12/27/ottawas-made-a-big-bet-on-cohere-but-some-say-its-raising-red-flags/",
+    "headline": "VandeHei: master AI's five 'parallel universes' before mid-2027",
+    "summary": "Axios argues AI is being absorbed wildly differently across frontier labs, business, politics, China and ordinary users — and that leaders who can't translate across all five will misjudge the next eighteen months.",
+    "source": "Axios",
+    "url": "https://www.axios.com/2026/12/28/ai-labs-politics-public-china",
     "readingTime": "2 min read",
     "audioSegmentLength": "—",
     "thumbnailKind": "chip",
-    "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F4571f39f-04a6-431a-b24d-bb14781620d7%2F62951d75e415f8f6c100c4fe3982088cd67df015f16b478cf2b32636b75404e4.jpg",
-    "contentAngle": "Public-institution AI governance: when a government anchors on one domestic AI vendor, what does defensible procurement and data-residency due diligence look like for the public institutions downstream?"
+    "imageUrl": "https://images.axios.com/8OuQzuktrcHebi1-fA-CIM-8cIE=/122x0:1202x1080/320x320/2026/06/29/1782750737059.jpeg",
+    "contentAngle": "Public-institution AI governance: the 'five universes' framing adapted for higher-ed and public-sector boards that keep conflating hype, policy and operational reality."
   },
   "mainStory": {
-    "id": "story-watchlist-0",
-    "category": "Watchlist",
-    "headline": "TRU weighs a for-profit business arm as tuition revenue slides",
-    "summary": "Thompson Rivers University is exploring a for-profit commercial arm to offset falling tuition revenue, a direct response to the enrolment and international-student squeeze now hitting Canadian post-secondary balance sheets.",
-    "source": "iNFOnews.ca",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX2c2OHdFQkNjUmNKd0RvRkdzcDcwWUlXbHFYRFoyQUNWcEl6NFdnZ2VYUkdRR1FEbTJEakRGUElJUjBIeGt4ZncxN01YTTc1RHVWdEdNanJTM0FjSkt5dWgtRmdUekd0aWVnc1hnNEwyb0pab1JpdlY2QV9SeUlEc1VxR1AxRlo5Q29OQ3FyQkF0R2p6TU1qSkk1YTJIN2h3Nkl5WThHV2RJdXhNZWdOVktFRkJobTdIMkdYUzVrSQ?oc=5",
+    "id": "story-ai-0",
+    "category": "AI & Tech",
+    "headline": "How AI agents took over ad buying and shopping in 2026",
+    "summary": "Adweek's year-end review traces agentic commerce going mainstream — Amazon opening its ad stack to agents, Meta's Muse being locked out of rival stores — as autonomous software increasingly handles both media buying and purchasing.",
+    "source": "Adweek",
+    "url": "https://www.adweek.com/media/how-ai-agents-took-over-ad-buying-and-shopping/",
     "readingTime": "2 min read",
     "audioSegmentLength": "—",
-    "thumbnailKind": "bars"
+    "thumbnailKind": "chip",
+    "imageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/12/advertising-machines-customer-ai-2025.webp?w=600&h=315&crop=1",
+    "contentAngle": "AI Search Readiness: if agents now buy and transact, brands must be machine-legible — the 'is your brand readable to a shopping agent' audit as your 2027 flagship POV."
   },
-  "heroImageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F4571f39f-04a6-431a-b24d-bb14781620d7%2F62951d75e415f8f6c100c4fe3982088cd67df015f16b478cf2b32636b75404e4.jpg"
+  "heroImageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/12/advertising-machines-customer-ai-2025.webp?w=600&h=315&crop=1"
 }

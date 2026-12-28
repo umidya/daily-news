@@ -12,19 +12,19 @@
       <link>https://umidya.github.io/daily-news</link>
     </image>
     <language>en-CA</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:36:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:35:31 +0000</lastBuildDate>
     <itunes:author>Daily News</itunes:author>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <item>
-      <title>Daily News for Sunday, December 27, 2026</title>
-      <link>https://umidya.github.io/daily-news/digests/2026-12-27.html</link>
-      <description>Today's thread is money pressure on Canadian post-secondary and the governance questions riding alongside the AI build-out — both squarely in your lanes. Thompson Rivers University floating a for-profit business arm to plug a tuition hole is the clearest local signal yet that the...</description>
-      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-27.mp3</guid>
-      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-27.mp3" length="11641344" type="audio/mpeg"/>
-      <pubDate>Sun, 27 Dec 2026 14:00:00 +0000</pubDate>
+      <title>Daily News for Monday, December 28, 2026</title>
+      <link>https://umidya.github.io/daily-news/digests/2026-12-28.html</link>
+      <description>It's a quiet holiday-week cycle, which means the signal today sits in the year-end retrospectives — and two of them matter directly to your 2027 positioning. Adweek's post-mortem on how AI agents took over ad buying and shopping is, read correctly, an AI Search Readiness story: i...</description>
+      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-28.mp3</guid>
+      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-28.mp3" length="11099520" type="audio/mpeg"/>
+      <pubDate>Mon, 28 Dec 2026 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
