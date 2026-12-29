@@ -1,163 +1,184 @@
 {
   "schemaVersion": 2,
-  "date": "Monday, December 28, 2026",
-  "dateIso": "2026-12-28",
+  "date": "Tuesday, December 29, 2026",
+  "dateIso": "2026-12-29",
   "greeting": "Good morning, Midya",
-  "totalDuration": "11:33",
+  "totalDuration": "14:09",
   "currentTime": "0:00",
-  "remaining": "11 min total",
+  "remaining": "14 min total",
   "hookCopy": "Good morning, Midya.",
-  "digestIntro": "It's a quiet holiday-week cycle, which means the signal today sits in the year-end retrospectives — and two of them matter directly to your 2027 positioning. Adweek's post-mortem on how AI agents took over ad buying and shopping is, read correctly, an AI Search Readiness story: if autonomous agents are now transacting, brands have to be legible to machines, not just to human buyers, and that's a thesis you can own. On the real estate side, HousingWire's note that agents saw the slowdown first in their software bills is a tell about brokerage belt-tightening — the moment to sell AI that pays for itself, not AI as a line item.",
-  "digestReadingTime": "6 min read",
-  "whyItMatters": "It's a quiet holiday-week cycle, which means the signal today sits in the year-end retrospectives — and two of them matter directly to your 2027 positioning. Adweek's post-mortem on how AI agents took over ad buying and shopping is, read correctly, an AI Search Readiness story: if autonomous agents are now transacting, brands have to be legible to machines, not just to human buyers, and that's a thesis you can own. On the real estate side, HousingWire's note that agents saw the slowdown first in their software bills is a tell about brokerage belt-tightening — the moment to sell AI that pays for itself, not AI as a line item. Geopolitically, the U.S. airstrikes on Cuba and the live chip-export fight over Taiwan both sit upstream of the AI supply chain and global risk you advise around. And close to home, keep an eye on Kamloops: an active missing-person search and continuing questions around the Christmas Day shooting are family-safety relevant. No new enrolment data landed today, so higher ed is quiet — bank the capacity for the next IRCC drop.",
-  "audioUrl": "https://umidya.github.io/daily-news/audio/2026-12-28.mp3",
-  "audioDurationSeconds": 693,
-  "audioScript": "Good morning, Midya. It's Monday, December twenty-eighth, twenty twenty-six — the quiet stretch between the holidays and the new year, which is exactly when the year-end retrospectives tell you what actually changed. Here's what matters today.\n\nLet's start with AI, because today's most useful story is dressed up as a year-in-review but is really a strategy memo for your 2027. Adweek published a look back at how AI agents took over ad buying and shopping over the past year. The headline moments are the ones you'd expect — Amazon opening up its advertising stack to agents, Meta's Muse getting locked out of rival stores, the quiet normalization of software that both buys media and completes purchases without a human in the loop. But I want you to read past the inside-baseball agency framing, because underneath it is the thesis you've been circling all year. If autonomous agents are now doing the buying and the transacting, then the audience a brand has to win over is no longer only the human skimming a results page. It's the agent deciding, on that human's behalf, what to surface, what to compare, and what to buy. That is AI Search Readiness, just extended one logical step. For years your argument has been: is your brand legible to Google's AI Mode, to AI Overviews, to ChatGPT and Perplexity? The 2027 version of that question is sharper — is your brand legible to a shopping agent that never reads your beautiful homepage? This is a genuinely ownable POV for you, and I'd build it into a flagship piece early in the year: an audit framework for whether a brand is machine-readable to the agents that now mediate demand. That reframes everything you already do for higher-ed and real estate clients, because an enrollment inquiry handled by an agent and a listing surfaced by an agent are the same legibility problem wearing different clothes.\n\nThe second AI piece is Jim VandeHei's essay in Axios arguing that to understand where this technology is going, you have to hold five parallel universes in your head at once — the frontier labs, business, politics, China, and ordinary people — because each of them digests every new AI development completely differently. His claim is that the shape of the next eighteen months gets decided by roughly mid-2027, and that leaders who can only see one or two of those universes will keep misreading the whole picture. I like this less for its predictions and more as a framework you can borrow. Think about how often a university board or a brokerage leadership team conflates three of those universes in a single meeting — they'll cite a frontier-lab demo, panic about a political headline, and then make an operational decision, all as if those were the same reality. There's a strong governance piece in translating VandeHei's five-universes idea for public-institution boards: here's the lab reality, here's the regulatory reality, here's what's actually deployable in your shop under FIPPA and BC data residency, and here's what your students or clients actually experience. Keeping those lanes separate is half of what good advice is.\n\nAnd a third item to keep on your radar, more supply chain than strategy. Over the weekend, President Trump said he won't sign the chip-export bill — the Export Controls Modernization Act, which tightens exports of advanced AI chips to China — but he's also not going to veto it, which means it becomes law anyway. The striking part is the reasoning: a message sent on his behalf reportedly warned that the bill could provoke China into attacking Taiwan, where nearly all of the world's advanced AI chips are made, with some language about World War Three. You don't need to follow every twist of this, but file the through-line: the hardware underneath every AI tool you recommend sits on one of the most geopolitically fragile supply chains on earth. When a client asks why their AI roadmap should assume price volatility and vendor concentration risk, this is the answer in a sentence.\n\nOn the marketing and business side, there's one retrospective worth your time. Adweek rounded up the seven agency deals that mattered in 2026 — from Publicis's data play to a scramble for position in the creator economy. On its own it's industry gossip, but as a map it's useful to you as someone building an independent advisory practice. Watch where capability is consolidating. When the holding companies buy data infrastructure and creator networks, they're telling you what they think clients will pay for next, and they're also telling you where they'll be slow and bureaucratic. The independent consultant's advantage is precisely in the gaps those deals create — the mid-market higher-ed and real estate clients who will never be a priority account inside a consolidated giant, but who need exactly the kind of senior, hands-on, governance-aware thinking you sell. Read that list as a competitive intelligence brief, not as news.\n\nNow real estate, and there's a quietly important signal in HousingWire today. Their reporting says real estate agents saw the slowdown before it showed up in the headline data — and they saw it first in their own software bills. Existing-home sales fell to about a three-point-four-nine million annual pace in November, and agent budgets had already tightened ahead of that number. This is the detail I want you to sit with, because it's directly relevant to how you and your husband think about selling into brokerages. When a market cools, the first thing agents cut is discretionary tech spend. That is the exact moment when AI tooling stops being an easy sell as an add-on and only survives if it visibly replaces a cost. So the pitch has to flip. Not 'here's a shiny new AI capability layered on top of your stack' — that's the first thing to get cut — but 'here's AI that lets you consolidate three subscriptions into one, or do the work you were about to hire for.' In a downturn, AI that pays for itself survives and AI that's a nice-to-have dies. That's the whole brokerage-operations pitch for 2027 in one line, and the HousingWire data gives you the evidence to say it out loud.\n\nThe related piece is a reminder about why the market is so frozen in the first place. HousingWire estimates the sub-three-percent mortgage lock-in effect prevented roughly one-point-seven million sales from the second quarter of 2022 through the second quarter of 2024. These are owners sitting on rock-bottom pandemic-era rates who simply won't sell because moving means refinancing into something far higher. It's a U.S. figure, but the dynamic rhymes north of the border, and it's the structural reason transaction volume stays thin even when buyers want to move. For a brokerage, thin volume plus tight budgets is the environment you're selling into — which only reinforces the point about ROI-first tools.\n\nCloser to home, in Kamloops, a few things to be aware of. First, and most important for family safety, Kamloops RCMP have issued a public appeal for a missing twenty-seven-year-old woman last seen on December seventeenth. If you're in local circles or on local channels, this is the kind of thing worth sharing — these searches move on public awareness. Second, an update on the Christmas Day shooting we covered last week. A man died after that downtown shooting on Christmas morning, and now neighbours are telling Castanet they heard no gunfire at all, which adds to the unanswered questions as the investigation continues. It's unsettling for a downtown that's already had a rough stretch, and it's worth keeping an eye on how the city and the detachment respond. And on a lighter note, the newly elected city councillors say the early weeks have been marked by camaraderie and a collaborative tone. That sounds like filler, but the tone a new council sets in its first month tends to carry into how it handles the contentious files — and in Kamloops that means housing, development, and the social-disorder questions that keep surfacing downtown. A council that works well together moves faster on those; one that fractures early stalls. Worth watching.\n\nOn the global front, two developments you should simply be aware of as a senior person reading the room. Overnight, the U.S. launched airstrikes on Cuba — Trump says fighter jets destroyed four facilities in Havana suspected of housing attack drones. It's being described as significant but limited in scope, and it drew sharply divided reaction across the political spectrum at home, with some Cuban-American politicians cheering and some Republicans calling it unauthorized. This is a meaningful escalation of a pressure campaign that's been building for months, and it's the kind of event that can move markets and shift the geopolitical mood going into the new year. And in South Asia, Bangladesh has barred ousted former prime minister Sheikh Hasina from returning — she was turned back at the border while attempting to come home from exile in India, as fresh deadly violence erupted. South Asian instability matters to your world more than it might seem, because it sits upstream of international student source markets and migration flows that shape the Canadian enrollment pipeline you advise around. You don't need to act on either of these today, but they're the backdrop against which 2027 planning happens.\n\nA couple of things from the wider world to close on, both from MIT Technology Review, both genuinely interesting. The first: far-UVC light — an invisible ultraviolet wavelength that appears able to kill airborne viruses like influenza in occupied rooms without harming the people in them. If the safety and deployment questions resolve, this could change how we think about indoor air in schools, offices, and public buildings the way plumbing changed our thinking about water. For someone who spends time in resort and campus environments, it's a trend worth tracking, and it's the kind of forward-looking infrastructure story that makes good dinner conversation. And second, as the space age turns seventy next year, MIT previews what's coming in space in 2027 — the major launches and commercial milestones ahead. Not actionable, just a reminder that even in a world consumed by AI and interest rates, there are long arcs of progress still unfolding above our heads.\n\nSo here's the thread to pull on this week, Midya. The retrospectives are handing you your 2027 narrative for free: agents are now the audience, in advertising and increasingly in search, and 'is your brand legible to a machine that buys on someone's behalf' is a POV you can plant a flag on before anyone else in your lanes does. On real estate, the message is discipline — in a tightening market you sell AI that removes a cost, never AI that adds one. And locally, keep half an eye on Kamloops; the missing-person search and the lingering questions around the Christmas shooting are the kind of thing that matters to family peace of mind more than any market print. Quiet week, clear signal. I'll be back tomorrow.",
+  "digestIntro": "Two threads dominate today, and both land squarely in your lanes. First, trust and governance in AI tooling cracked open — Anthropic shipped a hidden tracking tool into Claude and lost paying customers over it, which is exactly the fact pattern your Public-Institution Governance Lens exists to catch before a FIPPA-bound client signs. Second, the international-student file keeps tightening: at least 300 students in BC and Ontario now face possible deportation, a signal that compliance risk, not just demand, is becoming the enrollment story heading into 2027.",
+  "digestReadingTime": "8 min read",
+  "whyItMatters": "Two threads dominate today, and both land squarely in your lanes. First, trust and governance in AI tooling cracked open — Anthropic shipped a hidden tracking tool into Claude and lost paying customers over it, which is exactly the fact pattern your Public-Institution Governance Lens exists to catch before a FIPPA-bound client signs. Second, the international-student file keeps tightening: at least 300 students in BC and Ontario now face possible deportation, a signal that compliance risk, not just demand, is becoming the enrollment story heading into 2027. On real estate, the US data keeps reinforcing a rate-lockdown narrative worth translating for Western Canadian brokerages. Watch the AI-vendor-trust story closely — it's the clearest thought-leadership opening you've had this week. And locally, Kamloops closing out 2026 with its heaviest homicide caseload in memory is worth noting as family-safety context.",
+  "audioUrl": "https://umidya.github.io/daily-news/audio/2026-12-29.mp3",
+  "audioDurationSeconds": 849,
+  "audioScript": "Good morning, Midya. It's Tuesday, December twenty-ninth, twenty twenty-six — the quiet stretch between Christmas and New Year, but the AI and enrollment files didn't take the week off, so here's what matters today.\n\nLet's start with the story that should go straight into your thought-leadership pipeline, because it's the cleanest real-world proof of a point you make to clients all the time. Anthropic — the maker of Claude, one of the most widely used enterprise AI assistants — quietly shipped an undisclosed data-tracking tool into its product. The stated reason was defensible on its face: they're under enormous pressure to keep their powerful models out of the wrong hands, and they wanted visibility into who was doing what. But they did it without telling anyone. Security leaders, developers, and power users discovered the tracking software, and the reaction was swift and furious. People started cancelling subscriptions. Anthropic has since disabled the tool — but the trust damage is already done.\n\nNow, think about why this lands for you specifically. Your Public-Institution Governance Lens exists precisely to catch this fact pattern before a client signs. When a BC public institution — a university, a college, a public-sector marketing team bound by FIPPA and data-residency rules — procures an AI vendor, the question isn't just 'is the model good?' It's 'what is this tool quietly doing with our data, where is that data going, and would we even know if the vendor changed the terms mid-flight?' Anthropic just demonstrated, publicly, that a top-tier AI company will add surveillance telemetry to a live product without disclosure. That's not a hypothetical in a compliance slide deck anymore. That's a headline. This is the incident that makes your audit checklist concrete — a telemetry-disclosure and data-residency clause in every AI procurement, with a kill switch if the vendor changes behaviour. If you write one piece this week, this is the one. The angle writes itself: trust is a feature you can't bolt on after you've broken it.\n\nAlongside that, MIT Technology Review published four predictions for cybersecurity in 2027, and they rhyme with the Anthropic story in an important way. Their read is that twenty twenty-six closed with a near-constant drumbeat of outages and breaches — Microsoft, Amazon Web Services, JPMorgan Chase, Apple all hit in a single November week. And part of what caused those outages was patches rushed out to fix flaws that AI itself had discovered. So AI is now firmly on both sides of the security equation: it's finding the vulnerabilities faster, and the scramble to fix them is creating new instability. For your clients, the takeaway is less 'be afraid' and more 'build slack into your systems.' The brittle, rushed-patch posture is the risk. When you advise an enrollment office or a brokerage on adopting AI tooling, the governance conversation now has to include resilience — what happens when the tool breaks, who owns the fallback, and how fast can you revert.\n\nNow to higher education, where the international-student file keeps tightening in a way that changes the risk calculus for every institution you work with in this market. New Canadian Media reports that at least three hundred international students across British Columbia and Ontario now face possible deportation. Read that carefully, because the shift here is subtle but important. For the last two years, the enrollment story has been about demand and caps — the study-permit ceiling, the processing slowdowns, the source markets drying up. This story is about enforcement. Compliance is becoming the operative risk, not just volume. Students who fall out of status, institutions whose compliance reporting isn't airtight, pathways that looked solid two years ago and now don't — all of that is tightening at exactly the moment recruitment numbers are already under pressure.\n\nFor a Canadian college or university, that reframes the enrollment conversation. It's no longer only 'how do we attract and convert international applicants?' It's also 'how do we protect the students we have, and how do we make sure our compliance machinery doesn't become the thing that generates headlines like this one?' The marketing and recruitment lane and the compliance lane are converging. An institution that can credibly tell prospective students 'you'll be supported and kept in status here' has a real differentiator — and one that's much harder for competitors to fake.\n\nWhich ties neatly to the second higher-ed item. The PIE News ran its year-in-review on international education in Australia, and the through-line is that twenty twenty-six was the year Australia tightened the screws: visa fee hikes, a crackdown on dependants, and plans for visa deposits. If twenty twenty-five was managed growth, twenty twenty-six was restriction. Why does that matter to you? Because Australia and Canada fish in the same source-market ponds. When Australia makes itself harder and more expensive to enter, some of that demand looks elsewhere — and Canada, despite its own caps, is one of the elsewheres. For an institution's recruitment strategy, the competitive landscape isn't static. Watching what the other major destination countries do to their own policies is part of reading where the students will actually go. There's a content thread in here too, by the way — a comparative piece on how the four big destinations are each tightening, and what that means for a Canadian recruiter's messaging, would travel well.\n\nAnd there's a domestic wrinkle worth flagging. Canadian Press reports Ottawa is heading into twenty twenty-seven aiming to clear much of its permanent-residency backlog through an immigration surge — but many PR applicants are still stuck in limbo. This matters for recruitment because the study-to-PR pathway has been one of the most powerful implicit promises in Canadian international marketing. When that pathway is visibly backlogged and uncertain, the promise gets harder to make credibly. Smart recruiters won't oversell it; they'll be honest about timelines, because the students talk to each other, and a broken promise is worse than a modest one.\n\nOn the organizations I track closely for you, one item surfaced. Consultancy.uk ran a piece connected to Nous Group laying out three workstreams for replacing legacy IT systems that are vulnerable to AI-enabled threats. The framing is notable: they're positioning legacy-system modernization not as a routine tech refresh but as a security imperative — the old system itself is the vulnerability as AI-enabled attacks get more sophisticated. It's thought-leadership content as much as advisory, and it slots into exactly the same conversation the Anthropic and cybersecurity stories are having this morning. The whole consulting market is converging on 'AI changes your risk surface,' and the firms that can speak to governance and security credibly are the ones winning the room. Worth noting where the competitive positioning is landing.\n\nOn the marketing and media side, two year-end pieces from Adweek are worth your attention. The first is thirteen executives on how AI will reshape television in twenty twenty-seven. The honest version of their outlook is a split screen: real efficiency gains and some genuinely viewer-friendly capabilities on one side, and plenty of doubt on the other — about quality, about measurement, about trust. That tension is the actual story, and it's the one worth commenting on. The hype cycle wants you to pick a side — AI saves media, or AI ruins it. The useful take, the one that marks you as a serious voice, is to map where AI actually earns its keep in media and ad operations versus where it's being bolted on for the press release. That's a post for CMOs who are tired of being sold both extremes.\n\nThe second Adweek piece is their retrospective on how creators became the media business in twenty twenty-six. From MrBeast crossing five hundred million subscribers to a record run of agency acquisitions, the creator economy stopped being a channel and became an industry. For any marketing practice, the implication is structural: the talent, the audience, and increasingly the production capacity now sit outside the traditional agency and brand structures. If you're advising on brand and audience strategy, you're advising in a world where the creator layer is a permanent fixture, not a tactic.\n\nTo real estate, where the signal today is American but the lesson travels. Logan Mohtashami at HousingWire makes a sharp contrarian argument: the mortgage rate-lockdown premise — the idea that everyone is frozen in place because they're sitting on sub-three-percent rates — now looks even more suspicious. His data point is simple and striking. There are now more homeowners paying six percent or more than there are paying under three percent. That quietly undercuts one of the most repeated explanations for why inventory stayed frozen. For your husband's brokerage conversations and for the commercial lane, the translation is this: don't build a strategy on a narrative that's eroding. The 'nobody will ever sell' story was always partly a comfort blanket, and the composition of the mortgage market is shifting underneath it.\n\nThe companion piece asks whether the mortgage industry's leadership mindset has caught up to the market it now operates in. HousingWire's argument is that years of Fed-fuelled, rate-first thinking — the era of cheap money and booming originations — left a generation of leaders unprepared for a slower, higher-for-longer environment. That's a brokerage-operations critique that maps directly onto your real-estate lane. The leaders who thrive now are the ones running disciplined operations in a market that doesn't bail them out with falling rates. It's exactly the kind of structural shift where an AI-in-brokerage-operations argument lands — productivity and process discipline matter more when the rate tailwind is gone.\n\nClose to home, Castanet published its Kamloops crime story of the year, and it's a sober one: the RCMP faced an unusually heavy homicide caseload across twenty twenty-six. This follows directly on what we covered last week — the fatal Christmas Day shooting in downtown Kamloops and the ongoing search for a twenty-seven-year-old woman missing since mid-December. I flag it not to alarm you but as genuine family-safety context, since you and your family are in the region. The city is closing out a hard year on that front, and it's worth being aware of as you move between Sun Peaks and Kamloops.\n\nOn the wider world, two things. First, an update on the Cuba story we've been tracking. Axios has reporting on the thinking behind Trump's first-ever US missile strike on Cuba, and the account from confidants is blunt — he did it, in part, because he could, wanting to recapture the feeling from the Venezuela action a year ago. The administration is now under pressure to demonstrate that the threat from Cuba was serious and imminent, and early efforts to make that case have met skepticism. With Democrats retaking both chambers of Congress on January third, this becomes a genuine institutional fight in the new year. It's the kind of geopolitical instability that feeds directly into market uncertainty.\n\nWhich brings me to the second item: Axios laid out five key questions the market faces in twenty twenty-seven, and the biggest one by far is whether the AI investment boom can continue. Tech investment has ballooned to more than five percent of US GDP, with money pouring into data centres, servers, and power. Wall Street's consensus is a qualified yes, expecting around one-point-four trillion dollars in capital expenditure. But 'qualified' is doing heavy lifting there. For you, the relevance is that the entire AI thesis you're building your practice around rests, at the macro level, on that capex continuing. If the gravy train slows, the pace of tool adoption your clients are planning around shifts too. It's worth holding in the back of your mind as you plan the twenty twenty-seven positioning.\n\nFinally, two from STAT News worth your time. The first is their survey of experts on the most important clinical-AI research published in twenty twenty-six — the studies that moved health AI from hype toward actual evidence. It sits right at the intersection of your AI interest and the health lane, and it's a useful model for how a field holds AI to a real evidence standard rather than a demo standard. That framing — evidence over spectacle — is portable to how you talk about AI in marketing and enrollment, too.\n\nThe second is an opinion piece from physician Jason Karlawish arguing there's genuine reason for hope on dementia. His case is that the field is finally moving toward understanding dementia as a problem of the mind and of autonomy — not just a slow catalogue of deficits — and that reframing opens real avenues for better care. If dementia touches your family's long-term thinking, it's a thoughtful, grounded read to close the year on.\n\nThat's your Tuesday, Midya. The single thread I'd pull on today is trust: Anthropic broke it with hidden tracking, the cybersecurity outlook is about systems too brittle to withstand their own fixes, and the international-student enforcement story is ultimately about institutions keeping their word to the students they recruited. Trust is the governance product you're building — and the Anthropic story is the news hook that makes it concrete, so I'd get that piece drafted while it's fresh. Stay warm up the mountain, keep an eye on the Kamloops picture, and we'll close out the year tomorrow.",
   "topStories": [
+    {
+      "id": "story-watchlist-0",
+      "category": "Watchlist",
+      "headline": "Nous Group surfaces in coverage of replacing legacy IT exposed to AI-enabled threats",
+      "summary": "A Consultancy.uk piece tied to Nous Group lays out three workstreams for retiring legacy systems that are vulnerable to AI-enabled cyberattacks, framing modernization as a security imperative rather than an IT refresh.",
+      "source": "Consultancy.uk",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX2oxUHZyT3NLQUNvbjgtUmRsUC1YRUNIc3h4X0RMci1Kc2U3Z1pkcVhJOExscGJ1RENMNU9GSnhTaXM0cWJYOG1jUHRPVVdKWnNaYUFqLXRuaHVJQ0FkZGs1OEJhWXFaLURoQk9wTHZ2ZW1NbnFEd1ZJckw1X0M1enB2cGFhdDNCNWJjdXVqUUVqamFOVU1Pa3I4YWdlZ0ZGczBPM2Z4SHd3SHRaaUY1UVpFZUphNW5yYjdjZTFR0gHDAUFVX3lxTFA3MkpoTXUzVU05MHZPT05RbHJ1LTdocHBTZ0ppaFBBaWkyVWwyN3l3d2poX25scjNYWG95alA0NFloZ21RY1UwYTdBUnlmWmszOGxLMTRHQ2Voc2NuV1lsZXdaTmlHdTd4QkFTSzNMWU83MFN6VXhJNTJuNmFJMGdVMnowX0VVQURpZ1JCS3Y4alFKeGNyMGVHT1Q2Z0xrei1iOGF4TlliQi16RFlCMVZYWmhub3ZNczB1TTdPQl9MbW9vdw?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "bars"
+    },
     {
       "id": "story-ai-0",
       "category": "AI & Tech",
-      "headline": "How AI agents took over ad buying and shopping in 2026",
-      "summary": "Adweek's year-end review traces agentic commerce going mainstream — Amazon opening its ad stack to agents, Meta's Muse being locked out of rival stores — as autonomous software increasingly handles both media buying and purchasing.",
-      "source": "Adweek",
-      "url": "https://www.adweek.com/media/how-ai-agents-took-over-ad-buying-and-shopping/",
+      "headline": "Claude customers cancel in fury over Anthropic's hidden tracking tool",
+      "summary": "Anthropic quietly shipped undisclosed data-tracking software into Claude to police misuse, triggering a wave of cancellations from developers and security leaders; the company has since disabled it, but the trust damage is done.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "chip",
-      "imageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/12/advertising-machines-customer-ai-2025.webp?w=600&h=315&crop=1",
-      "contentAngle": "AI Search Readiness: if agents now buy and transact, brands must be machine-legible — the 'is your brand readable to a shopping agent' audit as your 2027 flagship POV."
+      "imageUrl": "https://images.axios.com/z_SzEtcQRGxc83B_YgdHDKgZ6HE=/371x0:1451x1080/320x320/2025/12/10/1765400216093.jpeg",
+      "contentAngle": "Public-institution AI governance: the case for a vendor-data-residency and telemetry disclosure clause in every FIPPA-bound client's AI procurement — this is the real-world incident that proves the audit checklist."
     },
     {
       "id": "story-ai-1",
       "category": "AI & Tech",
-      "headline": "VandeHei: master AI's five 'parallel universes' before mid-2027",
-      "summary": "Axios argues AI is being absorbed wildly differently across frontier labs, business, politics, China and ordinary users — and that leaders who can't translate across all five will misjudge the next eighteen months.",
-      "source": "Axios",
-      "url": "https://www.axios.com/2026/12/28/ai-labs-politics-public-china",
+      "headline": "Four predictions for cybersecurity in 2027",
+      "summary": "MIT Technology Review forecasts a year shaped by AI-discovered software flaws and rushed patches that themselves caused outages at Microsoft, AWS and JPMorgan, warning that AI is now on both sides of the security fight.",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "chip",
-      "imageUrl": "https://images.axios.com/8OuQzuktrcHebi1-fA-CIM-8cIE=/122x0:1202x1080/320x320/2026/06/29/1782750737059.jpeg",
-      "contentAngle": "Public-institution AI governance: the 'five universes' framing adapted for higher-ed and public-sector boards that keep conflating hype, policy and operational reality."
-    },
-    {
-      "id": "story-ai-2",
-      "category": "AI & Tech",
-      "headline": "Trump won't sign chip-export bill but lets it become law amid Taiwan warning",
-      "summary": "Trump said he won't sign the Export Controls Modernization Act — which tightens AI-chip exports to China — but won't veto it either, so it becomes law; a message on his behalf warned it could push China to attack Taiwan, where nearly all advanced AI chips are made.",
-      "source": "Axios",
-      "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "chip",
-      "imageUrl": "https://images.axios.com/joXnq7D0W6NuoeEx3K856qSe6r0=/1481x0:6985x5504/320x320/2026/12/27/1798407801729.jpeg"
+      "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/cybersecurity27d.jpg?resize=1200,600"
     }
   ],
   "digestStories": [
     {
+      "id": "story-watchlist-0",
+      "category": "Watchlist",
+      "headline": "Nous Group surfaces in coverage of replacing legacy IT exposed to AI-enabled threats",
+      "summary": "A Consultancy.uk piece tied to Nous Group lays out three workstreams for retiring legacy systems that are vulnerable to AI-enabled cyberattacks, framing modernization as a security imperative rather than an IT refresh.",
+      "source": "Consultancy.uk",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX2oxUHZyT3NLQUNvbjgtUmRsUC1YRUNIc3h4X0RMci1Kc2U3Z1pkcVhJOExscGJ1RENMNU9GSnhTaXM0cWJYOG1jUHRPVVdKWnNaYUFqLXRuaHVJQ0FkZGs1OEJhWXFaLURoQk9wTHZ2ZW1NbnFEd1ZJckw1X0M1enB2cGFhdDNCNWJjdXVqUUVqamFOVU1Pa3I4YWdlZ0ZGczBPM2Z4SHd3SHRaaUY1UVpFZUphNW5yYjdjZTFR0gHDAUFVX3lxTFA3MkpoTXUzVU05MHZPT05RbHJ1LTdocHBTZ0ppaFBBaWkyVWwyN3l3d2poX25scjNYWG95alA0NFloZ21RY1UwYTdBUnlmWmszOGxLMTRHQ2Voc2NuV1lsZXdaTmlHdTd4QkFTSzNMWU83MFN6VXhJNTJuNmFJMGdVMnowX0VVQURpZ1JCS3Y4alFKeGNyMGVHT1Q2Z0xrei1iOGF4TlliQi16RFlCMVZYWmhub3ZNczB1TTdPQl9MbW9vdw?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "bars"
+    },
+    {
       "id": "story-ai-0",
       "category": "AI & Tech",
-      "headline": "How AI agents took over ad buying and shopping in 2026",
-      "summary": "Adweek's year-end review traces agentic commerce going mainstream — Amazon opening its ad stack to agents, Meta's Muse being locked out of rival stores — as autonomous software increasingly handles both media buying and purchasing.",
-      "source": "Adweek",
-      "url": "https://www.adweek.com/media/how-ai-agents-took-over-ad-buying-and-shopping/",
+      "headline": "Claude customers cancel in fury over Anthropic's hidden tracking tool",
+      "summary": "Anthropic quietly shipped undisclosed data-tracking software into Claude to police misuse, triggering a wave of cancellations from developers and security leaders; the company has since disabled it, but the trust damage is done.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "chip",
-      "imageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/12/advertising-machines-customer-ai-2025.webp?w=600&h=315&crop=1",
-      "contentAngle": "AI Search Readiness: if agents now buy and transact, brands must be machine-legible — the 'is your brand readable to a shopping agent' audit as your 2027 flagship POV."
+      "imageUrl": "https://images.axios.com/z_SzEtcQRGxc83B_YgdHDKgZ6HE=/371x0:1451x1080/320x320/2025/12/10/1765400216093.jpeg",
+      "contentAngle": "Public-institution AI governance: the case for a vendor-data-residency and telemetry disclosure clause in every FIPPA-bound client's AI procurement — this is the real-world incident that proves the audit checklist."
     },
     {
       "id": "story-ai-1",
       "category": "AI & Tech",
-      "headline": "VandeHei: master AI's five 'parallel universes' before mid-2027",
-      "summary": "Axios argues AI is being absorbed wildly differently across frontier labs, business, politics, China and ordinary users — and that leaders who can't translate across all five will misjudge the next eighteen months.",
-      "source": "Axios",
-      "url": "https://www.axios.com/2026/12/28/ai-labs-politics-public-china",
+      "headline": "Four predictions for cybersecurity in 2027",
+      "summary": "MIT Technology Review forecasts a year shaped by AI-discovered software flaws and rushed patches that themselves caused outages at Microsoft, AWS and JPMorgan, warning that AI is now on both sides of the security fight.",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "chip",
-      "imageUrl": "https://images.axios.com/8OuQzuktrcHebi1-fA-CIM-8cIE=/122x0:1202x1080/320x320/2026/06/29/1782750737059.jpeg",
-      "contentAngle": "Public-institution AI governance: the 'five universes' framing adapted for higher-ed and public-sector boards that keep conflating hype, policy and operational reality."
-    },
-    {
-      "id": "story-ai-2",
-      "category": "AI & Tech",
-      "headline": "Trump won't sign chip-export bill but lets it become law amid Taiwan warning",
-      "summary": "Trump said he won't sign the Export Controls Modernization Act — which tightens AI-chip exports to China — but won't veto it either, so it becomes law; a message on his behalf warned it could push China to attack Taiwan, where nearly all advanced AI chips are made.",
-      "source": "Axios",
-      "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "chip",
-      "imageUrl": "https://images.axios.com/joXnq7D0W6NuoeEx3K856qSe6r0=/1481x0:6985x5504/320x320/2026/12/27/1798407801729.jpeg"
+      "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/cybersecurity27d.jpg?resize=1200,600"
     },
     {
       "id": "story-marketing-0",
       "category": "Marketing",
-      "headline": "The 7 agency deals that reshaped the industry in 2026",
-      "summary": "Adweek's roundup of the year's consequential M&A — from Publicis's data play to a creator-economy land grab — maps where capability and leverage are consolidating across the agency landscape.",
+      "headline": "13 execs on how AI will reshape TV in 2027",
+      "summary": "Media and ad leaders tell Adweek AI will drive real efficiency and some viewer-friendly features in television next year, but they voice sustained doubts about quality, measurement and trust.",
       "source": "Adweek",
-      "url": "https://www.adweek.com/agencies/7-agency-deals-that-mattered-in-2026/",
+      "url": "https://www.adweek.com/convergent-tv/how-experts-see-ai-reshaping-the-tv-industry-in-2027/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "megaphone",
-      "imageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/12/2026-ma-1.png?w=600&h=315&crop=1"
+      "imageUrl": "https://static-www.adweek.com/wp-content/uploads/2025/12/AI-impact-tv-industry-2026.jpeg?w=600&h=315&crop=1",
+      "contentAngle": "AI in marketing: contrast the efficiency promises against the trust doubts — a measured 'where AI actually earns its keep in media buying' post for CMOs."
+    },
+    {
+      "id": "story-marketing-1",
+      "category": "Marketing",
+      "headline": "How creators became the media business in 2026",
+      "summary": "Adweek's year-end retrospective charts the creator economy's consolidation into a genuine media industry, from MrBeast's 500 million subscribers to a record run of agency acquisitions.",
+      "source": "Adweek",
+      "url": "https://www.adweek.com/media/creators-became-media-business-adweek-coverage-2026/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "megaphone",
+      "imageUrl": "https://static-www.adweek.com/wp-content/uploads/2022/10/multicultural-inclusive-marketing-2022.jpg?w=600&h=315&crop=1"
+    },
+    {
+      "id": "story-intl_students_canada-0",
+      "category": "Higher Ed",
+      "headline": "At least 300 international students face possible deportation in B.C. and Ontario",
+      "summary": "New Canadian Media reports at least 300 international students across BC and Ontario now face possible deportation, a compliance-driven enforcement signal that reframes institutional risk as recruitment volumes fall.",
+      "source": "New Canadian Media",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNGFoZmRpN3Zkd2lQTDhxQmZ6SmFzRERGSENKQ0dOWUdYd3ROTnRxaEJFSDI2ZXR2bUpybG1qZmh0N0hERHhKa1BmeHFFQ1FnajI3QXFTaXplU2dSY1ZYYXh5aWVEcGZkcEZ2RUFyMnl6ZEhuUXkwcVJlZjBuNkVwYVNkckhOOW1RbXVfeUJZazZoVGxmNHVfTjZBMEpoV09oS0NEendESFBmRmZxOGc?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university"
+    },
+    {
+      "id": "story-intl_students_canada-1",
+      "category": "Higher Ed",
+      "headline": "The stories that shaped international education in Australia in 2026",
+      "summary": "The PIE News reviews a year of Australian tightening — visa fee hikes, a dependants crackdown and planned visa deposits — useful competitive context as Canada and Australia vie for the same source markets.",
+      "source": "The PIE News",
+      "url": "https://thepienews.com/the-year-in-review-the-stories-that-shaped-international-education-in-australia-in-2026/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university",
+      "imageUrl": "https://thepienews.com/wp-content/uploads/2026/12/iStock-686732223.jpg"
+    },
+    {
+      "id": "story-intl_students_canada-2",
+      "category": "Higher Ed",
+      "headline": "Permanent-residency applicants still in limbo as Ottawa plans 2027 immigration surge",
+      "summary": "The federal government enters 2027 aiming to clear much of its PR backlog, but Canadian Press reports many applicants remain stuck, adding uncertainty for institutions counting on study-to-PR pathways in their pitch to recruits.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://cfjctoday.com/2026/12/29/with-immigration-surge-coming-some-permanent-resident-applicants-are-still-in-limbo/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university",
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F27e34ac2-7269-4325-a278-82055cbc0c41%2F6acdbc3a7753f98ca3fe6da58942f111501903f63d196c3410f39fa15c4dade0.jpg"
     },
     {
       "id": "story-canadian_real_estate-0",
       "category": "Real Estate",
-      "headline": "Agents saw the slowdown first — in their software bills",
-      "summary": "HousingWire reports agents began cutting tech spend ahead of the data, as existing-home sales slid to a 3.49-million annual pace in November — an early signal of brokerage belt-tightening heading into 2027.",
+      "headline": "The mortgage rate-lockdown premise now looks even more suspicious",
+      "summary": "HousingWire's Logan Mohtashami argues the 'everyone's locked into sub-3% rates' story is overstated — there are now more homeowners paying 6%-plus than those under 3%, undercutting a core narrative about frozen inventory.",
       "source": "HousingWire",
-      "url": "https://www.housingwire.com/articles/agents-cut-software-spend/",
+      "url": "https://www.housingwire.com/articles/fhfa-mortgage-rate-lockdown/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "house",
-      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/Featured-image-agents-cut-software-spend.png",
-      "contentAngle": "AI in real estate operations: in a downturn, brokerages buy AI that replaces a line item, not adds one — the ROI-first agent-productivity stack pitch."
+      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/HousingWire_editorial_p_e6680f.png"
     },
     {
       "id": "story-canadian_real_estate-1",
       "category": "Real Estate",
-      "headline": "The sub-3% mortgage 'lock-in' is still freezing the market",
-      "summary": "HousingWire estimates the lock-in effect prevented roughly 1.7 million sales from Q2 2022 through Q2 2024, and the wall of cheap-rate borrowers who won't sell remains a structural drag on turnover into 2027.",
+      "headline": "The mortgage industry changed — has its leadership mindset?",
+      "summary": "HousingWire argues years of Fed-fuelled, rate-first thinking left mortgage leaders unprepared for a slower market, a leadership critique that translates directly to brokerage operations in a higher-for-longer environment.",
       "source": "HousingWire",
-      "url": "https://www.housingwire.com/articles/sub-3-mortgage-lock-in-2027/",
+      "url": "https://www.housingwire.com/articles/mortgage-leadership-mindset-rates/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "house",
-      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/Featured-Image-sub-3-mortgage-lock-in-2027.png"
+      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/Featured-Image-mortgage-leadership-mindset-rates.png"
     },
     {
       "id": "story-kamloops_sun_peaks-0",
       "category": "Local News",
-      "headline": "Kamloops RCMP searching for missing 27-year-old woman last seen Dec. 17",
-      "summary": "Kamloops RCMP have issued a public appeal for a 27-year-old woman last seen on December 17, asking anyone with information to come forward.",
-      "source": "CFJC Today Kamloops",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeVhHNF9ZaEpXeFVZbmtSSTJydlIwTE5SdFNMWmZBTzc3YWphZTdmeW1OWnBocEFUTC1mV1pWanhKUnhjajlSMWgzVGkzMzU3ZUZaekd6cGhPMUJxV25KaEVDWEsxMlBfSDdaem5sLVlSTzhaSlFJYTk3bmJPWk1LT2oxNGZwRHVjUzhIMUlCMlNQOHVOY1lMbjJZb3BrTG52VmJBdHE4aHRXaVE?oc=5",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "mountains"
-    },
-    {
-      "id": "story-kamloops_sun_peaks-1",
-      "category": "Local News",
-      "headline": "Update: neighbours say they heard no gunfire in deadly Kamloops Christmas Day shooting",
-      "summary": "Following the Christmas Day downtown shooting that killed a man, nearby residents tell Castanet they heard no gunfire — adding to unanswered questions as the investigation continues.",
+      "headline": "Kamloops crime story of 2026: Mounties faced an unusually heavy homicide caseload",
+      "summary": "Castanet's year-end review finds Kamloops RCMP handled an unusually heavy homicide caseload in 2026, context that follows last week's fatal Christmas Day downtown shooting and the ongoing search for a missing woman.",
       "source": "Castanet Kamloops",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ1dKZ1phbWVqLURNSHRjTzZxelkxRjg4TGswR2tzTmxRMTM4b3UycTViOWQ1NkpEUEp3QkRZZWktYmdlR2oyWEdteURlVmdxMnV3WmZadDI0U2FOS094TTFRd0VvWjV1TTdObFJ2aXFkZG9uXzJkSlFrMG8wYkI4VnJBSnBqdmZhbWFtQm5jblA5bGVNaVB2ODhfbHdOQXozZFZpdXhsR0ktWV85czNScWR3WkFvc293QUY4ajI3aHJvcGM4XzFxNjRqZzQ?oc=5",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "mountains"
-    },
-    {
-      "id": "story-kamloops_sun_peaks-2",
-      "category": "Local News",
-      "headline": "New Kamloops councillors say camaraderie has been an early highlight",
-      "summary": "The city's newly elected councillors describe their first weeks as collegial and collaborative — an early tone-setter for the council that will shape local housing and development files.",
-      "source": "Castanet",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbXljcTVwYTJ3VWhNTEY5azlYUDZwQUZiQXRSN05ZOEVOc0ZzaWwtcW1ISW1XeGJ2TWRXQWZ6OUpVZU4teUw0Zzcwa2dOazc0YlpmQVhZZ21 Za0Q2dmdnMWRZTWFja0dyb2dBQ2xheXRveEROVk5pNlJfaG1RMERCRmtQNVZkaFRyV2xuR0pTVjROTUp3bDhDRlpPb1U3S0VRaEI4cS1zSDBkck1KZXVIMWRUOGJQMG8yUXVkbE1wSU5DbGV0MWc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSldSOFM1ZDFQbkNqZ1RYWUFFLTIwT3VYVHNZZV82WHVJRkF0WE1BYWc4NHlCOXVfQW9FbEJ4NnkxSjUxQmF2QVBjWnloVkxrNTFuYVl6dnV0OURuWGFhODlrRlRhb0VhbWl1MG9YUzRBVjhDRVljbXpYQUVhTG9hNjRRVEtjU1cwdjhyUThHQmgwRmVGcjdsUWRrTW9mYkdqQnZaWFk1UHlKdmEyQkItdjFYbzJrRGk0aTkzN0R0YXZOcjJuaExZTm53?oc=5",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "mountains"
@@ -165,50 +186,50 @@
     {
       "id": "story-global_business_tech-0",
       "category": "Global",
-      "headline": "U.S. launches airstrikes on Cuba in major escalation",
-      "summary": "Trump said U.S. fighter jets destroyed four facilities in Havana suspected of housing attack drones, a significant but so-far limited escalation of the pressure campaign against Cuba's government that drew bipartisan reaction at home.",
-      "source": "CFJC Today Kamloops",
-      "url": "https://cfjctoday.com/2026/12/28/trump-says-us-has-launched-strikes-on-cubas-drone-and-missile-program/",
+      "headline": "Inside Trump's Cuba attack plans",
+      "summary": "Axios reports Trump ordered the first-ever US missile strike on Cuba partly because he could, confidants say, escalating the regional crisis covered last week and raising pressure to justify the threat as imminent.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/29/trump-cuba-attack-regime-change",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "globe",
-      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2Fc4223fee-9f60-4140-8fbc-c232da851a7f%2F041d9b14058b5990172ee71f33ad0b70da778bb300219d4e3358b9cd9f946cab.jpg"
+      "imageUrl": "https://images.axios.com/q5qfa8AhO58aTqLZU70lyDQ84UY=/0x0:1080x1080/320x320/2026/12/28/1798478993603.jpeg"
     },
     {
       "id": "story-global_business_tech-1",
       "category": "Global",
-      "headline": "Bangladesh bars Sheikh Hasina's return as deadly violence erupts",
-      "summary": "Ousted former PM Sheikh Hasina was turned back at the border attempting to return from exile in India, as fresh deadly unrest broke out — a renewed flashpoint in South Asian instability.",
-      "source": "CFJC Today Kamloops",
-      "url": "https://cfjctoday.com/2026/12/28/ousted-bangladesh-prime-minister-sheikh-hasina-says-she-was-turned-back-from-border-crossing/",
+      "headline": "Five key questions the market faces in 2027",
+      "summary": "Axios frames 2027 around whether the AI investment boom can continue, with tech capex now above 5% of GDP and Wall Street expecting $1.4 trillion in spending — the single biggest variable hanging over the economy.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/29/stocks-5-key-questions-2027",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "globe",
-      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F8c6d0acd-50b3-4dc4-91cb-fd4c8ccc30b8%2F3fdd3cf05d4ca4e5ca81959e2ead957f0d13320e88f532e446aad050fd77d077.jpg"
+      "imageUrl": "https://images.axios.com/KbNorJsSrkZg1yZAKl3ikpdvahk=/128x128/smart/2026/12/23/1798062400636.jpg"
     },
     {
-      "id": "story-misc-0",
-      "category": "Misc",
-      "headline": "Invisible far-UVC light could make indoor air meaningfully safer",
-      "summary": "MIT Technology Review profiles far-UVC lamps that can kill airborne viruses like influenza in occupied rooms — a potential shift for indoor spaces from schools to offices if deployment and safety questions resolve.",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "id": "story-longevity-0",
+      "category": "Longevity",
+      "headline": "STAT: how researchers met the health-AI moment with evidence in 2026",
+      "summary": "STAT News, surveying experts, compiles the most important clinical-AI research published in 2026 — the studies that moved health AI from hype toward evidence, and why they matter for how the field is governed.",
+      "source": "STAT News",
+      "url": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
-      "thumbnailKind": "bars",
-      "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/jinhwajang_f1.jpg?resize=1200,600"
+      "thumbnailKind": "leaf",
+      "imageUrl": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_269740523-645x645.jpeg"
     },
     {
-      "id": "story-misc-1",
-      "category": "Misc",
-      "headline": "What's next in space for 2027",
-      "summary": "As the space age turns 70, MIT Technology Review previews the year's major launches, missions and commercial milestones worth tracking.",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "id": "story-longevity-1",
+      "category": "Longevity",
+      "headline": "STAT opinion: why there's reason for hope on dementia",
+      "summary": "STAT News opinion from physician Jason Karlawish argues the field is moving toward understanding dementia as a problem of the mind and autonomy, pointing to genuine grounds for optimism in care and framing.",
+      "source": "STAT News",
+      "url": "https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/?utm_campaign=rss",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
-      "thumbnailKind": "bars",
-      "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Artemis_III_SLS_Core_Stage_Integration_KSC-20261026-PH-FMX01_0024.jpg?resize=1200,600"
+      "thumbnailKind": "leaf",
+      "imageUrl": "https://www.statnews.com/wp-content/uploads/2025/09/Neurotransmissions_Illustration_MollyFerguson_091925-645x645.jpg"
     }
   ],
   "audioChapters": [
@@ -216,70 +237,82 @@
       "id": "c1",
       "title": "AI & Tech",
       "category": "AI & Tech",
-      "duration": "3:56",
-      "startSeconds": 15
+      "duration": "2:56",
+      "startSeconds": 13
     },
     {
       "id": "c2",
-      "title": "Marketing & Business",
-      "category": "Marketing",
-      "duration": "0:59",
-      "startSeconds": 251
+      "title": "Higher Education",
+      "category": "Higher Ed",
+      "duration": "3:17",
+      "startSeconds": 188
     },
     {
       "id": "c3",
-      "title": "Real Estate & AirBnB",
-      "category": "Real Estate",
-      "duration": "2:01",
-      "startSeconds": 310
+      "title": "Watchlist",
+      "category": "Watchlist",
+      "duration": "0:53",
+      "startSeconds": 386
     },
     {
       "id": "c4",
-      "title": "Local News",
-      "category": "Local News",
-      "duration": "1:19",
-      "startSeconds": 432
+      "title": "Marketing & Business",
+      "category": "Marketing",
+      "duration": "1:28",
+      "startSeconds": 438
     },
     {
       "id": "c5",
-      "title": "Global News",
-      "category": "Global",
-      "duration": "1:17",
-      "startSeconds": 510
+      "title": "Real Estate & AirBnB",
+      "category": "Real Estate",
+      "duration": "1:36",
+      "startSeconds": 526
     },
     {
       "id": "c6",
-      "title": "Misc",
-      "category": "Misc",
-      "duration": "1:01",
-      "startSeconds": 587
+      "title": "Local News",
+      "category": "Local News",
+      "duration": "0:37",
+      "startSeconds": 622
+    },
+    {
+      "id": "c7",
+      "title": "Global News",
+      "category": "Global",
+      "duration": "1:34",
+      "startSeconds": 659
+    },
+    {
+      "id": "c8",
+      "title": "Longevity",
+      "category": "Longevity",
+      "duration": "1:00",
+      "startSeconds": 753
     }
   ],
   "upNext": {
-    "id": "story-ai-1",
-    "category": "AI & Tech",
-    "headline": "VandeHei: master AI's five 'parallel universes' before mid-2027",
-    "summary": "Axios argues AI is being absorbed wildly differently across frontier labs, business, politics, China and ordinary users — and that leaders who can't translate across all five will misjudge the next eighteen months.",
-    "source": "Axios",
-    "url": "https://www.axios.com/2026/12/28/ai-labs-politics-public-china",
-    "readingTime": "2 min read",
-    "audioSegmentLength": "—",
-    "thumbnailKind": "chip",
-    "imageUrl": "https://images.axios.com/8OuQzuktrcHebi1-fA-CIM-8cIE=/122x0:1202x1080/320x320/2026/06/29/1782750737059.jpeg",
-    "contentAngle": "Public-institution AI governance: the 'five universes' framing adapted for higher-ed and public-sector boards that keep conflating hype, policy and operational reality."
-  },
-  "mainStory": {
     "id": "story-ai-0",
     "category": "AI & Tech",
-    "headline": "How AI agents took over ad buying and shopping in 2026",
-    "summary": "Adweek's year-end review traces agentic commerce going mainstream — Amazon opening its ad stack to agents, Meta's Muse being locked out of rival stores — as autonomous software increasingly handles both media buying and purchasing.",
-    "source": "Adweek",
-    "url": "https://www.adweek.com/media/how-ai-agents-took-over-ad-buying-and-shopping/",
+    "headline": "Claude customers cancel in fury over Anthropic's hidden tracking tool",
+    "summary": "Anthropic quietly shipped undisclosed data-tracking software into Claude to police misuse, triggering a wave of cancellations from developers and security leaders; the company has since disabled it, but the trust damage is done.",
+    "source": "Axios",
+    "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
     "readingTime": "2 min read",
     "audioSegmentLength": "—",
     "thumbnailKind": "chip",
-    "imageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/12/advertising-machines-customer-ai-2025.webp?w=600&h=315&crop=1",
-    "contentAngle": "AI Search Readiness: if agents now buy and transact, brands must be machine-legible — the 'is your brand readable to a shopping agent' audit as your 2027 flagship POV."
+    "imageUrl": "https://images.axios.com/z_SzEtcQRGxc83B_YgdHDKgZ6HE=/371x0:1451x1080/320x320/2025/12/10/1765400216093.jpeg",
+    "contentAngle": "Public-institution AI governance: the case for a vendor-data-residency and telemetry disclosure clause in every FIPPA-bound client's AI procurement — this is the real-world incident that proves the audit checklist."
   },
-  "heroImageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/12/advertising-machines-customer-ai-2025.webp?w=600&h=315&crop=1"
+  "mainStory": {
+    "id": "story-watchlist-0",
+    "category": "Watchlist",
+    "headline": "Nous Group surfaces in coverage of replacing legacy IT exposed to AI-enabled threats",
+    "summary": "A Consultancy.uk piece tied to Nous Group lays out three workstreams for retiring legacy systems that are vulnerable to AI-enabled cyberattacks, framing modernization as a security imperative rather than an IT refresh.",
+    "source": "Consultancy.uk",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX2oxUHZyT3NLQUNvbjgtUmRsUC1YRUNIc3h4X0RMci1Kc2U3Z1pkcVhJOExscGJ1RENMNU9GSnhTaXM0cWJYOG1jUHRPVVdKWnNaYUFqLXRuaHVJQ0FkZGs1OEJhWXFaLURoQk9wTHZ2ZW1NbnFEd1ZJckw1X0M1enB2cGFhdDNCNWJjdXVqUUVqamFOVU1Pa3I4YWdlZ0ZGczBPM2Z4SHd3SHRaaUY1UVpFZUphNW5yYjdjZTFR0gHDAUFVX3lxTFA3MkpoTXUzVU05MHZPT05RbHJ1LTdocHBTZ0ppaFBBaWkyVWwyN3l3d2poX25scjNYWG95alA0NFloZ21RY1UwYTdBUnlmWmszOGxLMTRHQ2Voc2NuV1lsZXdaTmlHdTd4QkFTSzNMWU83MFN6VXhJNTJuNmFJMGdVMnowX0VVQURpZ1JCS3Y4alFKeGNyMGVHT1Q2Z0xrei1iOGF4TlliQi16RFlCMVZYWmhub3ZNczB1TTdPQl9MbW9vdw?oc=5",
+    "readingTime": "2 min read",
+    "audioSegmentLength": "—",
+    "thumbnailKind": "bars"
+  },
+  "heroImageUrl": "https://images.axios.com/z_SzEtcQRGxc83B_YgdHDKgZ6HE=/371x0:1451x1080/320x320/2025/12/10/1765400216093.jpeg"
 }
