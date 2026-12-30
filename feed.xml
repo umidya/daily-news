@@ -12,19 +12,19 @@
       <link>https://umidya.github.io/daily-news</link>
     </image>
     <language>en-CA</language>
-    <lastBuildDate>Tue, 29 Dec 2026 11:35:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:37:23 +0000</lastBuildDate>
     <itunes:author>Daily News</itunes:author>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <item>
-      <title>Daily News for Tuesday, December 29, 2026</title>
-      <link>https://umidya.github.io/daily-news/digests/2026-12-29.html</link>
-      <description>Two threads dominate today, and both land squarely in your lanes. First, trust and governance in AI tooling cracked open — Anthropic shipped a hidden tracking tool into Claude and lost paying customers over it, which is exactly the fact pattern your Public-Institution Governance ...</description>
-      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-29.mp3</guid>
-      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-29.mp3" length="13594752" type="audio/mpeg"/>
-      <pubDate>Tue, 29 Dec 2026 14:00:00 +0000</pubDate>
+      <title>Daily News for Wednesday, December 30, 2026</title>
+      <link>https://umidya.github.io/daily-news/digests/2026-12-30.html</link>
+      <description>Two threads dominate your world this morning, Midya, and both feed your thesis directly. First, AI governance is leaving the lab and becoming an operational compliance problem — Fannie Mae's January 18 deadline reframes the whole conversation around who is *allowed* to let an AI ...</description>
+      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-30.mp3</guid>
+      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-30.mp3" length="11939712" type="audio/mpeg"/>
+      <pubDate>Wed, 30 Dec 2026 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
