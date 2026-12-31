@@ -1,195 +1,159 @@
 {
   "schemaVersion": 2,
-  "date": "Wednesday, December 30, 2026",
-  "dateIso": "2026-12-30",
+  "date": "Thursday, December 31, 2026",
+  "dateIso": "2026-12-31",
   "greeting": "Good morning, Midya",
-  "totalDuration": "12:26",
+  "totalDuration": "13:58",
   "currentTime": "0:00",
-  "remaining": "12 min total",
+  "remaining": "13 min total",
   "hookCopy": "Good morning, Midya.",
-  "digestIntro": "Two threads dominate your world this morning, Midya, and both feed your thesis directly. First, AI governance is leaving the lab and becoming an operational compliance problem — Fannie Mae's January 18 deadline reframes the whole conversation around who is *allowed* to let an AI act, not which model is best, which is precisely the public-institution-governance lens you've been productizing. Second, Canada's immigration reset for the 2027 study-permit year is now crystallizing into concrete pathways and a Federal Court ruling forcing IRCC's hand, which matters for every higher-ed enrolment office you sell into.",
+  "digestIntro": "It's New Year's Eve, and the wire is thick with year-in-review and 2027-outlook pieces — which means the signal today is directional, not breaking. Two threads deserve your attention as you plan the first quarter of your consulting build: the global competition for international students is intensifying just as visa curbs bite every major destination, and that reshapes the recruitment math every Canadian institution you cover is running right now. On the real estate side, the 2027 forecasts are landing with a shared message of instability and selectivity — builder-by-builder, market-by-market — which is exactly the environment where AI-driven operational discipline becomes a brokerage differentiator rather than a gimmick.",
   "digestReadingTime": "8 min read",
-  "whyItMatters": "Two threads dominate your world this morning, Midya, and both feed your thesis directly. First, AI governance is leaving the lab and becoming an operational compliance problem — Fannie Mae's January 18 deadline reframes the whole conversation around who is *allowed* to let an AI act, not which model is best, which is precisely the public-institution-governance lens you've been productizing. Second, Canada's immigration reset for the 2027 study-permit year is now crystallizing into concrete pathways and a Federal Court ruling forcing IRCC's hand, which matters for every higher-ed enrolment office you sell into. On the home-market side, the Bank of Canada is defending a 2.75% policy rate into a stronger-than-expected economy — a signal for your husband's brokerage and your real-estate lane. Watch the Fannie framework closely: it's a template other regulated sectors, including public institutions, will copy, and it's a clean content hook. Everything else today is year-end stocktaking worth skimming, not studying.",
-  "audioUrl": "https://umidya.github.io/daily-news/audio/2026-12-30.mp3",
-  "audioDurationSeconds": 746,
-  "audioScript": "Good morning, Midya. It's Wednesday, December thirtieth, twenty twenty-six. We're at the quiet end of the year, but there's a genuinely useful thread running through today's news — AI governance is turning into real compliance, and Canada's immigration machine is resetting for 2027. Let's get into it.\n\nLet's start with the AI story that I think should actually change how you talk to clients, because it's not a model announcement and it's not hype. Fannie Mae has set a January eighteenth deadline for a new set of AI rules, and the reporting out of HousingWire frames it perfectly: this is not about which AI model you use. It's about who is allowed to let an AI act. That distinction is everything. The new rules add a thirty-six hour incident notification requirement, they require insurance coverage, and — this is the part I want you to sit with — an annual officer attestation for any AI-enabled action. In other words, a named human executive has to sign their name every year certifying that the organization's AI did what it was authorized to do and nothing more.\n\nNow, think about why this matters to you specifically. You've been building a public-institution governance lens — FIPPA, BC data residency, public-sector AI policy. The Fannie framework is the private-sector mirror image of exactly the thing you've been productizing. Authority, attestation, incident response, insurance. That's a governance checklist, and it's going to get copied. Mortgage finance is a heavily regulated sector, and when a body like Fannie sets a standard like this, other regulated sectors — including public institutions and the universities you sell into — look at it and ask, should we be doing the same thing? I'd genuinely consider writing something this week. The angle writes itself: everyone has spent two years asking which AI model to buy, and the regulators have quietly moved the real question to who is allowed to act. That's a FIPPA-grounded AI authority checklist, and you could publish it for public-sector and brokerage clients at the same time. It bridges both your lanes in one piece.\n\nStaying on AI but shifting to the hype-versus-reality tension. TechCrunch has a story on Meta, where the company has been selling a very sunny public story about its AI progress, but leaked internal remarks show its chief AI officer painting a far more cautious picture in private. I flag this not for the gossip but because it's useful ammunition. When you're in a room with a university cabinet or a brokerage leadership team and someone is quoting a vendor's promises back at you, being able to point out that even the people building these systems are privately hedging is a credibility move. Realistic adoption timelines are your friend, not the vendor's roadmap.\n\nAnd one more, briefly, because it touches the data-residency conversation. Google disclosed that cutting-edge AI code was stolen in a hack over Christmas. The BBC frames it as part of a rising wave of cyberattacks that are themselves being powered by more capable AI systems. The takeaway for your advisory work is simple and sobering: as AI gets better, so do the attackers, and security and data residency can't be an afterthought bolted onto an AI recommendation. They have to be in the first draft. That's another reason the Fannie incident-notification requirement is a tell — the regulators already see where this is going.\n\nLet's move to higher education, because the immigration picture is reorganizing itself right in front of us as 2027 begins. The headline from the Economic Times is that Canada is resetting its study and work immigration pathways for Indian applicants heading into the new year. India is the single largest source market feeding Canadian post-secondary recruitment, so when the pathways for that market shift, every enrolment office you sell into feels it. This follows the study-permit cap news we covered over the weekend — the four hundred three thousand permit figure for 2027 — and now we're seeing how the pathways around that cap are being redrawn.\n\nHere's the content angle I'd keep in my pocket on this one. Policy shifts in a source market are a leading indicator. Most recruitment teams react after the funnel has already moved — after applications drop, after yield softens. The sharper play is to pair source-market policy intelligence with AI-driven demand forecasting so teams reallocate their search and paid-media spend before the market moves, not three months late. That's an AI-in-higher-ed-enrollment post with a very concrete promise, and it's exactly the kind of forward-looking thinking that gets a consultant invited into the planning conversation rather than the clean-up conversation.\n\nRelated, and reinforcing the same theme: the Federal Court has ordered IRCC to act on applications it had left in limbo. This matters for two reasons. One, it tells you that processing bottlenecks now carry genuine legal exposure, which may actually force some loosening as the new year opens. And two, it's a reminder to recruitment leaders that the operational reality on the ground — how fast permits actually get processed — can diverge sharply from the headline policy. Your clients plan around the headline number; the smart ones plan around the processing reality.\n\nAnd for competitive context, Australia is making a new student visa mandatory when international students transfer between universities, starting July twenty twenty-seven. They're closing a transfer loophole. I bring this up because the destination countries are all hardening their rules in parallel — Canada, Australia, and if you look at the other candidates this morning, Korea is actually moving the other direction, overhauling its student visa system to pull in skilled foreign talent to fill labour shortages. So the global map is diverging: some countries tightening, some opening up to compete. For a Canadian institution, that divergence is a recruitment story you can tell prospective students — where does Canada sit on that spectrum, and what does it mean for their pathway to work and to stay.\n\nNow to real estate and the rate picture, which is directly relevant to your husband's brokerage and your own real-estate lane. This is an update to the Macklem story from the weekend, where he said every rate decision is live. We now have the Bank of Canada defending its decision to hold the policy rate at two point seven five percent, citing a stronger-than-expected economy and lingering inflation concerns. The signal here is firmer-for-longer. If you or anyone in your orbit was hoping for rate relief to juice the spring market, the Bank is telling you not to count on it. For mortgage pricing and for buyer psychology going into 2027, this is a 'plan around current rates' message, not a 'wait for the cut' one.\n\nThat ties neatly into the builder outlook, because HousingWire is out with a 2027 homebuilding survey that says flat demand and tighter margins. Builders expect next year's demand to look a lot like this year's, but profitability is getting squeezed from three directions at once: incentives to move product, the cost of carrying land, and plain old cost inflation. The ones who outperform, they say, will do it through tighter starts discipline and better cost visibility — in other words, operational precision, not a demand boom. That's a market where the brokerages and developers who have the cleanest data and the sharpest operational insight win, which, again, is a place where AI-enabled operational tooling has a real story to tell.\n\nAnd a small but sharp one that I liked: HousingWire argues the most expensive material on the jobsite isn't lumber or steel — it's the construction loan. Once the shovel hits the ground, interest accrues on every dollar drawn, and a few practical process changes between lenders and builders can meaningfully shorten the carry. In a firmer-for-longer rate environment, that financing-cost lever becomes one of the biggest margin levers a builder has. It's a useful reframe for any development conversation.\n\nCloser to home now, a couple of items from Kamloops. The city is raising the development charges that builders pay toward growth-related infrastructure, starting in 2027. This is a quiet but real cost input — those charges flow straight into the cost of new construction, and ultimately into pricing and feasibility for local projects. If you're tracking the Kamloops development market at all, this is one to file, because it changes the math on what pencils and what doesn't in the year ahead.\n\nAnd on the local crime beat, which has been unusually heavy in Kamloops this year, a man has been sentenced to eighteen months for stealing a BC Transit bus and ramming a pickup truck with it. It's a strange one, but it fits the pattern we've been tracking of a heavier-than-normal caseload for the local Mounties through 2026. Nothing that bears on your family's safety directly, but worth being aware of as the backdrop to community conversations.\n\nLet me close the news with two from the wider world. First, a telling snapshot of where capital went in 2026: the U.S. IPO market shattered records this year, raising just over two hundred thirty billion dollars across a hundred and twenty-five companies — but Axios points out it was almost entirely top-heavy, driven by the mega-offerings from Anthropic and SpaceX. Strip those out and you'd see a fifth straight year in which most promising startups simply chose to stay private. Why does this matter for you? Because the AI money is concentrating at the very top. The frontier is being funded by a handful of giants, which reinforces the dependency risk your public-institution clients face — they're building strategy on top of a small number of enormous, privately-controlled platforms. That concentration is a governance consideration, not just a finance story.\n\nAnd second, a fascinating bit of history with a modern echo. A declassified report details how, decades ago, Canada's intelligence service warned of a pervasive and formidable Soviet campaign to steal Canadian weapons and industrial technology. I pair that deliberately with the Google AI code theft we talked about earlier — the targets change, the methods modernize, but the quest to steal a nation's technological edge is a very old story. For anyone advising institutions on data and AI, it's a reminder that intellectual-property security has always been a national-scale concern, and AI has just given it a faster engine.\n\nQuickly, on the marketing front, two year-end pieces from Adweek worth a skim rather than a study. The first maps the biggest moments in creator marketing in 2026, month by month, with more than a dozen executives naming the breakthroughs that defined the year — the World Cup being a huge one, along with consequential changes at TikTok and Instagram. It's a tidy way to see where brand budgets actually moved this year. The second lays out six trends that reshaped TV: consolidation, the scramble over sports rights, and layoffs that went well beyond merger fallout, with streaming troubles reaching much further than just Netflix. Both are good orientation pieces if you're building a media-mix point of view for 2027 client conversations. Nothing urgent, but worth having in your back pocket.\n\nThat's your briefing for the thirtieth, Midya. If you do one thing with today's news, make it the Fannie Mae governance framework — it's the cleanest expression yet of the shift from 'which AI' to 'who's allowed to act,' and it maps almost perfectly onto the public-institution governance lens you're selling. A short, confident post this week could plant a flag on that idea before everyone else catches up to it in January. Everything else today is end-of-year stocktaking; read it for pattern, not for panic. I'll be back tomorrow to close out the year with you.",
+  "whyItMatters": "It's New Year's Eve, and the wire is thick with year-in-review and 2027-outlook pieces — which means the signal today is directional, not breaking. Two threads deserve your attention as you plan the first quarter of your consulting build: the global competition for international students is intensifying just as visa curbs bite every major destination, and that reshapes the recruitment math every Canadian institution you cover is running right now. On the real estate side, the 2027 forecasts are landing with a shared message of instability and selectivity — builder-by-builder, market-by-market — which is exactly the environment where AI-driven operational discipline becomes a brokerage differentiator rather than a gimmick. Watch the mortgage-AI validation conversation; it's the clearest public articulation yet of the governance-and-trust problem you've been productizing. And keep one eye close to home: Kamloops is heading into 2027 drier than normal, with wildfire officials already using the word 'uncharted.'",
+  "audioUrl": "https://umidya.github.io/daily-news/audio/2026-12-31.mp3",
+  "audioDurationSeconds": 838,
+  "audioScript": "Good morning, Midya. It's Thursday, December thirty-first — New Year's Eve, the last briefing of twenty twenty-six. The wire this morning is thick with year-in-review and twenty-twenty-seven-outlook pieces, which means today's job is less about breaking news and more about direction: where the currents are heading as you walk into the first quarter of your consulting build. Let's work through it.\n\nI want to start with international education, because the clearest strategic signal of the day lives here. Business Standard is reporting that Indian student numbers are now sliding across all four of the major English-speaking destinations at once — the United States, the United Kingdom, Canada, and Australia. And the reason is the same in every case: each of those countries has tightened its visa regime, and they've done it more or less simultaneously. For you, that's the headline inside the headline. The institutions you cover in the Canadian market — your Columbia Colleges, your Capilanos, your Kwantlens and Douglas Colleges — have leaned on India as a primary source market for years. When that single market contracts across every competing destination at the same time, you don't get the usual relief valve where students simply redirect from, say, the US to Canada. The whole pool shrinks together. That changes the recruitment math fundamentally. It's no longer about being the more welcoming option than the Americans; it's about competing harder for a smaller absolute number of mobile students.\n\nAnd that's exactly the thread the Goa Chronicle picks up in a piece titled, simply, what happens when countries compete for students. Their argument is that recruitment has quietly become a brand-and-policy arms race. Destinations aren't passively receiving applicants anymore — they're actively marketing, adjusting policy, and positioning against each other for a contracting cohort. This is the one I'd flag for your own content pipeline. The thought-leadership angle writes itself: when the pool is shrinking and every destination is competing on the same ground, the institutions that win won't be the ones shouting louder — they'll be the ones recruiting smarter. AI-sharpened targeting, generative-search visibility so that when a prospective student in Mumbai asks ChatGPT or Google's AI mode which Canadian college fits their program, your client's name actually surfaces. That's your 'recruit smarter, not louder' thesis, and the macro data is handing you the setup.\n\nThe PIE News rounds out the picture with its retrospective on the stories that shaped US international education in twenty twenty-six, and it's a sobering read. The Trump administration finalized a four-year limit on student stays, floated OPT fees as high as a hundred thousand dollars, and — in one of the more striking details — prioritized World Cup visas over F-one student interviews during peak visa season. The PIE frames the year as ending on cautious optimism, thanks to some court rulings and the midterm results. But the strategic takeaway for Canada is this: the US spent the year making itself materially harder and more expensive to study in. In a normal cycle, that's Canada's gain. In this cycle, with Canada's own caps and tightening in place, the diverted demand has nowhere obvious to land. Everyone tightened at once. That's the uncomfortable truth your enrollment clients are living inside right now.\n\nLet's move to AI, where the most useful story for your practice is hiding in a mortgage-industry column. HousingWire ran a piece arguing that mortgage AI needs a better way to check its work. The core point is deceptively simple and genuinely important: AI systems fail not because the models are weak, but because they lack fast, unambiguous feedback loops — a way to verify their output against machine-checked math rather than trusting the model's own confidence. In lending, where a wrong number has legal and financial consequences, you can't deploy AI that merely sounds right. You need AI that can be checked, provably, and quickly.\n\nI'm flagging this as a content angle for you because it's the clearest public articulation yet of the exact problem you've been productizing. Strip away the mortgage context and it's a governance story. A brokerage — or a university enrollment office, or a public institution — that adopts AI without a built-in way to validate what the AI is doing isn't buying productivity. It's buying liability. That's the audit-checklist angle, and it translates directly from mortgage underwriting to the real estate operations and public-institution governance lanes you work in. If you wanted to publish one thing this week, this is the hook: 'AI without a feedback loop is just confident guessing — here's how to check its work.' It lands equally well with a brokerage owner and a FIPPA-conscious institutional buyer.\n\nThe second AI note is lighter and more hopeful, fitting for the last day of the year. Axios took stock of AI's road to new medical cures, and the honest assessment is: the evidence is still thin, but the potential is real. AI is measurably speeding up drug development and easing bottlenecks in recruiting patients for clinical trials. After a year dominated by rogue-agent headlines and grim warnings from AI leaders, it's a useful counterweight — a reminder that the technology's genuine upside is concrete even when it's slow. I wouldn't build content on it; it's outside your lanes. But it's worth carrying into conversations as evidence that the measured, verifiable use cases are where the actual value is accruing, not the splashy ones.\n\nOn to real estate, where the twenty-twenty-seven forecasts are landing and they share a single mood: instability. HousingWire's Logan Mohtashami published his twenty-twenty-seven housing forecast, and he's calling for mortgage rates in a wide band — between six-point-six-five and seven-point-seven-five percent — driven by renewed Fed inflation concerns. That's a US forecast, but the signal travels north. A wide, unsettled rate band means buyers hesitate and builders stay cautious, and that caution is already visible on both sides of the border. For your husband's brokerage and for the commercial side of your own practice, the operative word for the year is uncertainty — not collapse, not boom, just a market where nobody can plan around a stable number.\n\nThat theme shows up in a second HousingWire piece about standing inventory — specifically, when unsold inventory forces a builder to put the next project on hold. New Home Star's Keith McKinney walks through how builders can spot the homes most at risk of sitting, and make sharper pricing, marketing, and sales decisions as a result. I'm drawing your attention to the framing, because it's a marketing story dressed as an operations story. The industry is quietly shifting from selling on volume to selling on precision — targeting the right buyer for the right unit at the right price, rather than pushing everything at once. That precision shift is where a marketing consultant adds real value, and it's a conversation you can have with any brokerage or developer client right now.\n\nCloser to home, CityNews Calgary published its list of Canadian business trends to watch in twenty twenty-seven, and three things top the list: housing affordability, market volatility, and a potential telecom merger. The housing and volatility pieces reinforce everything we just covered. The telecom merger is the wildcard worth tracking, because consolidation at that scale reshapes advertising spend, competitive positioning, and the media landscape your marketing work operates within. Keep half an eye on it as the year opens.\n\nNow to home — Kamloops and the Interior — and there are three local items worth your time this morning. The first is genuinely good news: Interior Health recruited thirty-four specialists to Kamloops over the past year. For a region that's wrestled with chronic staffing shortages, thirty-four is a meaningful number — a real dent. Health leaders are careful to say the shortages across the Interior are far from solved, but after a year where the Kamloops news was heavy with that homicide caseload and other hard stories, this is a tangible win for the community's capacity. Worth noting as you think about the health of the place you live and work.\n\nThe second is the one I'd keep a standing eye on through the winter. CFJC is reporting that Kamloops is heading into twenty twenty-seven drier than normal, and B.C. Interior fire officials are already using the phrase 'uncharted territory' to describe the early wildfire risk. That's unusually early concern — we're talking about wildfire worry in the dead of winter. For you, with property exposure in the Interior and family in the province, this is a watch item, not an alarm, but it's the kind of thing that shapes an entire year. A dry winter sets up a long, hard fire season, and the professionals are flagging it in December rather than June. File it away and keep an eye on the snowpack numbers as they come in.\n\nThe third is a smaller note: Thompson Rivers University is bringing back its job fair on February fourth, open to students and local alumni. It's a modest item, but it's a visible reminder of TRU's economic footprint in Kamloops as the new year opens — the kind of community-anchoring event that keeps a regional university woven into the local economy.\n\nLet's lift up to the wider world, because two stories matter for how you read the business environment in twenty twenty-seven. The first: Washington has signed legislation banning Chinese cars from the US market entirely. The BBC calls it one of the biggest auto-industry actions out of Washington in decades, driven by national-security and jobs concerns. The reason this lands on your radar, rather than just being distant trade news, is the North American supply chain. A US ban on Chinese vehicles ripples straight into the integrated Canadian auto sector, and it's one more escalation in a year where the Canada-US economic relationship has been anything but stable.\n\nWhich brings me to the second story — and it's the retrospective that ties the whole year together. CFJC ran a reconstruction of how the Canada-US relationship went from trade tensions to outright trade war in twenty twenty-six. It opens on a sunny summer scene — trade ministers from both countries smiling side by side — and traces how that cordiality collapsed into open conflict over the back half of the year. I'd read the full piece if you have ten minutes today, because it's the context underneath nearly every Canadian business decision you'll touch in the coming year. Cross-border pricing, client confidence, the cost of inputs — all of it now sits on top of a genuinely adversarial trade relationship. That's the macro weather for twenty twenty-seven.\n\nAnd one sober international note to close the global segment: an avalanche buried a remote village in Indian-controlled Kashmir, and at least sixty-five people have been killed, according to an Indian minister. It's a stark reminder of the extreme-weather toll the planet carried right to the end of the year — and a quiet echo of that wildfire concern back home in the Interior.\n\nOn the health front, I've got one item that clears the bar this morning, and it's a good one to end the year on. STAT News published its roundup of the top medical advances of twenty twenty-six, and by their measure it was a banner year for medical innovation. What I appreciate about the STAT framing is its conservatism — they rank the advances by how likely they actually are to reach patients, rather than by how exciting the press release was. That's the lens worth adopting as you head into a year that will be saturated with health-AI hype. If you want a grounded scorecard of what genuinely moved in medicine this year, before the next cycle of overclaiming begins, this is the piece. For your own planning — your health, your family's — it's a useful conservative baseline.\n\nAnd one last story, because it's the kind of thing that's easy to miss and genuinely worth carrying into the new year with you. Axios ran a review of FBI crime data finding that America is in the middle of a historic homicide decline — Americans aged eighteen to thirty-four recorded their lowest homicide victimization in nearly half a century. The researchers' point is bigger than the crime statistic: falling violence could lift a whole generation's prospects, because kids who grow up in safer communities do better in school, in work, and beyond. In a year that gave us plenty of grim headlines, that's a structural piece of good news with a long tail. It won't make your content calendar, but it's the right note to end a year on — a reminder that some of the most consequential trends are the quiet, cumulative ones.\n\nThat's your New Year's Eve briefing, Midya — and the last one of twenty twenty-six. The through-line today is direction, not drama: a shrinking international-student pool that rewards precision over volume, a housing market whose only certainty is instability, and an AI conversation that's finally maturing into questions of trust and verification — which happens to be exactly the ground you've staked out. Carry the recruitment-competition angle and the 'check-its-work' governance angle into the new year; both are content you can own. Enjoy the evening, keep an eye on that dry Interior forecast, and I'll see you in twenty twenty-seven. Happy New Year.",
   "topStories": [
     {
       "id": "story-ai-0",
       "category": "AI & Tech",
-      "headline": "Fannie Mae's Jan. 18 AI deadline is about authority, not models",
-      "summary": "New Fannie Mae rules effective January 18 require a 36-hour incident notice, insurance coverage, and annual officer attestation for any AI-enabled action — shifting the compliance question from which model you use to who is authorized to let it act.",
+      "headline": "Why mortgage AI needs a better way to check its work",
+      "summary": "A HousingWire column argues that mortgage AI fails without fast, unambiguous feedback loops — machine-checked math and verifiable outputs — rather than trusting model confidence alone.",
       "source": "HousingWire",
-      "url": "https://www.housingwire.com/articles/fannie-ai-authority-deadline/",
+      "url": "https://www.housingwire.com/articles/mortgage-ai-work-validation/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "chip",
-      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/Featured-Image-fannie-ai-authority-deadline.png",
-      "contentAngle": "Public-institution AI governance: the 'who is allowed to act' framing is the exact template for a FIPPA-grounded AI authority checklist you can publish for public-sector and brokerage clients alike."
+      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/Featured-Image-mortgage-ai-work-validation-1.png",
+      "contentAngle": "AI in real estate operations: the validation-and-governance angle — brokerages and lenders adopting AI without a 'check-its-work' feedback loop are buying liability, and you can publish the audit checklist."
     },
     {
       "id": "story-ai-1",
       "category": "AI & Tech",
-      "headline": "Meta's AI chief told a very different story in private",
-      "summary": "Leaked internal remarks show Meta's chief AI officer privately painting a far more cautious picture of the company's AI progress than its public messaging — useful ammunition against hype when advising leaders on realistic adoption timelines.",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "headline": "AI's road to new medical cures",
+      "summary": "Axios surveys 2026's real but still-thin evidence that AI is speeding drug development and easing patient-recruitment bottlenecks — a hopeful counterweight to the year's rogue-agent headlines.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/31/ai-medical-cures-discovery-research",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "chip",
-      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024"
+      "imageUrl": "https://images.axios.com/i3i7-Bdf1oVwCvz6zt8LBJ8udv4=/320x320/smart/2023/12/18/211050-1702933850317.jpg"
     },
     {
-      "id": "story-ai-2",
-      "category": "AI & Tech",
-      "headline": "Google says cutting-edge AI code stolen in Christmas hack",
-      "summary": "Google disclosed that advanced AI code was stolen in a Christmas breach, part of a rising wave of cyberattacks tied to increasingly capable AI systems — a reminder that data residency and security belong in every AI recommendation.",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "id": "story-intl_students_canada-0",
+      "category": "Higher Ed",
+      "headline": "Visa curbs hit US, UK, Canada and Australia as Indian student numbers slide",
+      "summary": "Business Standard reports Indian student numbers falling across all four major English-speaking destinations as each tightens visa policy simultaneously — squeezing the source market Canadian recruitment has leaned on hardest.",
+      "source": "Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUFNtTkk0dXFQREZaWS1SMGZuNF85MFgxckZ4aDRoTkx6RHR6MmU3bkNMbjFvaGNwVE53d2NCUmRidXltYkNreTNZN3N2ZGZ3d2tFSFBvOUV2WjRUN2FBNVV3UXNSZDVKdTVackctelFGQjF1cDlPaUZXRG1mZWt0NnNRNHdBNENLRFFwRVY1ZWxrZE9YMkpralFmanVxbjNEenRVd1Q3V2JKa29FQks5RU9udmhNcGl0Rng1WFNVeDNhQkhBalE4aU1qSDJ2SUxIblA5T05R0gHbAUFVX3lxTE5uLVFsQ1dqQzVrSmZvalN2NXhIaEM2bjBZd1ZzUmlydXhxcnlHVFZBV0E3bzB2emotSlZlazNEa2liRGdNai1FVXhwYVREZXBGN29TWlJydWdQc3dBTkhJcklpQm9CQ2ZXbnNxLUd5bG02RDR2ejN4VVpBRGIzX2h0Wkd5YXIwZ0pudHNMQlhGeFN3dm1vdkRXS0MxX2ZLU2U1UkF3dUc1NXpRUkRwNGZSdE1fRThGbllNSWtzaEtsUUljVUtuem1CMFdSZVZRZDhsOWxYYmpSZV9VOA?oc=5",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
-      "thumbnailKind": "chip",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg"
+      "thumbnailKind": "university"
     }
   ],
   "digestStories": [
     {
       "id": "story-ai-0",
       "category": "AI & Tech",
-      "headline": "Fannie Mae's Jan. 18 AI deadline is about authority, not models",
-      "summary": "New Fannie Mae rules effective January 18 require a 36-hour incident notice, insurance coverage, and annual officer attestation for any AI-enabled action — shifting the compliance question from which model you use to who is authorized to let it act.",
+      "headline": "Why mortgage AI needs a better way to check its work",
+      "summary": "A HousingWire column argues that mortgage AI fails without fast, unambiguous feedback loops — machine-checked math and verifiable outputs — rather than trusting model confidence alone.",
       "source": "HousingWire",
-      "url": "https://www.housingwire.com/articles/fannie-ai-authority-deadline/",
+      "url": "https://www.housingwire.com/articles/mortgage-ai-work-validation/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "chip",
-      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/Featured-Image-fannie-ai-authority-deadline.png",
-      "contentAngle": "Public-institution AI governance: the 'who is allowed to act' framing is the exact template for a FIPPA-grounded AI authority checklist you can publish for public-sector and brokerage clients alike."
+      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/Featured-Image-mortgage-ai-work-validation-1.png",
+      "contentAngle": "AI in real estate operations: the validation-and-governance angle — brokerages and lenders adopting AI without a 'check-its-work' feedback loop are buying liability, and you can publish the audit checklist."
     },
     {
       "id": "story-ai-1",
       "category": "AI & Tech",
-      "headline": "Meta's AI chief told a very different story in private",
-      "summary": "Leaked internal remarks show Meta's chief AI officer privately painting a far more cautious picture of the company's AI progress than its public messaging — useful ammunition against hype when advising leaders on realistic adoption timelines.",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "headline": "AI's road to new medical cures",
+      "summary": "Axios surveys 2026's real but still-thin evidence that AI is speeding drug development and easing patient-recruitment bottlenecks — a hopeful counterweight to the year's rogue-agent headlines.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/31/ai-medical-cures-discovery-research",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "chip",
-      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024"
-    },
-    {
-      "id": "story-ai-2",
-      "category": "AI & Tech",
-      "headline": "Google says cutting-edge AI code stolen in Christmas hack",
-      "summary": "Google disclosed that advanced AI code was stolen in a Christmas breach, part of a rising wave of cyberattacks tied to increasingly capable AI systems — a reminder that data residency and security belong in every AI recommendation.",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "chip",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg"
-    },
-    {
-      "id": "story-marketing-0",
-      "category": "Marketing",
-      "headline": "The biggest moments in creator marketing in 2026, month by month",
-      "summary": "More than a dozen executives trace the breakthroughs that defined creator marketing this year — from the World Cup to consequential platform shifts at TikTok and Instagram — a tidy map of where brand budgets actually moved.",
-      "source": "Adweek",
-      "url": "https://www.adweek.com/social-marketing/biggest-moments-creator-marketing-2026-month-by-month/",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "megaphone",
-      "imageUrl": "https://static-www.adweek.com/wp-content/uploads/2026/12/Media-Culture-Collage-with-Backrooms-Echoes.png?w=600&h=315&crop=1"
-    },
-    {
-      "id": "story-marketing-1",
-      "category": "Marketing",
-      "headline": "Six trends that reshaped TV in 2026",
-      "summary": "Consolidation, sports-rights scrambles, and layoffs that went well beyond merger fallout defined the TV year, with streaming troubles reaching further than Netflix — context for any media-mix conversation heading into 2027.",
-      "source": "Adweek",
-      "url": "https://www.adweek.com/convergent-tv/trends-changed-tv-2026-consolidation-sports-netflix/",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "megaphone",
-      "imageUrl": "https://static-www.adweek.com/wp-content/uploads/2024/12/tv-ad-market-changed-2024.jpg?w=600&h=315&crop=1"
+      "imageUrl": "https://images.axios.com/i3i7-Bdf1oVwCvz6zt8LBJ8udv4=/320x320/smart/2023/12/18/211050-1702933850317.jpg"
     },
     {
       "id": "story-intl_students_canada-0",
       "category": "Higher Ed",
-      "headline": "Canada resets study and work immigration pathways for Indian applicants heading into 2027",
-      "summary": "New study- and work-permit pathways are being reset for Indian applicants as the 2027 permit year begins — a material shift for the single largest source market feeding Canadian post-secondary recruitment.",
-      "source": "The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObFBMUnVVa0hxeEV2b3BGSTZzMGhCTmltS3k5Nno0bUFfNVFFci14MUx3MEt5aEM5YTExX1JpNnFGT1NVdTNZbFNQeFlfN1QzSm9Pb0h5QkEtdFB1OGVQaWFVcG9OOXRJUjVacWVxOVRhdG5mb2lfUGl4dFJTSEVaM2ctSlY5OFVlU3pkdlFkWGVZV3VlNFFiRFNsUHNubHZwNFVJZnZhZmJQSnc5a2ZVUkw1VFMwc0MwUktmT2lfcG9Fc0ZGUnM4YW43N3ozcEdkSTBhVWpHNm5rNUHSAeABQVVfeXFMUE83amtOTzVRNlppbklBNFIwTDhIRm83cm12NFMyMk5iS3hyc21yQVhubFdBMlFodXBuTzk2VExhQzJKbThlcTVHa1NadEVmZEZyMVlxNndzbno3WTZCR2tMOWVYalhsS2RKMl9SX3RxVnRteHBIcWp1VE1Ka0xQcFhUVGkzYXM5R0JGbnpqVm5BNjdhcVl5N2tGTHdZRkRuTVNWcVQ2bnlZRFdSZ2MtQXo2Vzd2TlZYb3dxSFN2RFdWVXZ0MmxlVThtMlphdVN4dEstSUFNNUdGSzg4d0g3UkE?oc=5",
+      "headline": "Visa curbs hit US, UK, Canada and Australia as Indian student numbers slide",
+      "summary": "Business Standard reports Indian student numbers falling across all four major English-speaking destinations as each tightens visa policy simultaneously — squeezing the source market Canadian recruitment has leaned on hardest.",
+      "source": "Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUFNtTkk0dXFQREZaWS1SMGZuNF85MFgxckZ4aDRoTkx6RHR6MmU3bkNMbjFvaGNwVE53d2NCUmRidXltYkNreTNZN3N2ZGZ3d2tFSFBvOUV2WjRUN2FBNVV3UXNSZDVKdTVackctelFGQjF1cDlPaUZXRG1mZWt0NnNRNHdBNENLRFFwRVY1ZWxrZE9YMkpralFmanVxbjNEenRVd1Q3V2JKa29FQks5RU9udmhNcGl0Rng1WFNVeDNhQkhBalE4aU1qSDJ2SUxIblA5T05R0gHbAUFVX3lxTE5uLVFsQ1dqQzVrSmZvalN2NXhIaEM2bjBZd1ZzUmlydXhxcnlHVFZBV0E3bzB2emotSlZlazNEa2liRGdNai1FVXhwYVREZXBGN29TWlJydWdQc3dBTkhJcklpQm9CQ2ZXbnNxLUd5bG02RDR2ejN4VVpBRGIzX2h0Wkd5YXIwZ0pudHNMQlhGeFN3dm1vdkRXS0MxX2ZLU2U1UkF3dUc1NXpRUkRwNGZSdE1fRThGbllNSWtzaEtsUUljVUtuem1CMFdSZVZRZDhsOWxYYmpSZV9VOA?oc=5",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
-      "thumbnailKind": "university",
-      "contentAngle": "AI in higher-ed enrollment: pair source-market policy shifts with AI demand-forecasting so recruitment teams reallocate SEM spend before the funnel moves, not after."
+      "thumbnailKind": "university"
     },
     {
       "id": "story-intl_students_canada-1",
       "category": "Higher Ed",
-      "headline": "Federal Court orders IRCC to act on stalled immigration files",
-      "summary": "A Federal Court ruling compels Immigration, Refugees and Citizenship Canada to process applications it had left in limbo — a signal that processing bottlenecks now carry legal exposure and may loosen as 2027 opens.",
-      "source": "arabcanadanews.ca",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOUjRWYU5XR011bEJpLUZuQ2twbkxzNEFPX2pRaUs5LVBXRmRsMlFBemJveVhQTkprU2dZckV4OV9oZnMwRkFkbFE5eG9qajdJd1VOWDRDOEJVbTk4WWNzRUdPcUdXbWZxV0pTNEFoUDY5aENhQ1RiZXpsVzZ2WVBWMzdZbVBqcXJ6ZmhEbUkyNk9WeWdHMFQzYTRRMTd2NHk4alVKME5XM0hoNnFxdXFIZGhLZjVCeU45aS1TSEVxT3RKeDZZRE9BM3Atdy1KOTZiSm9LeG04UXVubmlVamlXVTlxTFEyNi1ncG1pa082eHVJS3pHdm1ENmFfVkJQbkw0b1pYT3h5XzY?oc=5",
+      "headline": "What happens when countries compete for students?",
+      "summary": "Goa Chronicle examines how destination countries are now actively competing for a shrinking pool of mobile students, turning recruitment into a brand-and-policy arms race.",
+      "source": "Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qanNMLWt0RDhhbHlnMFhHcVJCMFRrUFlmdWhnRDVBbENvZGNiUkxZdzNMN1hYcnpEZU80ODdUVHF3MEt6NXMzazlkT0NoNGJnUUQ3TVZjOU5KUjg4Q3FzZ1E2ZkpkM0FYdDZQRk10WkJqTUQ5blhLMEtjd3poN1U?oc=5",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
-      "thumbnailKind": "university"
+      "thumbnailKind": "university",
+      "contentAngle": "AI in higher-ed enrollment: as source markets shrink and destinations compete, institutions that win will do it on AI-sharpened targeting and search visibility — your 'recruit smarter, not louder' thesis."
     },
     {
       "id": "story-intl_students_canada-2",
       "category": "Higher Ed",
-      "headline": "Australia to require a new student visa for university transfers from July 2027",
-      "summary": "Australia will make a fresh student visa mandatory when international students switch universities starting July 2027 — tightening a loophole and a competitive-market signal for how peer destinations are hardening transfer rules.",
-      "source": "The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZUpNV2NZQTI1SHp1SHFJeXp3ZlhMdEhBRzF3RUlneFp3ZWhYdXlJdzJGSVhVUnVxM3Zfc2ROUGUzcFhlbGs3NldEa0R6MkZyN0ZPeHdEZW5IZU80Tm1aalg1cDdfUkVDbWg3VmZpOFNQR2k2X2xoczNlcUVoQl9oRXp2UDUyZEdDMHU1OHFBRl9RZzhZbS1nV2xGNHJhWHRUX0ZVVWlWMG5xc2xRWHd0SEJEZ0pQYXNzMTI5S0psZEI1RzU4aWFnaDVzX0djcUZreUtRU1hZY2RLY1U1Vk1xR0FPa1U0am_SAecBQVVfeXFMTmVKTVdjWUEyNUh6dUhxSXl6d2ZYTHRIQUcxd0VJZ3had2VoWHV5SXcyRklYVVJ1cTN2X3NkTlBlM3BYZWxrNzZXRGtEejJGcjdGT3h3RGVuSGVPNE5tWmpYNXA3X1JFQ21oN1ZmaThTUEdpNl9saHMzZXFFaEJfaEV6dlA1MmRHQzB1NThxQUZfUWc4WW0tZ1dsRjRyYVh0VF9GVVVpVjBucXNsUVh3dEhCRGdKUGFzczEyOUtKbGRCNUc1OGlhZ2g1c19HY3FGa3lLUVNYWWNkS2NVNVZNcUdBT2tVNGpv?oc=5",
+      "headline": "US: The stories that shaped international education in 2026",
+      "summary": "The PIE News recaps a punishing US year — a four-year cap on student stays, proposed OPT fees up to $100,000, and World Cup visas prioritized over F-1 interviews — ending on cautious optimism after court rulings and the midterms.",
+      "source": "The PIE News",
+      "url": "https://thepienews.com/us-the-stories-that-shaped-international-education-in-2026/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
-      "thumbnailKind": "university"
+      "thumbnailKind": "university",
+      "imageUrl": "https://thepienews.com/wp-content/uploads/2026/12/iStock-2247611166.jpg"
     },
     {
       "id": "story-canadian_real_estate-0",
       "category": "Real Estate",
-      "headline": "Bank of Canada defends holding rate at 2.75% into a stronger economy",
-      "summary": "An update to Macklem's 'every decision is live' message from the weekend: the Bank is defending its 2.75% policy rate, citing stronger growth and lingering inflation concerns — a firmer-for-longer signal for mortgage pricing into 2027.",
-      "source": "Winnipeg Sun",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbF9pbU1IVi0zV2Y5QnhGd2QybzlJM09ReDRjQVNoWWxqdXE0aHBlSkU2Y01xQ0pDWkl1blRIZndZT0g4X0tzb3lYYTYtQmk2T3IzV3FRaVhxNVN5WGtfc0lkT1pvRFNybUtCVzNnemU5cExrZjJIaElEVzFHSEwzaGJtY0RHYTlJY0NqbG5vYUpoN2lGRFBUU0FteldHa2E3OWtOZHFadzdRMzFDRHV6bnpIbldBME9DTkhvdld1WXZxbkgtaVVuVWg3bE9CZkszUjZfVlFjMDJLellDNEE?oc=5",
+      "headline": "HousingWire 2027 housing forecast: chaotic variables, market instability",
+      "summary": "Logan Mohtashami's outlook calls for mortgage rates between 6.65% and 7.75% through 2027 amid renewed Fed inflation concerns — a wide, unsettled band that keeps buyers and builders cautious.",
+      "source": "HousingWire",
+      "url": "https://www.housingwire.com/articles/2027-housing-forecast-rates/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "house",
+      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/HousingWire_editorial_p_13a880.png"
+    },
+    {
+      "id": "story-canadian_real_estate-1",
+      "category": "Real Estate",
+      "headline": "When standing inventory puts the next start on hold",
+      "summary": "New Home Star's Keith McKinney on spotting homes at risk of sitting unsold and making sharper pricing, marketing and sales calls — a sign builder marketing is shifting from volume to precision.",
+      "source": "HousingWire",
+      "url": "https://www.housingwire.com/articles/standing-inventory-management-builders/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "house",
+      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/FI-New-Home-Star_When-standing-inventory-puts-the-next-start-on-hold.jpg"
+    },
+    {
+      "id": "story-canadian_real_estate-2",
+      "category": "Real Estate",
+      "headline": "Housing, markets and a possible telecom merger: Canadian business trends to watch in 2027",
+      "summary": "CityNews Calgary flags housing affordability, market volatility and a potential telecom merger as the Canadian business stories most likely to define the coming year.",
+      "source": "CityNews Calgary",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVWRCWjdxNy1FM0N5TkhkQnN6MGtfY3dDUHA2QzRkZk9INUI4bVp1MTZhazNwcjl1cmVHcXR0NlQ0bXd3eFluN2pXeDJEaWdXQmc2UVFBN3pHblNaUUZSUnh5MW9lcjJjcm9LQWhUblFvRmktNGI0aExxZXp1MG1iZkNoUWdKNUhBa0J0N25QU05IbGFqakoxTTR4RzU3bTR4bkdmdDdMYVRWZngxbFZmbDM2YXlDRTdvQkE?oc=5",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "house"
     },
     {
-      "id": "story-canadian_real_estate-1",
-      "category": "Real Estate",
-      "headline": "2027 homebuilding outlook: flat demand, tighter margins",
-      "summary": "Builder forecasts point to 2027 demand roughly matching 2026, with profitability squeezed by incentives, land carry and cost inflation — outperformance expected from tighter starts discipline and cost visibility.",
-      "source": "HousingWire",
-      "url": "https://www.housingwire.com/articles/2027-homebuilding-outlook-margins/",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "house",
-      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/HES.jpg"
-    },
-    {
-      "id": "story-canadian_real_estate-2",
-      "category": "Real Estate",
-      "headline": "The most expensive material on the jobsite is the construction loan",
-      "summary": "With interest accruing on every dollar drawn once construction starts, lenders and builders can shorten carry costs with a few practical process changes — a margin lever that matters more as credit tightens.",
-      "source": "HousingWire",
-      "url": "https://www.housingwire.com/articles/construction-loan-carry-costs/",
-      "readingTime": "2 min read",
-      "audioSegmentLength": "—",
-      "thumbnailKind": "house",
-      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/Featured-Image-construction-loan-carry-costs.png"
-    },
-    {
       "id": "story-kamloops_sun_peaks-0",
       "category": "Local News",
-      "headline": "Kamloops developers to pay more toward growth infrastructure in 2027",
-      "summary": "Kamloops is raising the development charges builders pay toward growth-related infrastructure starting in 2027 — a cost input that feeds directly into new-build pricing and local project feasibility.",
-      "source": "Castanet Kamloops",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaTRHUVR5VzlseHBrb1lRNlN3ay04RHFCR3NvdHN1N3MwbTZWejdJX0VMcjZHOHhfVVp3V1h5MTIyQ1BiVUxud1loTjNGOUMxa1JMVHEzNVZ5eGpBTnh1SHNIWUJxSEs2Rk0ycmJ6MGw2OFVNRDM5VWxKQnhCTkg3WG5waW5jMVZkLXFGUFNoMDBfTzJzejZhTjVtV1E5cEtXaXpHYkY4RWMwUVd3Vmlzd05iM0pQRnBxLU80bUpFcjhYRkstRFRqd0JaalJIQQ?oc=5",
+      "headline": "Interior Health recruits 34 specialists to Kamloops as shortages linger",
+      "summary": "Interior Health added 34 specialists in Kamloops this year, a meaningful dent in persistent staffing gaps — though health leaders say shortages across the Interior are far from resolved.",
+      "source": "Castanet",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrRzFHa2c5cU9mUzMybmxJV3hSR2JBLUwtMGs5VDBVYk1XQUszTHh0eUY4aEhqUzFRcGtrcFQ0ckJIdjFLRGl0MzN1MjlOQWJHdno2aXNOSGl3dW0xcnFqUFRLLTZzQVlCR2c?oc=5",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "mountains"
@@ -197,10 +161,21 @@
     {
       "id": "story-kamloops_sun_peaks-1",
       "category": "Local News",
-      "headline": "Kamloops man jailed 18 months for stealing BC Transit bus, ramming truck",
-      "summary": "A Kamloops man was sentenced to 18 months for stealing a BC Transit bus and ramming a pickup truck — the latest in a notably heavy local crime caseload this year.",
-      "source": "Castanet Kamloops",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPajdnWXl3RUhLSE5xWWNsQm4yNHpMYUR0VjVZLVVXV3g1UV9IeE55cHhuaFdOandBbllYVkNMTHlVUFl6YnFDaWY4V0NzOG9NWmFfVkE0bUxpSklURlFHcEltSUxLZ1NBVDFuQ1J2NDJ0TS1kdlJHNm93N25hRmZaSzhudkhpVzhXMG5NeVBLYi1pbTFYVm1RWnZpc3ZDMEMtLTJ6eGVnVGlPS3owbnRjNFREaF9LMU5tczRrVWhueG9xOG1hWnUyZjRUUnc?oc=5",
+      "headline": "'Uncharted territory': Kamloops' dry winter sparks early 2027 wildfire worry",
+      "summary": "A drier-than-normal winter has B.C. Interior fire officials already flagging elevated 2027 wildfire risk around Kamloops — unusually early concern that matters for anyone with Interior property and family.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUUhiRjJNZVJFdXJRRklnOEZQME5tczM5RS1sLWxCWFNJMndsQnVUeExFUmlUTnc1WEtTM3pVUXc5aTlQZUpOalAzNm1WQmJvSkpBNXY1SWt2REpram9NRlhIRjYxazVWV0FzYy1SeUZkanJja2hGcHBVa1UyTGU4VDdGaUVRdFVmN252cGFXRHRMX3FiMTh5a0xJcGJzRlNMYXU0cnU3azBhNjh5NzU5NXRGM1RUV3lFdVRHTnd6NzNUM1hZQmZVMzlRYUp0MHAyOWcyN2J3?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "mountains"
+    },
+    {
+      "id": "story-kamloops_sun_peaks-2",
+      "category": "Local News",
+      "headline": "TRU job fair returns Feb. 4 for students and local alumni",
+      "summary": "Thompson Rivers University's job fair returns February 4 with opportunities for students and area alumni — a modest but visible signal of the university's local economic footprint heading into 2027.",
+      "source": "Castanet",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcGFNUGM5R2VMY2JFWDdMQVY3dWo4bjZwYTFyTWVIV29UZnM2aVRWazJaY2NLRlZtQU9Sa1ZEbGNJWW55TUFOZ3F3cnV1YmxUajAxbGxkTFJCbmFBanhXOXdxeDBxMWNQd01uUVp5andzd2ZoSmdHZjBBUzAxby1yYmVhOVVkb0hXaGRpVWhzT1NnTjJGOUtsdjNIY3dDQzZ3RkpHTFBtd01RYnY2NDJuMzF5Z1BKTl91UWpFWFJB?oc=5",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "mountains"
@@ -208,96 +183,139 @@
     {
       "id": "story-global_business_tech-0",
       "category": "Global",
-      "headline": "The 2026 IPO market was top-heavy",
-      "summary": "U.S. IPOs raised a record $230.3 billion across 125 companies in 2026 — almost entirely thanks to mega-offerings from Anthropic and SpaceX, while most promising startups stayed private for a fifth straight year.",
-      "source": "Axios",
-      "url": "https://www.axios.com/2026/12/30/ipo-market-spacex-anthropic-openai",
+      "headline": "Trump signs legislation banning Chinese cars from US market",
+      "summary": "Washington enacted one of its biggest auto-industry actions in decades, barring Chinese vehicles over national-security and jobs concerns — a move with ripple effects for North American supply chains and the Canadian auto sector.",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "globe",
-      "imageUrl": "https://images.axios.com/I-5RQFAfcw0yh89YNEz0niYO9EI=/128x128/smart/2026/12/28/1798499729580.jpg"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg"
     },
     {
       "id": "story-global_business_tech-1",
       "category": "Global",
-      "headline": "Declassified report details Soviet spy campaign for Canadian technology",
-      "summary": "A newly surfaced intelligence report shows Canada's spy service warned decades ago of a 'pervasive and formidable' Russian effort to steal Canadian weapons and industrial secrets — timely context amid today's AI-driven cyber-espionage wave.",
+      "headline": "From trade tensions to trade war: how the Canada-US relationship blew up in 2026",
+      "summary": "A year-end reconstruction traces how a cordial 2026 trade summit degenerated into open trade war between Ottawa and Washington — context for every cross-border business decision in 2027.",
       "source": "CFJC Today Kamloops",
-      "url": "https://cfjctoday.com/2026/12/30/a-primary-objective-report-details-soviet-spy-quest-for-canadian-technology/",
+      "url": "https://cfjctoday.com/2026/12/31/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026/",
       "readingTime": "2 min read",
       "audioSegmentLength": "—",
       "thumbnailKind": "globe",
-      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2Ff9a5ee20-0650-40fb-821e-0188b5ae2b06%2Fda48bf8f2d1a2f6c48c4a114d6d6b51ddcae5db3dcd629469a70578280385e52.jpg"
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2Ff3df6640-b057-43c5-bfc2-31ea587b0a50%2F7adb2a73961f5e1eacc564b1a829f1529bd8a1fd1d3c4054665fa15fcd2e57b0.jpg"
+    },
+    {
+      "id": "story-global_business_tech-2",
+      "category": "Global",
+      "headline": "At least 65 killed by avalanche in Himalayan village in Kashmir",
+      "summary": "An avalanche buried a remote village in Indian-controlled Kashmir, killing at least 65, a minister said — a reminder of the extreme-weather toll closing out 2026.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://cfjctoday.com/2026/12/31/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "globe",
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2Ff42a119c-a68e-454a-9a7d-3cb044d54387%2F00d252a558b772540bd892edc8e6d20c068acff37753fb4ba58a0bffb94e6820.jpg"
+    },
+    {
+      "id": "story-longevity-0",
+      "category": "Longevity",
+      "headline": "The top medical advances of 2026",
+      "summary": "STAT News, year-in-review: calls 2026 a banner year for medical innovation and ranks the advances most likely to reach patients — a useful conservative scorecard before the next hype cycle.",
+      "source": "STAT News",
+      "url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "leaf",
+      "imageUrl": "https://www.statnews.com/wp-content/uploads/2026/07/GettyImages-1230308380-645x645.jpg"
+    },
+    {
+      "id": "story-misc-0",
+      "category": "Misc",
+      "headline": "America's historic homicide decline could reshape a generation",
+      "summary": "An Axios review of FBI data finds Americans aged 18–34 recorded their lowest homicide victimization in nearly half a century — a shift researchers say could lift children's prospects in school and work for years.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/31/americas-historic-crime-decline-hope-2026",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "bars",
+      "imageUrl": "https://images.axios.com/uEhrcu0AUgo4NOOzcK5GWLDI8vU=/128x128/smart/2026/12/28/1798497308834.png"
     }
   ],
   "audioChapters": [
     {
       "id": "c1",
-      "title": "AI & Tech",
-      "category": "AI & Tech",
-      "duration": "3:13",
-      "startSeconds": 19
+      "title": "Higher Education",
+      "category": "Higher Ed",
+      "duration": "3:08",
+      "startSeconds": 24
     },
     {
       "id": "c2",
-      "title": "Higher Education",
-      "category": "Higher Ed",
-      "duration": "2:50",
-      "startSeconds": 213
+      "title": "AI & Tech",
+      "category": "AI & Tech",
+      "duration": "2:16",
+      "startSeconds": 212
     },
     {
       "id": "c3",
       "title": "Real Estate & AirBnB",
       "category": "Real Estate",
-      "duration": "2:03",
-      "startSeconds": 383
+      "duration": "2:10",
+      "startSeconds": 348
     },
     {
       "id": "c4",
       "title": "Local News",
       "category": "Local News",
-      "duration": "1:01",
-      "startSeconds": 505
+      "duration": "1:47",
+      "startSeconds": 478
     },
     {
       "id": "c5",
       "title": "Global News",
       "category": "Global",
-      "duration": "1:34",
-      "startSeconds": 566
+      "duration": "1:54",
+      "startSeconds": 585
     },
     {
       "id": "c6",
-      "title": "Marketing & Business",
-      "category": "Marketing",
-      "duration": "0:51",
-      "startSeconds": 660
+      "title": "Longevity",
+      "category": "Longevity",
+      "duration": "0:48",
+      "startSeconds": 699
+    },
+    {
+      "id": "c7",
+      "title": "Misc",
+      "category": "Misc",
+      "duration": "0:52",
+      "startSeconds": 747
     }
   ],
   "upNext": {
     "id": "story-ai-1",
     "category": "AI & Tech",
-    "headline": "Meta's AI chief told a very different story in private",
-    "summary": "Leaked internal remarks show Meta's chief AI officer privately painting a far more cautious picture of the company's AI progress than its public messaging — useful ammunition against hype when advising leaders on realistic adoption timelines.",
-    "source": "TechCrunch AI",
-    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "headline": "AI's road to new medical cures",
+    "summary": "Axios surveys 2026's real but still-thin evidence that AI is speeding drug development and easing patient-recruitment bottlenecks — a hopeful counterweight to the year's rogue-agent headlines.",
+    "source": "Axios",
+    "url": "https://www.axios.com/2026/12/31/ai-medical-cures-discovery-research",
     "readingTime": "2 min read",
     "audioSegmentLength": "—",
     "thumbnailKind": "chip",
-    "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024"
+    "imageUrl": "https://images.axios.com/i3i7-Bdf1oVwCvz6zt8LBJ8udv4=/320x320/smart/2023/12/18/211050-1702933850317.jpg"
   },
   "mainStory": {
     "id": "story-ai-0",
     "category": "AI & Tech",
-    "headline": "Fannie Mae's Jan. 18 AI deadline is about authority, not models",
-    "summary": "New Fannie Mae rules effective January 18 require a 36-hour incident notice, insurance coverage, and annual officer attestation for any AI-enabled action — shifting the compliance question from which model you use to who is authorized to let it act.",
+    "headline": "Why mortgage AI needs a better way to check its work",
+    "summary": "A HousingWire column argues that mortgage AI fails without fast, unambiguous feedback loops — machine-checked math and verifiable outputs — rather than trusting model confidence alone.",
     "source": "HousingWire",
-    "url": "https://www.housingwire.com/articles/fannie-ai-authority-deadline/",
+    "url": "https://www.housingwire.com/articles/mortgage-ai-work-validation/",
     "readingTime": "2 min read",
     "audioSegmentLength": "—",
     "thumbnailKind": "chip",
-    "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/Featured-Image-fannie-ai-authority-deadline.png",
-    "contentAngle": "Public-institution AI governance: the 'who is allowed to act' framing is the exact template for a FIPPA-grounded AI authority checklist you can publish for public-sector and brokerage clients alike."
+    "imageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/Featured-Image-mortgage-ai-work-validation-1.png",
+    "contentAngle": "AI in real estate operations: the validation-and-governance angle — brokerages and lenders adopting AI without a 'check-its-work' feedback loop are buying liability, and you can publish the audit checklist."
   },
-  "heroImageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/Featured-Image-fannie-ai-authority-deadline.png"
+  "heroImageUrl": "https://www.housingwire.com/wp-content/uploads/2026/12/Featured-Image-mortgage-ai-work-validation-1.png"
 }
