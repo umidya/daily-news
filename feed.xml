@@ -12,19 +12,19 @@
       <link>https://umidya.github.io/daily-news</link>
     </image>
     <language>en-CA</language>
-    <lastBuildDate>Thu, 31 Dec 2026 11:36:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:36:13 +0000</lastBuildDate>
     <itunes:author>Daily News</itunes:author>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <item>
-      <title>Daily News for Thursday, December 31, 2026</title>
-      <link>https://umidya.github.io/daily-news/digests/2026-12-31.html</link>
-      <description>It's New Year's Eve, and the wire is thick with year-in-review and 2027-outlook pieces — which means the signal today is directional, not breaking. Two threads deserve your attention as you plan the first quarter of your consulting build: the global competition for international ...</description>
-      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2026-12-31.mp3</guid>
-      <enclosure url="https://umidya.github.io/daily-news/audio/2026-12-31.mp3" length="13423104" type="audio/mpeg"/>
-      <pubDate>Thu, 31 Dec 2026 14:00:00 +0000</pubDate>
+      <title>Daily News for Friday, January 1, 2027</title>
+      <link>https://umidya.github.io/daily-news/digests/2027-01-01.html</link>
+      <description>It's New Year's Day and the wire is thin, so the few things that are real matter more, not less. The University of Windsor's cybersecurity investigation is the story to watch — it's exactly the public-institution exposure scenario you build governance arguments around, and it lan...</description>
+      <guid isPermaLink="false">https://umidya.github.io/daily-news/audio/2027-01-01.mp3</guid>
+      <enclosure url="https://umidya.github.io/daily-news/audio/2027-01-01.mp3" length="12883584" type="audio/mpeg"/>
+      <pubDate>Fri, 01 Jan 2027 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
