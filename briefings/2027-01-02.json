@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 2,
+  "date": "Saturday, January 2, 2027",
+  "dateIso": "2027-01-02",
+  "greeting": "Good morning, Midya",
+  "totalDuration": "10:59",
+  "currentTime": "0:00",
+  "remaining": "10 min total",
+  "hookCopy": "Good morning, Midya.",
+  "digestIntro": "The dominant thread this morning sits outside your practice but bleeds into every market you advise in: the United States and Israel have resumed major combat against Iran, and the first-order economic read is oil, inflation and interest-rate risk — which is exactly why a HousingWire piece on what the strikes mean for mortgage rates belongs on your radar alongside the geopolitics. Closer to your work, the University of Windsor cybersecurity story has escalated from 'investigating an incident' to claims that personal information was accessed and disclosed — a textbook public-institution data-governance case you can teach from. The higher-ed competitive picture keeps shifting abroad, with the UK trimming its Graduate visa and the US moving on foreign student-athlete quotas, both of which reshape where international demand lands and strengthen Canada's relative pitch even as Ottawa tightens.",
+  "digestReadingTime": "7 min read",
+  "whyItMatters": "The dominant thread this morning sits outside your practice but bleeds into every market you advise in: the United States and Israel have resumed major combat against Iran, and the first-order economic read is oil, inflation and interest-rate risk — which is exactly why a HousingWire piece on what the strikes mean for mortgage rates belongs on your radar alongside the geopolitics. Closer to your work, the University of Windsor cybersecurity story has escalated from 'investigating an incident' to claims that personal information was accessed and disclosed — a textbook public-institution data-governance case you can teach from. The higher-ed competitive picture keeps shifting abroad, with the UK trimming its Graduate visa and the US moving on foreign student-athlete quotas, both of which reshape where international demand lands and strengthen Canada's relative pitch even as Ottawa tightens. Locally, a 33 per cent jump in Kamloops homeschool registrations is a quiet signal about public confidence in the district worth filing away. No new enrolment data landed today, so the opportunity is synthesis: tie the data-breach and AI-recorder stories into your public-institution AI governance lane while the examples are fresh.",
+  "audioUrl": "https://umidya.github.io/daily-news/audio/2027-01-02.mp3",
+  "audioDurationSeconds": 659,
+  "audioScript": "Good morning, Midya. It's Saturday, January second, twenty twenty-seven, and the new year opens with a war back on the front page and a quieter but sharper story sitting right inside your professional lane. Let's get into it.\n\nThe dominant story this morning is the resumption of major combat between the United States, Israel and Iran. On Friday, the two militaries conducted strikes against multiple targets across Iran — Tehran, Qom, Isfahan, Karaj and several other cities — in an operation an Israeli official is calling Operation True Alliance. This comes after months of economic pressure and diplomatic efforts failed to end the war, and, notably, just days before a new Democratic-controlled Congress convenes. President Trump confirmed the strikes publicly and warned that the US will, in his words, obliterate Iranian energy and infrastructure if Tehran retaliates. So we are in a genuine escalation, not a one-off.\n\nThe most consequential detail is this: Israel attempted to assassinate the Iranian Supreme Leader, Mojtaba Khamenei, in the northeastern city of Mashhad. A senior Israeli official told the US that Israel has strong indications Khamenei was inside the compound that was bombed — a building, in the words of a US official, that was, quote, flattened. They have not confirmed his death, but the intent and the scale are unmistakable. Whatever your read on the politics, a decapitation strike against the head of state of a major oil producer is the kind of event that moves energy markets and risk sentiment fast, and I want you holding that thought, because it connects directly to your real-estate lane in a moment.\n\nTwo Canadian threads sit alongside this. First, the Carney government is poised to make key decisions this year on critical vehicle fleets for the Canadian Armed Forces — a procurement cycle that tells you something about where federal defence spending and industrial policy are heading in twenty twenty-seven. And second, on a related sovereignty note, Ottawa has invited NATO's secretary general to visit the Canadian Arctic, more than once according to documents, as it works to head off threats to northern sovereignty. Neither is urgent for your week, but both belong in your situational awareness as a senior leader reading the national direction of travel.\n\nNow, here's why the Iran story lands on your desk and not just in the general news feed. HousingWire's Logan Mohtashami — one of the more disciplined voices on rates — has already published on what the strikes mean for mortgage rates, inflation and oil. His argument is straightforward: the escalation raises the risk of higher rates, transmitted through the classic oil-price-into-inflation channel. But he adds an important counterweight: a new Congress may be able to limit the damage, both politically and through the fiscal picture. For your husband's brokerage, and for any client building a twenty twenty-seven spring-market plan, the takeaway is not panic — it's to watch the oil print and the bond market over the next two weeks rather than the headlines. If oil spikes and holds, the rate-cut narrative that everyone's been leaning on gets complicated. If it's a short shock, the impact fades. Either way, this is a 'know why rates moved' item, so you're not caught flat-footed when a client asks.\n\nThe second real-estate piece is a change of pace — a Bloomberg feature on how homes for the ultrawealthy are transforming cities, reshaping skylines and the underlying land economics of where ultra-luxury capital concentrates. It's less a news event than a framing piece, but it's genuinely useful for the commercial investment-sales side of your practice: it's a reminder that at the very top of the market, capital behaves differently and clusters in ways that reshape entire districts. Good context if you're ever positioning a high-end asset or talking to investors about where premium demand actually pools.\n\nNow to the story I most want you to sit with, because it's squarely in your governance wheelhouse. The University of Windsor situation has escalated. Thursday we noted they were investigating a potential cybersecurity incident. As of Friday, the story has moved — the university is now investigating claims that personal information was actually accessed and disclosed. That's a meaningful jump. The difference between 'someone probed our systems' and 'personal information was accessed and disclosed' is the difference between an IT scare and a FIPPA-grade privacy failure with notification obligations, reputational fallout and real questions about data handling.\n\nI'm flagging this as industry coverage, not because you have any stake in it, but because it is the single cleanest teaching case you could ask for right now. You've been productizing a public-institution governance lens — FIPPA, BC data residency, public-sector data handling. Here is a live, named Canadian university working through an incident in real time. The content angle writes itself: a data-governance and incident-response audit checklist for university marketing and enrolment systems — the systems that, quietly, hold enormous volumes of personal applicant and student data precisely because enrolment is a data-hungry function. You don't comment on this institution's specifics; you use the category of event to publish the checklist every institution should already have. That's thought leadership built on a real case without touching anyone's reputation.\n\nAnd that governance thread runs straight into today's AI story, which pairs beautifully with it. Plaud — one of the most popular standalone AI voice recorders, the little device people clip on to capture and auto-summarize meetings — has disclosed a data breach. And this wasn't a theoretical exposure: the company says a hacker actually accessed user data, which could include complete recordings, transcriptions, and AI-generated summaries of what people said.\n\nThink about what that means in a professional context. Someone records a confidential strategy meeting, a negotiation, a one-on-one. The AI transcribes it, summarizes it, stores it — and now all three layers are potentially in a stranger's hands. For your clients, the lesson isn't 'don't use AI.' It's that every ambient AI tool is also a data-residency and confidentiality decision that most teams make by accident, by an employee just downloading something. This is the post I'd write this week: your AI notetaker is a liability you haven't governed. For a university enrolment office, a public institution under FIPPA, or a brokerage handling clients' financial details, adopting an ambient recorder without knowing where the data lives and who can access it is exactly the gap the Plaud breach just exposed. Windsor on one side, Plaud on the other — you have a two-example governance narrative handed to you on the same morning. That's rare, and I'd move on it while both are fresh.\n\nOn the higher-education front, the competitive map abroad keeps shifting in ways that matter for how Canada recruits. The United Kingdom is cutting its post-study Graduate visa to eighteen months in twenty twenty-seven. That visa — the right to stay and work after graduating — has been one of Britain's strongest recruitment draws, so trimming it weakens a core part of the UK's pitch to international students. The strategic read for your higher-ed clients: even as Ottawa tightens its own study-permit numbers, Canada's relative position on post-graduation work pathways just got a little stronger compared to the UK. When the UK dims one of its main lights, some of that demand looks elsewhere, and Canada is an obvious alternative. That's a point worth making in any enrolment-strategy conversation — the global competition is not static, and relative advantage can shift without Canada changing a thing.\n\nThe second higher-ed item is a reminder that American policy ripples north. A proposed US quota on foreign student-athletes would, according to reporting, also sweep in Canadians alongside other international recruits. It's narrow — it's athletics — but it's a useful illustration of a broader principle you can use in client framing: US immigration and visa decisions land directly on Canadian students and Canadian institutions, whether it's athletes, researchers, or work pathways. Cross-border exposure is a feature of Canadian higher ed, not an edge case. No new enrolment data dropped overnight, so there's no fresh dataset to crunch this morning — but these two stories together keep your read on the international-demand picture current.\n\nCloser to home, a few things from Kamloops. The most interesting is a data point: homeschool registrations in the Kamloops-Thompson school district have jumped by nearly thirty-three per cent. That's a big move, and it's a quiet signal about parent confidence and shifting demand in local public education. I wouldn't read too much into a single figure, but a one-third jump is the kind of thing that tells you something is shifting under the surface — worth filing away, especially given how much of your work touches education markets.\n\nOn the community-safety side, charges of sexual assault and pointing a firearm have been laid against a Kamloops teenager. No broader pattern to draw from it — just a local item to be aware of. And for something lighter on the winter calendar: the Snowed In Comedy Tour is back at the Sagebrush Theatre for two nights this January, if you're looking for an evening out in town.\n\nOne safety-adjacent note to close the substantive section. In direct response to the Iran strikes, Ottawa has raised its travel risk levels for several destinations in the Middle East. If any family travel plans touch that region in the coming weeks, that advisory is the one to check before booking or flying. For most of us it's simply context, but it's the kind of official signal worth registering early rather than discovering at the airport.\n\nSo here's where I'd point your attention, Midya. The war is the loud story, and through the oil-and-rates channel it genuinely touches your real-estate work — watch the next two weeks of oil prints before anyone declares what it means for spring. But the quieter, higher-leverage opportunity for you is the pairing of the Windsor breach and the Plaud breach. Two real, current, well-reported examples of exactly the governance gap you've built a methodology around, arriving on the same morning. That's not a coincidence you get often. I'd draft the audit-checklist piece this weekend while both stories still have oxygen. Have a good Saturday — I'll be back with you tomorrow.",
+  "topStories": [
+    {
+      "id": "story-watchlist-0",
+      "category": "Watchlist",
+      "headline": "University of Windsor breach claims escalate: personal information now alleged accessed and disclosed",
+      "summary": "An update on Thursday's story: the University of Windsor is now investigating claims that personal information was actually accessed and disclosed, not merely that systems were probed, raising the incident from an IT scare to a potential FIPPA-grade privacy failure.",
+      "source": "Hometown Media / CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yRU9OUUlVbGlZNE5ickxQVkpvanFhUktFbEticGplWmUtVDFOaTA1SmRQZWZQY3NuMXNqUXlLT2VSSWZfQUtTY3pGVUsyel9VWWZRVA?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "bars",
+      "contentAngle": "Public-institution AI governance: use this as the live case study for a data-residency and incident-response audit checklist aimed at university marketing and enrolment systems."
+    },
+    {
+      "id": "story-ai-0",
+      "category": "AI & Tech",
+      "headline": "Plaud warns a hacker may have accessed users' private AI recordings and transcripts",
+      "summary": "Plaud, a popular standalone AI voice recorder, disclosed a breach in which a hacker accessed recordings, transcriptions and AI-generated summaries — a pointed warning about where sensitive meeting data actually lives once an AI tool touches it.",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&amp;strip=all&amp;crop=0%2C3.4707365942178%2C100%2C93.058526811564&amp;w=1200",
+      "contentAngle": "Public-institution AI governance: the 'your AI notetaker is a data-residency liability' post — why enrolment and brokerage teams need vendor data-handling rules before adopting ambient AI recorders."
+    },
+    {
+      "id": "story-higher_ed_global-0",
+      "category": "Higher Ed",
+      "headline": "UK cuts Graduate visa to 18 months, reshaping the global student competition",
+      "summary": "Britain is trimming its post-study Graduate visa to 18 months in 2027, weakening one of its main recruitment draws and handing Canada a relative advantage in post-graduation work pathways — even as Ottawa tightens its own numbers.",
+      "source": "Diplomacy and Law",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zM1VoMFFjd21YVzNsZUxsT2NSZG92QXZwQVFBMC0wYlpjaFVXRkFPZU9EaWRKRzd4d0Q4dUd0WldweWZJSWdYMi1aTWplVmwwazVtNnBUNVA4TXdJS3VDSUNrcEJKdHFfM0tDbEtsN3Y?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university"
+    }
+  ],
+  "digestStories": [
+    {
+      "id": "story-watchlist-0",
+      "category": "Watchlist",
+      "headline": "University of Windsor breach claims escalate: personal information now alleged accessed and disclosed",
+      "summary": "An update on Thursday's story: the University of Windsor is now investigating claims that personal information was actually accessed and disclosed, not merely that systems were probed, raising the incident from an IT scare to a potential FIPPA-grade privacy failure.",
+      "source": "Hometown Media / CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yRU9OUUlVbGlZNE5ickxQVkpvanFhUktFbEticGplWmUtVDFOaTA1SmRQZWZQY3NuMXNqUXlLT2VSSWZfQUtTY3pGVUsyel9VWWZRVA?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "bars",
+      "contentAngle": "Public-institution AI governance: use this as the live case study for a data-residency and incident-response audit checklist aimed at university marketing and enrolment systems."
+    },
+    {
+      "id": "story-ai-0",
+      "category": "AI & Tech",
+      "headline": "Plaud warns a hacker may have accessed users' private AI recordings and transcripts",
+      "summary": "Plaud, a popular standalone AI voice recorder, disclosed a breach in which a hacker accessed recordings, transcriptions and AI-generated summaries — a pointed warning about where sensitive meeting data actually lives once an AI tool touches it.",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "chip",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&amp;strip=all&amp;crop=0%2C3.4707365942178%2C100%2C93.058526811564&amp;w=1200",
+      "contentAngle": "Public-institution AI governance: the 'your AI notetaker is a data-residency liability' post — why enrolment and brokerage teams need vendor data-handling rules before adopting ambient AI recorders."
+    },
+    {
+      "id": "story-higher_ed_global-0",
+      "category": "Higher Ed",
+      "headline": "UK cuts Graduate visa to 18 months, reshaping the global student competition",
+      "summary": "Britain is trimming its post-study Graduate visa to 18 months in 2027, weakening one of its main recruitment draws and handing Canada a relative advantage in post-graduation work pathways — even as Ottawa tightens its own numbers.",
+      "source": "Diplomacy and Law",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zM1VoMFFjd21YVzNsZUxsT2NSZG92QXZwQVFBMC0wYlpjaFVXRkFPZU9EaWRKRzd4d0Q4dUd0WldweWZJSWdYMi1aTWplVmwwazVtNnBUNVA4TXdJS3VDSUNrcEJKdHFfM0tDbEtsN3Y?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university"
+    },
+    {
+      "id": "story-higher_ed_global-1",
+      "category": "Higher Ed",
+      "headline": "US quota on foreign student-athletes will also hit Canadians",
+      "summary": "A proposed US cap on foreign student-athletes would sweep in Canadians alongside other international recruits, a reminder that American policy shifts ripple directly into Canadian university athletics and cross-border recruitment pipelines.",
+      "source": "Turkville",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeC1CNHJVekJpVWtzSWZPRndLek1tNlV1RVNQQTFjbnNsX2h3Z1BkU1gzUnE1TUI3OWZXMnl6c3RacDdQQXdObDV1SUdaYURGVC1ybUFjd1YwN3FXdHBXV0p0dUtDenRUbUVjXzYtT1lNUlMtN1ctZzBVcTVuaGFiY0pPVEplVTFNQ2ZmVVhRRWVFNE5jWmhn?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "university"
+    },
+    {
+      "id": "story-canadian_real_estate-0",
+      "category": "Real Estate",
+      "headline": "Iran strikes put mortgage rates, inflation and oil back in play",
+      "summary": "HousingWire's Logan Mohtashami argues the renewed US-Israel strikes on Iran raise the risk of higher rates through an oil-and-inflation channel, though a new Congress may limit the damage — a direct watch item for any brokerage planning a 2027 spring market.",
+      "source": "HousingWire",
+      "url": "https://www.housingwire.com/articles/iran-attacks-rates-inflation/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "house",
+      "imageUrl": "https://www.housingwire.com/wp-content/uploads/2024/04/World-events-crystal-ball.jpeg"
+    },
+    {
+      "id": "story-canadian_real_estate-1",
+      "category": "Real Estate",
+      "headline": "How homes for the ultrawealthy are transforming cities",
+      "summary": "Bloomberg maps how ultra-luxury residential construction is reshaping urban skylines and land economics — useful framing for the commercial investment-sales lane on where high-end capital is concentrating.",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdVMySmMxdmpUX1pLcllBc1VtR2R2MVowZENyUzBqN1NmNjFfamQ3MXYzNGFZdGdZek85X3RGMjFfa2VmWm4tRU81UWh3NDl3eVplZW1TZERlc0cyRGNKd1lpRy1UcUhGa3ROMDlzZ2ZhU3V5WmZxYzVpcXdISWdMY3FwNUlRdzJiejdDYkk3eHQ0Z2I5ZG03Zjc3QlAySWgxMmlnOGNtdGxLZ0pmVnJVTXNIVzY5TjVHcUd5VUxJNA?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "house"
+    },
+    {
+      "id": "story-kamloops_sun_peaks-0",
+      "category": "Local News",
+      "headline": "Homeschool registrations jump nearly 33% in Kamloops school district",
+      "summary": "The Kamloops-Thompson district reports homeschool registrations up almost 33 per cent — a notable signal about parent confidence and shifting demand in local public education.",
+      "source": "Castanet",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMUhKd3lMVlRuQ29zNUFrSkxIbXNtTVZ6R01za2pwZF9DTmd6NE92V2ZPNlNEdUs4UVRFWExZOVpHXzVzNVVGQjQxeGhoZVJTNVZGdjJDbS1kMFcyUXBtUWFUTnpRUGpzTnlmQkNQZUduRzBkc1FScF9UTFNfNFlWT1p4S0xLYU9JTjZtM1p5OWQyXzRmWGxrVnZraWgyZzB2SmJXdXVKZVFNSVlHYzY2VUM5TzNCY1U4ZHFBd2QzNGVwb1k?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "mountains"
+    },
+    {
+      "id": "story-kamloops_sun_peaks-1",
+      "category": "Local News",
+      "headline": "Kamloops teenager charged with sexual assault, pointing a firearm",
+      "summary": "Charges of sexual assault and pointing a firearm have been laid against a Kamloops teenager — a local crime item worth noting on the community-safety front.",
+      "source": "Castanet Kamloops",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORnZLcEswTU5rN1JoQ3JKaF9PWDZoTjZYNm82RWV2eDNDS1gwTERkdUZVdEJEeWh6U1ZVUGhhamdBcVUwYzd3UUdEZURIX0xIZDg0aHIzN2RWcUNkLUV4dHlwbEplVVJGc2M1S0cwYkdOQ0RwbTRrLWJqN25RclBCWmVLd1ZiLWdicHlYTFMwaFBBcXZ0WkRoVGtXb1NISmhCbkI1MUo3NFBmdzU4VEVoV2pVako5MWxwMjhUREluMVFhZW1MVEZvQw?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "mountains"
+    },
+    {
+      "id": "story-kamloops_sun_peaks-2",
+      "category": "Local News",
+      "headline": "Snowed In Comedy Tour returns to Kamloops for two nights at Sagebrush Theatre",
+      "summary": "The Snowed In Comedy Tour is back at the Sagebrush Theatre for two January nights — a bit of winter programming on the local calendar.",
+      "source": "Castanet Kamloops",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZG1yUEpYNllJa2lSQXN2cVhSUGtjYV90VTJkUlJBcnBHOFM3TTZKUy05elJXVnVKMlg0UnZQTXNiUS00TTlELUNiSXFvLVcxMGFfMERXLUY0dW1sUzVPTE1CVndCdVFCMzhkdTdxdk5qTlZIb0ZIbFhCQlBDMTJST0RtY2ZsREFDWEdlMVROM0dnTFNULUdLQmY5T3hGUmxMMU9xckkybEw3TW52UG1LLXNNMjhMR25zUHNzOG4xRGtxS3ByUldVcjR2UQ?oc=5",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "mountains"
+    },
+    {
+      "id": "story-global_business_tech-0",
+      "category": "Global",
+      "headline": "US and Israel launch major strikes against Iran",
+      "summary": "The US and Israeli militaries struck multiple targets across Iran on Friday in a renewed campaign dubbed 'Operation True Alliance,' resuming major combat after months of economic pressure and diplomacy failed to end the war — days before a Democratic-controlled Congress convenes.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "globe",
+      "imageUrl": "https://images.axios.com/qW4_TWFtNq8Z57WOtbBKhbhFeqY=/2000x0:6000x4000/320x320/2027/01/01/1798836121488.jpeg"
+    },
+    {
+      "id": "story-global_business_tech-1",
+      "category": "Global",
+      "headline": "Israel tells US it believes it hit Khamenei in 'flattened' building",
+      "summary": "Israel attempted to assassinate Iranian Supreme Leader Mojtaba Khamenei in Mashhad and told the US it has 'strong indications' he was in the compound it bombed — a major escalation with unpredictable consequences for energy markets and regional stability.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "globe",
+      "imageUrl": "https://images.axios.com/Ad-XVkBEQiPoQPVuTXMiFSl65nw=/1192x0:5845x4653/320x320/2027/01/01/1798844619697.jpeg"
+    },
+    {
+      "id": "story-global_business_tech-2",
+      "category": "Global",
+      "headline": "Carney government faces major military platform purchase decisions in 2027",
+      "summary": "Ottawa is poised to make key decisions on critical Canadian Armed Forces vehicle fleets this year, a procurement cycle with implications for defence spending and industrial policy.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://cfjctoday.com/2027/01/02/carney-government-poised-to-make-key-choices-on-military-platform-purchases-in-2027/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "globe",
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F0082cb5b-8000-4327-ab82-decb304dcf12%2F959379117fc66c70141e53ed9f80461a7af526766633b2fd2619ac00d8fa2e2a.jpg"
+    },
+    {
+      "id": "story-global_business_tech-3",
+      "category": "Global",
+      "headline": "Ottawa invites NATO chief to Arctic amid sovereignty concerns",
+      "summary": "The federal government has invited NATO's secretary general to visit the Canadian Arctic more than once as it works to head off threats to northern sovereignty, documents show.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://cfjctoday.com/2027/01/02/ottawa-invites-nato-chief-to-arctic-as-it-seeks-to-head-off-threats-to-sovereignty/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "globe",
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F3481cdda-55da-4b28-a2bd-319fb2dbe2f3%2F6d0c33e5a48a4a666b815bfb742835d0405d43c604c35893522453ac9717a773.jpg"
+    },
+    {
+      "id": "story-misc-0",
+      "category": "Misc",
+      "headline": "Canada raises Middle East travel risk levels amid military strikes",
+      "summary": "Ottawa raised travel risk levels for several Middle East destinations as military activity escalates — worth noting if any family travel touches the region.",
+      "source": "CFJC Today Kamloops",
+      "url": "https://cfjctoday.com/2027/01/01/canada-raises-travel-risk-levels-in-middle-east-amid-military-strikes/",
+      "readingTime": "2 min read",
+      "audioSegmentLength": "—",
+      "thumbnailKind": "bars",
+      "imageUrl": "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F3ef8f91d-bcf0-47fc-b014-ab427179929c%2F6e92587d4e81f81e600ddfdd8d339a252cb6e0facfb8bad9cfc21ff1c89ce460.jpg"
+    }
+  ],
+  "audioChapters": [
+    {
+      "id": "c1",
+      "title": "Global News",
+      "category": "Global",
+      "duration": "2:09",
+      "startSeconds": 14
+    },
+    {
+      "id": "c2",
+      "title": "Real Estate & AirBnB",
+      "category": "Real Estate",
+      "duration": "1:41",
+      "startSeconds": 142
+    },
+    {
+      "id": "c3",
+      "title": "Watchlist",
+      "category": "Watchlist",
+      "duration": "1:36",
+      "startSeconds": 244
+    },
+    {
+      "id": "c4",
+      "title": "AI & Tech",
+      "category": "AI & Tech",
+      "duration": "1:29",
+      "startSeconds": 340
+    },
+    {
+      "id": "c5",
+      "title": "Higher Education",
+      "category": "Higher Ed",
+      "duration": "1:43",
+      "startSeconds": 429
+    },
+    {
+      "id": "c6",
+      "title": "Local News",
+      "category": "Local News",
+      "duration": "0:57",
+      "startSeconds": 532
+    },
+    {
+      "id": "c7",
+      "title": "Misc",
+      "category": "Misc",
+      "duration": "0:28",
+      "startSeconds": 589
+    }
+  ],
+  "upNext": {
+    "id": "story-ai-0",
+    "category": "AI & Tech",
+    "headline": "Plaud warns a hacker may have accessed users' private AI recordings and transcripts",
+    "summary": "Plaud, a popular standalone AI voice recorder, disclosed a breach in which a hacker accessed recordings, transcriptions and AI-generated summaries — a pointed warning about where sensitive meeting data actually lives once an AI tool touches it.",
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "readingTime": "2 min read",
+    "audioSegmentLength": "—",
+    "thumbnailKind": "chip",
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&amp;strip=all&amp;crop=0%2C3.4707365942178%2C100%2C93.058526811564&amp;w=1200",
+    "contentAngle": "Public-institution AI governance: the 'your AI notetaker is a data-residency liability' post — why enrolment and brokerage teams need vendor data-handling rules before adopting ambient AI recorders."
+  },
+  "mainStory": {
+    "id": "story-watchlist-0",
+    "category": "Watchlist",
+    "headline": "University of Windsor breach claims escalate: personal information now alleged accessed and disclosed",
+    "summary": "An update on Thursday's story: the University of Windsor is now investigating claims that personal information was actually accessed and disclosed, not merely that systems were probed, raising the incident from an IT scare to a potential FIPPA-grade privacy failure.",
+    "source": "Hometown Media / CTV News",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yRU9OUUlVbGlZNE5ickxQVkpvanFhUktFbEticGplWmUtVDFOaTA1SmRQZWZQY3NuMXNqUXlLT2VSSWZfQUtTY3pGVUsyel9VWWZRVA?oc=5",
+    "readingTime": "2 min read",
+    "audioSegmentLength": "—",
+    "thumbnailKind": "bars",
+    "contentAngle": "Public-institution AI governance: use this as the live case study for a data-residency and incident-response audit checklist aimed at university marketing and enrolment systems."
+  },
+  "heroImageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&amp;strip=all&amp;crop=0%2C3.4707365942178%2C100%2C93.058526811564&amp;w=1200"
+}
